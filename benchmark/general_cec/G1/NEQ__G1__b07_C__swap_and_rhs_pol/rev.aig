@@ -1,0 +1,190 @@
+aig 414 50 0 57 364
+8
+10
+12
+14
+16
+18
+20
+22
+829
+823
+817
+811
+805
+799
+793
+787
+739
+717
+681
+645
+609
+573
+537
+507
+450
+448
+446
+444
+443
+437
+431
+425
+735
+713
+677
+641
+605
+569
+533
+503
+243
+361
+241
+601
+673
+529
+499
+637
+709
+565
+239
+341
+335
+237
+397
+389
+481
+0534;7<]`t8:<>
+@BD
+F
+öGIKM	OQS¨©KS+UW!Y#[%]'_)b`dh|f
+~jzœ\ry{}	èëìe~<-$Ç@1*ÑD50|H96àL=<ÄPABÜTEG∫€›ﬂ·	„ÂÁÈÔ˘˜˜ˆŸ^àé∫êÿ’qnﬂwr¡÷ª÷î∞ÌãÄ’Ë"≈√√ƒıˆÇ˘ŒªˆÅ•Í™^ë›ﬁTÂ6Î&ÒVÌÔÙ^˝DÖ(Ê*Ë,Í.Ï2VÇ†¢§¶
+®™¨„ÆLú⁄áH ΩƒWYœ»·ù	0Xø⁄˝˚
+
+Ì‰ˇß	7L¸¸?¡¸ôõ
+
+êê¢€
+Znööc√û∑π
+
+¥®∆«
+~ê∏∏á≈¿’◊
+
+ÿ‘ÍÈ
+¢≤÷÷´«‚Ûı
+
+¸Úéã
+∆‘ÙÙœ…ÑªΩ
+
+†û≤≠
+Íˆ÷ÒÔÃøÑàâñ‚—”’◊	Ÿ€›ﬂÇºãÌ ¶
+Ç^: ªÊ'Ë*Í.Ï2Ó6# :'&Ú>+,ÙB/i0 START
+i1 STATO_REG_0__SCAN_IN
+i10 PUNTI_RETTA_REG_0__SCAN_IN
+i11 CONT_REG_7__SCAN_IN
+i12 CONT_REG_6__SCAN_IN
+i13 CONT_REG_5__SCAN_IN
+i14 CONT_REG_4__SCAN_IN
+i15 CONT_REG_3__SCAN_IN
+i16 CONT_REG_2__SCAN_IN
+i17 CONT_REG_1__SCAN_IN
+i18 CONT_REG_0__SCAN_IN
+i19 MAR_REG_7__SCAN_IN
+i2 STATO_REG_1__SCAN_IN
+i20 MAR_REG_6__SCAN_IN
+i21 MAR_REG_5__SCAN_IN
+i22 MAR_REG_4__SCAN_IN
+i23 MAR_REG_3__SCAN_IN
+i24 MAR_REG_2__SCAN_IN
+i25 MAR_REG_1__SCAN_IN
+i26 MAR_REG_0__SCAN_IN
+i27 X_REG_7__SCAN_IN
+i28 X_REG_6__SCAN_IN
+i29 X_REG_5__SCAN_IN
+i3 PUNTI_RETTA_REG_7__SCAN_IN
+i30 X_REG_4__SCAN_IN
+i31 X_REG_3__SCAN_IN
+i32 X_REG_2__SCAN_IN
+i33 X_REG_1__SCAN_IN
+i34 X_REG_0__SCAN_IN
+i35 Y_REG_3__SCAN_IN
+i36 Y_REG_1__SCAN_IN
+i37 Y_REG_5__SCAN_IN
+i38 T_REG_3__SCAN_IN
+i39 T_REG_5__SCAN_IN
+i4 PUNTI_RETTA_REG_6__SCAN_IN
+i40 T_REG_1__SCAN_IN
+i41 T_REG_0__SCAN_IN
+i42 T_REG_4__SCAN_IN
+i43 T_REG_6__SCAN_IN
+i44 T_REG_2__SCAN_IN
+i45 Y_REG_4__SCAN_IN
+i46 Y_REG_0__SCAN_IN
+i47 Y_REG_2__SCAN_IN
+i48 Y_REG_6__SCAN_IN
+i49 STATO_REG_2__SCAN_IN
+i5 PUNTI_RETTA_REG_5__SCAN_IN
+i6 PUNTI_RETTA_REG_4__SCAN_IN
+i7 PUNTI_RETTA_REG_3__SCAN_IN
+i8 PUNTI_RETTA_REG_2__SCAN_IN
+i9 PUNTI_RETTA_REG_1__SCAN_IN
+o0 PUNTI_RETTA_REG_7__SCAN_IN
+o1 PUNTI_RETTA_REG_6__SCAN_IN
+o10 U356
+o11 U355
+o12 U354
+o13 U353
+o14 U352
+o15 U351
+o16 U350
+o17 U349
+o18 U348
+o19 U347
+o2 PUNTI_RETTA_REG_5__SCAN_IN
+o20 U346
+o21 U345
+o22 U344
+o23 U343
+o24 U342
+o25 U341
+o26 U340
+o27 U339
+o28 U388
+o29 U389
+o3 PUNTI_RETTA_REG_4__SCAN_IN
+o30 U390
+o31 U391
+o32 U338
+o33 U337
+o34 U336
+o35 U335
+o36 U334
+o37 U333
+o38 U332
+o39 U331
+o4 PUNTI_RETTA_REG_3__SCAN_IN
+o40 U330
+o41 U394
+o42 U329
+o43 U395
+o44 U396
+o45 U397
+o46 U398
+o47 U399
+o48 U400
+o49 U401
+o5 PUNTI_RETTA_REG_2__SCAN_IN
+o50 U328
+o51 U402
+o52 U403
+o53 U327
+o54 U324
+o55 U325
+o56 U326
+o6 PUNTI_RETTA_REG_1__SCAN_IN
+o7 PUNTI_RETTA_REG_0__SCAN_IN
+o8 U358
+o9 U357
+c
+mutation:flip_rhs0_pol_gate_326

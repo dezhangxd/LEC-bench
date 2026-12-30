@@ -1,0 +1,102 @@
+aig 231 55 0 22 176
+364
+0
+462
+460
+458
+456
+454
+448
+442
+436
+430
+424
+418
+412
+406
+400
+394
+388
+382
+376
+370
+111
+%##67;=	=;IK	KIWY	YWeg	gesu	usƒ	ƒ‘	‘Ÿ	Ÿ«­	­«¹»	»¹ÇÉ	ÉÇÕ×	×Õãå	åãñó	óñÿ(6DR`n|Š˜¦´ÂĞõóóóóóóóóóóóóóóŸÿ‚††––¦¦®®¶¶¾¾ÆÆÎÎÖÖŞŞææîîúş‚†i0 a[15]
+i1 a[14]
+i10 a[5]
+i11 a[4]
+i12 a[3]
+i13 a[2]
+i14 a[1]
+i15 a[0]
+i16 b[15]
+i17 b[14]
+i18 b[13]
+i19 b[12]
+i2 a[13]
+i20 b[11]
+i21 b[10]
+i22 b[9]
+i23 b[8]
+i24 b[7]
+i25 b[6]
+i26 b[5]
+i27 b[4]
+i28 b[3]
+i29 b[2]
+i3 a[12]
+i30 b[1]
+i31 b[0]
+i32 clk
+i33 pi_33
+i34 cfg
+i35 op[3]
+i36 op[2]
+i37 op[1]
+i38 op[0]
+i39 counter[15]
+i4 a[11]
+i40 counter[14]
+i41 counter[13]
+i42 counter[12]
+i43 counter[11]
+i44 counter[10]
+i45 counter[9]
+i46 counter[8]
+i47 counter[7]
+i48 counter[6]
+i49 counter[5]
+i5 a[10]
+i50 counter[4]
+i51 counter[3]
+i52 counter[2]
+i53 counter[1]
+i54 counter[0]
+i6 a[9]
+i7 a[8]
+i8 a[7]
+i9 a[6]
+o0 B_0
+o1 next_cfg
+o10 next_counter[11]
+o11 next_counter[10]
+o12 next_counter[9]
+o13 next_counter[8]
+o14 next_counter[7]
+o15 next_counter[6]
+o16 next_counter[5]
+o17 next_counter[4]
+o18 next_counter[3]
+o19 next_counter[2]
+o2 next_op[3]
+o20 next_counter[1]
+o21 next_counter[0]
+o3 next_op[2]
+o4 next_op[1]
+o5 next_op[0]
+o6 next_counter[15]
+o7 next_counter[14]
+o8 next_counter[13]
+o9 next_counter[12]
+c
+mutation:de_morgan_flip_gate_124_ref_308

@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.1",
+  "case_id": "G2-Core__int2float__EQ-L2",
+  "suite": "G2-Core",
+  "design_family_id": "epfl_int2float",
+  "mode": "pair_and_miter",
+  "has_symbol_names": true,
+  "mapping_kind": "symbol_aligned",
+  "perm_convention": "gold_index_to_rev_index",
+  "rev_pi_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "rev_po_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G2-Core/G2-Core__int2float__EQ-L2/gold.aig",
+    "gold_sha256": "d038d9487f0be480c29db4e55652061b9b864ce814bf1653454c56dbdd50b501",
+    "rev_path": "benchmark/general_cec/G2-Core/G2-Core__int2float__EQ-L2/rev.aig",
+    "rev_sha256": "5449ca6ae060ae1f439643df452487ae0c629ceb0634535670a354db64471643",
+    "miter_path": "benchmark/general_cec/G2-Core/G2-Core__int2float__EQ-L2/miter.aig",
+    "miter_sha256": "97b192a3738287b121e02f4590647f99451e4bdd5c8226d438f15722785021e4"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "B[0]",
+      "rev_name": "B[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "B[1]",
+      "rev_name": "B[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "B[2]",
+      "rev_name": "B[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "B[3]",
+      "rev_name": "B[3]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "B[4]",
+      "rev_name": "B[4]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "B[5]",
+      "rev_name": "B[5]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "B[6]",
+      "rev_name": "B[6]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "B[7]",
+      "rev_name": "B[7]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "B[8]",
+      "rev_name": "B[8]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "B[9]",
+      "rev_name": "B[9]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "B[10]",
+      "rev_name": "B[10]",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "M[0]",
+      "rev_name": "M[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "M[1]",
+      "rev_name": "M[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "M[2]",
+      "rev_name": "M[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "M[3]",
+      "rev_name": "M[3]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "E[0]",
+      "rev_name": "E[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "E[1]",
+      "rev_name": "E[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "E[2]",
+      "rev_name": "E[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_r2",
+    "perm_convention": "gold_index_to_rev_index",
+    "num_inputs": 11,
+    "num_po_compared": 7,
+    "pi_reordered": false,
+    "po_reordered": false,
+    "xor_lits_count": 7,
+    "miter_and_count": 488,
+    "root_lit": 999
+  }
+}

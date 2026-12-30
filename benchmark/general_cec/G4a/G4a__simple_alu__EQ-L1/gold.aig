@@ -1,0 +1,117 @@
+aig 231 55 0 22 176
+462
+0
+112
+114
+116
+118
+152
+156
+160
+164
+168
+172
+176
+180
+184
+188
+192
+196
+200
+204
+208
+111
+((((
+"&*.26:>BB	>:62!. '*&-&,3"298?>EDKJQP_V}}}}}}}}}}}}}}©±µ¹½ÁÅÉÍÑÕÙİáåéëñïçù÷
+ãƒ
++ß*‹
+9Û8—•
+G×F¡Ÿ
+UÓT«©
+cÏbµ³
+qËp¿½
+Ç~ÉÇ
+ÃŒÓÑ
+›¿šİÛ
+©»¨çå
+··¶ñï
+öÄûù
+÷õõÙÚŞi0 a[15]
+i1 a[14]
+i10 a[5]
+i11 a[4]
+i12 a[3]
+i13 a[2]
+i14 a[1]
+i15 a[0]
+i16 b[15]
+i17 b[14]
+i18 b[13]
+i19 b[12]
+i2 a[13]
+i20 b[11]
+i21 b[10]
+i22 b[9]
+i23 b[8]
+i24 b[7]
+i25 b[6]
+i26 b[5]
+i27 b[4]
+i28 b[3]
+i29 b[2]
+i3 a[12]
+i30 b[1]
+i31 b[0]
+i32 clk
+i33 pi_33
+i34 cfg
+i35 op[3]
+i36 op[2]
+i37 op[1]
+i38 op[0]
+i39 counter[15]
+i4 a[11]
+i40 counter[14]
+i41 counter[13]
+i42 counter[12]
+i43 counter[11]
+i44 counter[10]
+i45 counter[9]
+i46 counter[8]
+i47 counter[7]
+i48 counter[6]
+i49 counter[5]
+i5 a[10]
+i50 counter[4]
+i51 counter[3]
+i52 counter[2]
+i53 counter[1]
+i54 counter[0]
+i6 a[9]
+i7 a[8]
+i8 a[7]
+i9 a[6]
+o0 B_0
+o1 next_cfg
+o10 next_counter[11]
+o11 next_counter[10]
+o12 next_counter[9]
+o13 next_counter[8]
+o14 next_counter[7]
+o15 next_counter[6]
+o16 next_counter[5]
+o17 next_counter[4]
+o18 next_counter[3]
+o19 next_counter[2]
+o2 next_op[3]
+o20 next_counter[1]
+o21 next_counter[0]
+o3 next_op[2]
+o4 next_op[1]
+o5 next_op[0]
+o6 next_counter[15]
+o7 next_counter[14]
+o8 next_counter[13]
+o9 next_counter[12]
+c
+hwmcc_aiger19_comb_direct_built

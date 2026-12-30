@@ -1,0 +1,23 @@
+{
+  "candidate_id": "NEQ__G2-Core__cavlc__swap_and_rhs_pol",
+  "pi_bits": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "replay": {
+    "ok": true,
+    "status": "WITNESSED_NEQ",
+    "first_mismatch_po_index": 2,
+    "first_mismatch_po_name": "coeff_token[2]",
+    "gold_val": 0,
+    "rev_val": 1
+  }
+}

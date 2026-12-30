@@ -1,0 +1,16 @@
+{
+  "case_id": "g0_07_and3_vs_and2",
+  "pi_bits": [
+    1,
+    1,
+    0
+  ],
+  "replay": {
+    "ok": true,
+    "status": "WITNESSED_NEQ",
+    "first_mismatch_po_index": 0,
+    "first_mismatch_po_name": "po_0",
+    "gold_val": 0,
+    "rev_val": 1
+  }
+}

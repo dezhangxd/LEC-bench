@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_id": "g0_03_and_vs_or",
+  "suite": "G0-Ctrl",
+  "design_family_id": "g0_g0_03_and_vs_or",
+  "mode": "pair_and_miter",
+  "has_symbol_names": false,
+  "mapping_kind": "derived_bit_map",
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G0-Ctrl/g0_03_and_vs_or/gold.aig",
+    "gold_sha256": "e80d6420bea09e36b01cce640c605156a732af5eb63eccc97993669a0f77d06b",
+    "rev_path": "benchmark/general_cec/G0-Ctrl/g0_03_and_vs_or/rev.aig",
+    "rev_sha256": "cb068b632ba2ecee4634904e9bb2cfc8938044b2d89ab9752b4c9c8dc4c15e03",
+    "miter_path": "benchmark/general_cec/G0-Ctrl/g0_03_and_vs_or/miter.aig",
+    "miter_sha256": "5d9914ef7fc586e638727e37290705643c5145630561b68fedf2fad32be70234"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "pi_0",
+      "rev_name": "pi_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "pi_1",
+      "rev_name": "pi_1",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "po_0",
+      "rev_name": "po_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_v1",
+    "num_inputs": 2,
+    "num_po_compared": 1,
+    "xor_lits_count": 1,
+    "miter_and_count": 5,
+    "root_lit": 15
+  },
+  "control_kind": "unscreened_functional_control",
+  "mutation_desc": "a&b vs a|b"
+}

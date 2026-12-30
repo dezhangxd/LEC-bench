@@ -1,0 +1,910 @@
+aig 2774 303 0 260 2471
+5548
+616
+626
+630
+669
+935
+939
+943
+947
+951
+955
+959
+962
+1087
+1095
+1103
+1111
+1119
+1127
+1135
+1147
+1156
+1180
+1188
+1196
+1204
+1212
+1220
+1228
+1236
+1452
+1457
+1461
+1465
+1469
+1473
+1477
+1481
+1485
+1488
+1505
+1509
+1513
+1517
+1521
+1525
+1529
+1533
+1537
+1541
+1545
+1549
+1553
+1557
+1561
+1565
+3477
+3601
+3609
+3617
+3625
+3633
+3641
+3649
+3661
+1686
+2894
+2902
+2910
+2918
+2926
+2934
+2942
+2950
+1640
+3665
+3669
+3673
+3677
+3681
+3685
+3689
+3693
+1580
+3697
+3701
+3705
+3709
+3713
+3717
+3721
+3725
+1738
+3729
+3733
+3737
+3741
+3745
+3749
+3753
+3757
+1742
+3761
+3765
+3769
+3773
+3777
+3781
+3785
+3789
+1756
+3793
+3797
+3801
+3805
+3809
+3813
+3817
+3821
+1727
+3286
+3294
+3302
+3310
+3318
+3326
+3334
+3342
+1709
+3945
+3953
+3961
+3969
+3977
+3985
+3993
+4005
+1596
+4009
+4013
+4017
+4021
+4025
+4029
+4033
+4037
+4041
+4045
+4049
+4053
+4057
+4061
+4065
+4069
+1772
+4073
+4077
+4081
+4085
+4089
+4093
+4097
+4101
+1786
+874
+882
+890
+898
+906
+914
+922
+930
+4225
+4233
+4241
+4249
+4257
+4265
+4273
+4285
+4435
+4451
+4467
+4483
+4499
+4515
+4545
+4569
+4575
+4581
+4587
+4593
+4599
+4605
+4611
+4617
+4623
+4629
+4635
+4641
+4647
+4653
+4659
+4665
+4671
+4677
+4683
+4689
+4695
+4701
+4707
+4713
+4719
+4725
+4731
+4737
+4743
+4749
+4755
+4761
+4785
+4809
+4833
+4857
+4881
+4905
+4929
+4953
+4960
+4968
+4976
+4984
+4992
+5000
+5009
+5017
+5056
+5090
+5124
+5158
+5192
+5226
+5260
+5294
+5302
+5304
+5306
+5308
+5310
+5312
+5331
+5321
+5362
+5388
+5414
+5440
+5466
+5492
+5518
+5544
+Ö"©≠±»ç8≤µπΩï:÷ÜÓ—œœœœœœÄr≥äp±înØúl≠§$j%´¨,h-©¥4f5ßº<d=•ƒH–∆∏›–
+∂€ÿ¥Ÿ‡≤◊Ë"∞#’*Æ+”¯2¨3—Ä:™;œàé–€å˛ëñ
+¸èû˙ç¶¯ãÆ"ˆ#â∂*Ù+áæ2Ú3Ö∆:;ÉŒF‹–¬√⁄
+¿¡‚æøÍºΩÚ"∫#ª˙*∏+πÇ2∂3∑ä:¥;µí¶Ä®Ú¸™Ù¯¨ˆÙÆ¯∞˙Ï≤¸ËœJ§√«Àœ”◊‹‹ ÿÿ“‘‘⁄–"–‚)Ã,ÃÍ3»6»ÚÄ<˘ˆÑéíñöûûäö
+êññíú#é"¢1Ñ*®∆e ∞fÃg"∏f“i$¿fÿk&»fﬁm(–f‰o*ÿfÍqb‡hÔwÒuÙsÏ˘:µπΩËëèèèèêêÜ	Ùëê	
+Úèò	ç†	Óã®	"Ï#â∞	*Í+á∏	2Ë3Ö¿	:Ê;É»	Fè 	∏√‘	
+∂¡‹	¥ø‰	≤ΩÏ	"∞#ªÙ	*Æ+π¸	2¨3∑Ñ
+:™;µå
+åèö	ê
+˛˜ö
+
+¸ı¢
+˙Û™
+¯Ò≤
+"ˆ#Ô∫
+*Ù+Ì¬
+2Ú3Î 
+:;È“
+Fô	‘
+¬´	ﬁ
+
+¿©	Ê
+æß	Ó
+º•	ˆ
+"∫#£	˛
+*∏+°	Ü2∂3ü	é:¥;ù	ñè
+l‹
+ﬂ
+„
+Á
+™
+zŒ¨
+| Æ
+~∆∞
+Ä¬≤
+Çæ¥
+Ñ∫∂
+Ü∂∏
+à≤ß
+~¥#Õœ%»
+å∏ 
+é¥Ã
+ê∞Œ
+í¨–
+î®“
+ñ§‘
+ò†÷
+öú÷
+ûîÿ
+†ê⁄
+¢å‹
+§àﬁ
+¶Ñ‡
+®Ä‚
+™|‰
+¨xü
+¨………¢üùõ√	òŸŸŸöôôô’
+Íªπ∑ÄÉáãèìóõü£ß´Ø≥∑ª+),ïí©≠±‹∏ªø√‰ Õ—’Ï‹ﬂ„ÁÙ-+-∆
+”ïìë¸ˇÉáË
+¡•£°åèìó±Óíïôù©Ä¨üÑ•©≠∫◊
+Ê§ß´Ø´©”
+ﬁ≥∑ª‹§Ñ	ã	&+KQty¨k©Ωø´µmÕ–àı˜ç÷Ÿ€€±ùü°∏õ¢≈«ß!(/59>Iﬂ€Ÿõü£ß°°°°„Á˝˚˘˜Û˜„≈…Õ—˚ÒŸ›·ÂÖˇÌÒı˘èçÅÖâçõôèãáÉèë˚#˜'Û+Ô/Å3á7Á;„?ﬂC€GÛK˝O”SœWÀ[«_Âc˘gık˘o˚s˝wˇ{ÈÂÉ£á£ã£è£ì©ó•õ°üù£€ß›ä	!%)-159=AEIMQUY]aeimquy}ÅÖâçëïôù°ßïììììîîììöôÕq–o—q‘o◊q⁄o›q‡o„qÊoÈqÏoÔqÚoıq
+"*.6:BFLP˜øòo)*66BBNNZZffppô„!"FÜÑÄ~–ZÁáÖÖÖÖÜÜÖÖåãê$¨˚	˝
+ˇÅÌ$ìﬁÄ:ùÀ…………  ……–œËêﬁß	©
+´≠°Ë≈Œƒl”èççççééççîì¸†é”	’
+◊Ÿ’÷˜∆Xûâ”————““——ÿ◊–X¿ˇ	Å
+ÉÖâ†©ëèèèèêêèèñï©Å¨≠Å∞≥Å∂πÅºøÅ¬≈Å»ÀÅŒ—Å
+"*.6:BFLPøßÙ)*66BBNNZZffpp·À!"FÜÍ›ÑÁÄˆÒ~¸˚Ωªªªªºº˚£π¸ªµ
+≠≈∂
+ª“—Ÿ◊◊◊◊◊◊…„
+™ú—º
+öœƒòÕÃñÀ‘"î#…‹*í+«‰2ê3≈Ï:é;√ÙNÿˆ‡ÅÄ
+ﬁˇà‹˝ê⁄˚ò"ÿ#˘†*÷+˜®2‘3ı∞:“;Û∏îÿÍº¶Î∆
+§ÈŒ¢Á÷†Âﬁ"û#„Ê*ú+·Ó2ö3ﬂˆ:ò;›˛FÈÄÍùä
+ËõíÊôö‰ó¢"‚#ï™*‡+ì≤2ﬁ3ë∫:‹;è¬ÔÌÌÌÌÌÌµÔã¥
+¶Ç—˚ü‘œÉ•≥â©è≠(‘‡›Ñ
+ﬁ€å‹Ÿî⁄◊ú"ÿ#’§*÷+”¨2‘3—¥:“;œºlÓæ§≥»
+¢±–†Øÿû≠‡"ú#´Ë*ö+©2ò3ß¯:ñ;•Ä≤ÓùÑÍ’é
+Ë”ñÊ—û‰œ¶"‚#ÕÆ*‡+À∂2ﬁ3…æ:‹;«∆Fû»Æá“
+¨Ö⁄™É‚®ÅÍ"¶#ˇÚ*§+˝˙2¢3˚Ç:†;˘ä˝˚˚˚˚¸¸ƒè˚ ô˚ä“•âÿØª√À’„ã©µâÈœ◊ﬂÁÅ	·áçìôüø«Õ”Ÿﬂˇáçìôüø«Õ”ŸﬂˇÀ¶
+®¸…Ω¡≈…Õ—÷÷†““®ŒŒ∞ " ∏)∆,∆¿3¬6¬»˙<œÃ˛àåêîòò‡î
+ÊêÏåÚ#à"¯1˛*˛¿¡ Üf∆√"éfÃ≈$ñf“«&ûfÿ…(¶fﬁÀ*Æf‰Õb∂hÈ”Î—Óœ¬Ú÷ºÙÿ∏ˆ⁄¥¯‹∞˙ﬁ¨¸‡®˛‚§Ä‰†ÄËÊÇÍ‚ÑÏﬁÜÓ⁄à÷äÚ“åÙŒéˆ ÿ¥¬⁄∂æ‹∏∫ﬁ∫∂‡º≤‚æÆ‰¿™Ê¬¶úê¶ûí¢†îû¢ñö§òñ¶öí®úé™ûäÜ∆ºà»∏ä ¥åÃ∞éŒ¨ê–®í“§î‘†Öâçëïôûû¸ööÑññåí"íî)é,éú3ä6ä§¬<´®∆–‘ÿ‹‡‡º‹
+¬ÿ»‘Œ#–"‘1∆*⁄à’ ‚fé◊"ÍfîŸ$Úfö€&˙f†›(Çf¶ﬂ*äf¨·bíh±Á≥Â∂„û¶˙‚	®¸ﬁ	™˛⁄	¨Ä÷	ÆÇ“	∞ÑŒ	≤Ü 	¥à∆	∏ÄÊ∫Ç‚ºÑﬁæÜ⁄¿à÷¬ä“ƒåŒ∆é ∆í¿»îº ñ∏Ãò¥Œö∞–ú¨“û®‘†§«Àœ”◊€‡‡à ‹‹ê ÿÿò ‘"‘† )–,–® 3Ã6Ã∞ Ñ<∑ ¥ àíñöû¢¢» û
+Œ ö‘ ñ⁄ #í"‡ 1à*Ê  ü Ó f–°"ˆ f÷£$˛ f‹•&Ü!f‚ß(é!fË©*ñ!fÓ´bû!hÛ±ıØ¯≠™!Ù¯¸ÄÑààº!∏!Ñƒ!¿!ÄÃ!»!!¸ ‘!–!+¯*‹!ÿ!5Ù4‰!‡!≠±µπΩ¡∆∆¯!Ù!¬¬Ç"˛!ææå"à"%∫(∫ñ"í"1∂4∂†"ú"=≤@≤™"¶"Ñß4∞"v∂">º"Äí©:¿"~∆"DÃ"à†´@–"Ü÷"J‹"êÆ≠F‡"éÊ"PÏ"òºØL"ñˆ"V¸"† ±RÄ#ûÜ#\å#®÷◊ó#î#ì#ê#Ê≥û#§#™#ÛΩıª˜π˘∑¸µ∂#º#¬#ö ¶å µû ®ê ∑¢ ™î π¶ ¨ò ª™ Æú ΩÆ ∞† ø≤ ≤§ ¡∂ ¥® √  §¨ √Œ ¶∞ ≈“ ®¥ «÷ ™∏ …⁄ ¨º Àﬁ Æ¿ Õ‚ ∞ƒ œÊ ≤» —˙ ¢Ã —˛ §– ”Ç!¶‘ ’Ü!®ÿ ◊ä!™‹ Ÿé!¨‡ €í!Æ‰ ›ñ!∞Ë ﬂ™!†Ï ﬂÆ!¢ ·≤!§Ù „∂!¶¯ Â∫!®¸ Áæ!™Ä!È¬!¨Ñ!Î∆!Æà!Ìö!ﬁ¨!Ãæ!∫–!®í!Á˛$Ñ%ä%∞!‡¬!Œ‘!ºÊ!™®!Èñ%ú%¢%∆!‚ÿ!–Í!æ¸!¨æ!ÎÆ%¥%∫%‹!‰Ó!“Ä"¿í"Æ‘!Ì∆%Ã%“%Ú!ÊÑ"‘ñ"¬®"∞Í!Ôﬁ%‰%Í%à"Ëö"÷¨"ƒæ"≤Ä"Òˆ%¸%Ç&û"Í∞"ÿ¬"∆‘"¥ñ"Ûé&î&ö&¥"Ï∆"⁄ÿ"»Í"∂¨"ı¶&¨&≤&∫"˜≥&∑&ª&¿"˘ª&ø&√&∆"˚√&«&À&Ã"˝À&œ&”&“"ˇ”&◊&€&ÿ"Å€&ﬂ&„&ﬁ"É„&Ë&Î&‰"ÖÏ&&Ù&Í"Á”&◊&€&·&&Â&È&Ì&Û&˜&˚&ˇ&Ö'â'ç'ë'ù'ê#È˚&ˇ&É'&ã'è'ì'$õ'ü'£'"´'Ø'≥'ø'∞#Îù'°'•'H≠'±'µ'FΩ'¡'≈'DÕ'—'’'·'–#Ìø'√'«'jœ'”'◊'hﬂ'„'Á'fÔ'Û'˜'É(#Ô·'Â'È'åÒ'ı'˘'äÅ(Ö(â(àë(ï(ô(•(ê$ÒÉ(á(ã(Æì(ó(õ(¨£(ß(´(™≥(∑(ª(«(∞$Û•(™(≠(—µ(∫(Ω(œ≈( (Õ(Õ’(⁄(›(Í(–$ı»(Ã(–(Ûÿ(‹(‡(ÒË(Ï((Ô¯(¸(Ä)å)ﬂ(„(Á(Ù$Ú$$Ó$
+Ï$Í$Ë$Ê$Ê$¸$˝$Ù(Rû(ÆÏ&Ê∂'¢å%Õÿ)ÿ)ÿ)œ)Õ)Õ)í)Tº(∞ä'Ë‘'§™%œ¯)¯)¯)™)V‘(≤¢'ÍÏ'¶¬%—í*í*í*5¬)XÏ(¥∫'ÏÑ(®⁄%”¨*¨*¨*O⁄)ZÑ)∂“'Óú(™Ú%’∆*∆*∆*iÚ)\ú)∏Í'¥(¨ä&◊‡*‡*‡*Éä*^¥)∫Ç(ÚÃ(Æ¢&Ÿ˙*˙*˙*ù¢*`Ã)ºö(Ù‰(∞∫&€î+î+î+∑å(ú·)i0 f14
+i1 f00
+i10 f13
+i100 v_floor_queue_1_act[7]
+i101 v_floor_queue_1_act[6]
+i102 v_floor_queue_1_act[5]
+i103 v_floor_queue_1_act[4]
+i104 v_floor_queue_1_act[3]
+i105 v_floor_queue_1_act[2]
+i106 v_floor_queue_1_act[1]
+i107 v_floor_queue_1_act[0]
+i108 a_transporting
+i109 v_floor_queue_1_3[7]
+i11 f12
+i110 v_floor_queue_1_3[6]
+i111 v_floor_queue_1_3[5]
+i112 v_floor_queue_1_3[4]
+i113 v_floor_queue_1_3[3]
+i114 v_floor_queue_1_3[2]
+i115 v_floor_queue_1_3[1]
+i116 v_floor_queue_1_3[0]
+i117 a_q_Elevator
+i118 v_floor_queue_1_2[7]
+i119 v_floor_queue_1_2[6]
+i12 f25
+i120 v_floor_queue_1_2[5]
+i121 v_floor_queue_1_2[4]
+i122 v_floor_queue_1_2[3]
+i123 v_floor_queue_1_2[2]
+i124 v_floor_queue_1_2[1]
+i125 v_floor_queue_1_2[0]
+i126 a_move_next
+i127 v_floor_queue_1_1[7]
+i128 v_floor_queue_1_1[6]
+i129 v_floor_queue_1_1[5]
+i13 f31
+i130 v_floor_queue_1_1[4]
+i131 v_floor_queue_1_1[3]
+i132 v_floor_queue_1_1[2]
+i133 v_floor_queue_1_1[1]
+i134 v_floor_queue_1_1[0]
+i135 a_waiting_Person_3
+i136 v_floor_queue_0_1[7]
+i137 v_floor_queue_0_1[6]
+i138 v_floor_queue_0_1[5]
+i139 v_floor_queue_0_1[4]
+i14 f37
+i140 v_floor_queue_0_1[3]
+i141 v_floor_queue_0_1[2]
+i142 v_floor_queue_0_1[1]
+i143 v_floor_queue_0_1[0]
+i144 a_out_Person_3
+i145 v_floor_queue_0_0[7]
+i146 v_floor_queue_0_0[6]
+i147 v_floor_queue_0_0[5]
+i148 v_floor_queue_0_0[4]
+i149 v_floor_queue_0_0[3]
+i15 f43
+i150 v_floor_queue_0_0[2]
+i151 v_floor_queue_0_0[1]
+i152 v_floor_queue_0_0[0]
+i153 a_in_elevator_Person_3
+i154 v_floor_queue_0_2[7]
+i155 v_floor_queue_0_2[6]
+i156 v_floor_queue_0_2[5]
+i157 v_floor_queue_0_2[4]
+i158 v_floor_queue_0_2[3]
+i159 v_floor_queue_0_2[2]
+i16 f38
+i160 v_floor_queue_0_2[1]
+i161 v_floor_queue_0_2[0]
+i162 a_q_Servis
+i163 v_floor_queue_0_3[7]
+i164 v_floor_queue_0_3[6]
+i165 v_floor_queue_0_3[5]
+i166 v_floor_queue_0_3[4]
+i167 v_floor_queue_0_3[3]
+i168 v_floor_queue_0_3[2]
+i169 v_floor_queue_0_3[1]
+i17 f32
+i170 v_floor_queue_0_3[0]
+i171 a_r
+i172 v_floor_queue_0_act[7]
+i173 v_floor_queue_0_act[6]
+i174 v_floor_queue_0_act[5]
+i175 v_floor_queue_0_act[4]
+i176 v_floor_queue_0_act[3]
+i177 v_floor_queue_0_act[2]
+i178 v_floor_queue_0_act[1]
+i179 v_floor_queue_0_act[0]
+i18 f26
+i180 a_choose_next
+i181 v_floor_queue_1_0[7]
+i182 v_floor_queue_1_0[6]
+i183 v_floor_queue_1_0[5]
+i184 v_floor_queue_1_0[4]
+i185 v_floor_queue_1_0[3]
+i186 v_floor_queue_1_0[2]
+i187 v_floor_queue_1_0[1]
+i188 v_floor_queue_1_0[0]
+i189 v_floor_queue_3_1[7]
+i19 f20
+i190 v_floor_queue_3_1[6]
+i191 v_floor_queue_3_1[5]
+i192 v_floor_queue_3_1[4]
+i193 v_floor_queue_3_1[3]
+i194 v_floor_queue_3_1[2]
+i195 v_floor_queue_3_1[1]
+i196 v_floor_queue_3_1[0]
+i197 a_waiting_Person_1
+i198 v_floor_queue_3_2[7]
+i199 v_floor_queue_3_2[6]
+i2 f15
+i20 f42
+i200 v_floor_queue_3_2[5]
+i201 v_floor_queue_3_2[4]
+i202 v_floor_queue_3_2[3]
+i203 v_floor_queue_3_2[2]
+i204 v_floor_queue_3_2[1]
+i205 v_floor_queue_3_2[0]
+i206 a_in_elevator_Person_1
+i207 v_floor_queue_3_3[7]
+i208 v_floor_queue_3_3[6]
+i209 v_floor_queue_3_3[5]
+i21 f41
+i210 v_floor_queue_3_3[4]
+i211 v_floor_queue_3_3[3]
+i212 v_floor_queue_3_3[2]
+i213 v_floor_queue_3_3[1]
+i214 v_floor_queue_3_3[0]
+i215 v_floor_queue_3_act[7]
+i216 v_floor_queue_3_act[6]
+i217 v_floor_queue_3_act[5]
+i218 v_floor_queue_3_act[4]
+i219 v_floor_queue_3_act[3]
+i22 f40
+i220 v_floor_queue_3_act[2]
+i221 v_floor_queue_3_act[1]
+i222 v_floor_queue_3_act[0]
+i223 v_current[7]
+i224 v_current[6]
+i225 v_current[5]
+i226 v_current[4]
+i227 v_current[3]
+i228 v_current[2]
+i229 v_current[1]
+i23 f39
+i230 v_current[0]
+i231 v_at_floor_Person_0[7]
+i232 v_at_floor_Person_0[6]
+i233 v_at_floor_Person_0[5]
+i234 v_at_floor_Person_0[4]
+i235 v_at_floor_Person_0[3]
+i236 v_at_floor_Person_0[2]
+i237 v_at_floor_Person_0[1]
+i238 v_at_floor_Person_0[0]
+i239 v_at_floor_Person_1[7]
+i24 f36
+i240 v_at_floor_Person_1[6]
+i241 v_at_floor_Person_1[5]
+i242 v_at_floor_Person_1[4]
+i243 v_at_floor_Person_1[3]
+i244 v_at_floor_Person_1[2]
+i245 v_at_floor_Person_1[1]
+i246 v_at_floor_Person_1[0]
+i247 v_at_floor_Person_2[7]
+i248 v_at_floor_Person_2[6]
+i249 v_at_floor_Person_2[5]
+i25 f35
+i250 v_at_floor_Person_2[4]
+i251 v_at_floor_Person_2[3]
+i252 v_at_floor_Person_2[2]
+i253 v_at_floor_Person_2[1]
+i254 v_at_floor_Person_2[0]
+i255 v_at_floor_Person_3[7]
+i256 v_at_floor_Person_3[6]
+i257 v_at_floor_Person_3[5]
+i258 v_at_floor_Person_3[4]
+i259 v_at_floor_Person_3[3]
+i26 f34
+i260 v_at_floor_Person_3[2]
+i261 v_at_floor_Person_3[1]
+i262 v_at_floor_Person_3[0]
+i263 v_floor[7]
+i264 v_floor[6]
+i265 v_floor[5]
+i266 v_floor[4]
+i267 v_floor[3]
+i268 v_floor[2]
+i269 v_floor[1]
+i27 f33
+i270 v_floor[0]
+i271 v_caller[7]
+i272 v_caller[6]
+i273 v_caller[5]
+i274 v_caller[4]
+i275 v_caller[3]
+i276 v_caller[2]
+i277 v_caller[1]
+i278 v_caller[0]
+i279 v_going_to[7]
+i28 f30
+i280 v_going_to[6]
+i281 v_going_to[5]
+i282 v_going_to[4]
+i283 v_going_to[3]
+i284 v_going_to[2]
+i285 v_going_to[1]
+i286 v_going_to[0]
+i287 v_serving[7]
+i288 v_serving[6]
+i289 v_serving[5]
+i29 f29
+i290 v_serving[4]
+i291 v_serving[3]
+i292 v_serving[2]
+i293 v_serving[1]
+i294 v_serving[0]
+i295 v_who[7]
+i296 v_who[6]
+i297 v_who[5]
+i298 v_who[4]
+i299 v_who[3]
+i3 f01
+i30 f28
+i300 v_who[2]
+i301 v_who[1]
+i302 v_who[0]
+i31 f27
+i32 f24
+i33 f23
+i34 f22
+i35 f21
+i36 f07
+i37 f06
+i38 f05
+i39 f04
+i4 f16
+i40 f08
+i41 f09
+i42 f10
+i43 f11
+i44 a_in_elevator_Person_2
+i45 a_waiting_Person_2
+i46 a_out_Person_2
+i47 v_floor_queue_3_0[7]
+i48 v_floor_queue_3_0[6]
+i49 v_floor_queue_3_0[5]
+i5 f02
+i50 v_floor_queue_3_0[4]
+i51 v_floor_queue_3_0[3]
+i52 v_floor_queue_3_0[2]
+i53 v_floor_queue_3_0[1]
+i54 v_floor_queue_3_0[0]
+i55 a_out_Person_1
+i56 v_floor_queue_2_act[7]
+i57 v_floor_queue_2_act[6]
+i58 v_floor_queue_2_act[5]
+i59 v_floor_queue_2_act[4]
+i6 f17
+i60 v_floor_queue_2_act[3]
+i61 v_floor_queue_2_act[2]
+i62 v_floor_queue_2_act[1]
+i63 v_floor_queue_2_act[0]
+i64 a_in_elevator_Person_0
+i65 v_floor_queue_2_3[7]
+i66 v_floor_queue_2_3[6]
+i67 v_floor_queue_2_3[5]
+i68 v_floor_queue_2_3[4]
+i69 v_floor_queue_2_3[3]
+i7 f03
+i70 v_floor_queue_2_3[2]
+i71 v_floor_queue_2_3[1]
+i72 v_floor_queue_2_3[0]
+i73 a_waiting_Person_0
+i74 v_floor_queue_2_2[7]
+i75 v_floor_queue_2_2[6]
+i76 v_floor_queue_2_2[5]
+i77 v_floor_queue_2_2[4]
+i78 v_floor_queue_2_2[3]
+i79 v_floor_queue_2_2[2]
+i8 f19
+i80 v_floor_queue_2_2[1]
+i81 v_floor_queue_2_2[0]
+i82 a_out_Person_0
+i83 v_floor_queue_2_1[7]
+i84 v_floor_queue_2_1[6]
+i85 v_floor_queue_2_1[5]
+i86 v_floor_queue_2_1[4]
+i87 v_floor_queue_2_1[3]
+i88 v_floor_queue_2_1[2]
+i89 v_floor_queue_2_1[1]
+i9 f18
+i90 v_floor_queue_2_1[0]
+i91 v_floor_queue_2_0[7]
+i92 v_floor_queue_2_0[6]
+i93 v_floor_queue_2_0[5]
+i94 v_floor_queue_2_0[4]
+i95 v_floor_queue_2_0[3]
+i96 v_floor_queue_2_0[2]
+i97 v_floor_queue_2_0[1]
+i98 v_floor_queue_2_0[0]
+i99 dve_invalid
+o0 B_0
+o1 next_a_in_elevator_Person_2
+o10 next_v_floor_queue_3_0[1]
+o100 next_v_floor_queue_0_1[0]
+o101 next_a_out_Person_3
+o102 next_v_floor_queue_0_0[7]
+o103 next_v_floor_queue_0_0[6]
+o104 next_v_floor_queue_0_0[5]
+o105 next_v_floor_queue_0_0[4]
+o106 next_v_floor_queue_0_0[3]
+o107 next_v_floor_queue_0_0[2]
+o108 next_v_floor_queue_0_0[1]
+o109 next_v_floor_queue_0_0[0]
+o11 next_v_floor_queue_3_0[0]
+o110 next_a_in_elevator_Person_3
+o111 next_v_floor_queue_0_2[7]
+o112 next_v_floor_queue_0_2[6]
+o113 next_v_floor_queue_0_2[5]
+o114 next_v_floor_queue_0_2[4]
+o115 next_v_floor_queue_0_2[3]
+o116 next_v_floor_queue_0_2[2]
+o117 next_v_floor_queue_0_2[1]
+o118 next_v_floor_queue_0_2[0]
+o119 next_a_q_Servis
+o12 next_a_out_Person_1
+o120 next_v_floor_queue_0_3[7]
+o121 next_v_floor_queue_0_3[6]
+o122 next_v_floor_queue_0_3[5]
+o123 next_v_floor_queue_0_3[4]
+o124 next_v_floor_queue_0_3[3]
+o125 next_v_floor_queue_0_3[2]
+o126 next_v_floor_queue_0_3[1]
+o127 next_v_floor_queue_0_3[0]
+o128 next_a_r
+o129 next_v_floor_queue_0_act[7]
+o13 next_v_floor_queue_2_act[7]
+o130 next_v_floor_queue_0_act[6]
+o131 next_v_floor_queue_0_act[5]
+o132 next_v_floor_queue_0_act[4]
+o133 next_v_floor_queue_0_act[3]
+o134 next_v_floor_queue_0_act[2]
+o135 next_v_floor_queue_0_act[1]
+o136 next_v_floor_queue_0_act[0]
+o137 next_a_choose_next
+o138 next_v_floor_queue_1_0[7]
+o139 next_v_floor_queue_1_0[6]
+o14 next_v_floor_queue_2_act[6]
+o140 next_v_floor_queue_1_0[5]
+o141 next_v_floor_queue_1_0[4]
+o142 next_v_floor_queue_1_0[3]
+o143 next_v_floor_queue_1_0[2]
+o144 next_v_floor_queue_1_0[1]
+o145 next_v_floor_queue_1_0[0]
+o146 next_v_floor_queue_3_1[7]
+o147 next_v_floor_queue_3_1[6]
+o148 next_v_floor_queue_3_1[5]
+o149 next_v_floor_queue_3_1[4]
+o15 next_v_floor_queue_2_act[5]
+o150 next_v_floor_queue_3_1[3]
+o151 next_v_floor_queue_3_1[2]
+o152 next_v_floor_queue_3_1[1]
+o153 next_v_floor_queue_3_1[0]
+o154 next_a_waiting_Person_1
+o155 next_v_floor_queue_3_2[7]
+o156 next_v_floor_queue_3_2[6]
+o157 next_v_floor_queue_3_2[5]
+o158 next_v_floor_queue_3_2[4]
+o159 next_v_floor_queue_3_2[3]
+o16 next_v_floor_queue_2_act[4]
+o160 next_v_floor_queue_3_2[2]
+o161 next_v_floor_queue_3_2[1]
+o162 next_v_floor_queue_3_2[0]
+o163 next_a_in_elevator_Person_1
+o164 next_v_floor_queue_3_3[7]
+o165 next_v_floor_queue_3_3[6]
+o166 next_v_floor_queue_3_3[5]
+o167 next_v_floor_queue_3_3[4]
+o168 next_v_floor_queue_3_3[3]
+o169 next_v_floor_queue_3_3[2]
+o17 next_v_floor_queue_2_act[3]
+o170 next_v_floor_queue_3_3[1]
+o171 next_v_floor_queue_3_3[0]
+o172 next_v_floor_queue_3_act[7]
+o173 next_v_floor_queue_3_act[6]
+o174 next_v_floor_queue_3_act[5]
+o175 next_v_floor_queue_3_act[4]
+o176 next_v_floor_queue_3_act[3]
+o177 next_v_floor_queue_3_act[2]
+o178 next_v_floor_queue_3_act[1]
+o179 next_v_floor_queue_3_act[0]
+o18 next_v_floor_queue_2_act[2]
+o180 next_v_current[7]
+o181 next_v_current[6]
+o182 next_v_current[5]
+o183 next_v_current[4]
+o184 next_v_current[3]
+o185 next_v_current[2]
+o186 next_v_current[1]
+o187 next_v_current[0]
+o188 next_v_at_floor_Person_0[7]
+o189 next_v_at_floor_Person_0[6]
+o19 next_v_floor_queue_2_act[1]
+o190 next_v_at_floor_Person_0[5]
+o191 next_v_at_floor_Person_0[4]
+o192 next_v_at_floor_Person_0[3]
+o193 next_v_at_floor_Person_0[2]
+o194 next_v_at_floor_Person_0[1]
+o195 next_v_at_floor_Person_0[0]
+o196 next_v_at_floor_Person_1[7]
+o197 next_v_at_floor_Person_1[6]
+o198 next_v_at_floor_Person_1[5]
+o199 next_v_at_floor_Person_1[4]
+o2 next_a_waiting_Person_2
+o20 next_v_floor_queue_2_act[0]
+o200 next_v_at_floor_Person_1[3]
+o201 next_v_at_floor_Person_1[2]
+o202 next_v_at_floor_Person_1[1]
+o203 next_v_at_floor_Person_1[0]
+o204 next_v_at_floor_Person_2[7]
+o205 next_v_at_floor_Person_2[6]
+o206 next_v_at_floor_Person_2[5]
+o207 next_v_at_floor_Person_2[4]
+o208 next_v_at_floor_Person_2[3]
+o209 next_v_at_floor_Person_2[2]
+o21 next_a_in_elevator_Person_0
+o210 next_v_at_floor_Person_2[1]
+o211 next_v_at_floor_Person_2[0]
+o212 next_v_at_floor_Person_3[7]
+o213 next_v_at_floor_Person_3[6]
+o214 next_v_at_floor_Person_3[5]
+o215 next_v_at_floor_Person_3[4]
+o216 next_v_at_floor_Person_3[3]
+o217 next_v_at_floor_Person_3[2]
+o218 next_v_at_floor_Person_3[1]
+o219 next_v_at_floor_Person_3[0]
+o22 next_v_floor_queue_2_3[7]
+o220 next_v_floor[7]
+o221 next_v_floor[6]
+o222 next_v_floor[5]
+o223 next_v_floor[4]
+o224 next_v_floor[3]
+o225 next_v_floor[2]
+o226 next_v_floor[1]
+o227 next_v_floor[0]
+o228 next_v_caller[7]
+o229 next_v_caller[6]
+o23 next_v_floor_queue_2_3[6]
+o230 next_v_caller[5]
+o231 next_v_caller[4]
+o232 next_v_caller[3]
+o233 next_v_caller[2]
+o234 next_v_caller[1]
+o235 next_v_caller[0]
+o236 next_v_going_to[7]
+o237 next_v_going_to[6]
+o238 next_v_going_to[5]
+o239 next_v_going_to[4]
+o24 next_v_floor_queue_2_3[5]
+o240 next_v_going_to[3]
+o241 next_v_going_to[2]
+o242 next_v_going_to[1]
+o243 next_v_going_to[0]
+o244 next_v_serving[7]
+o245 next_v_serving[6]
+o246 next_v_serving[5]
+o247 next_v_serving[4]
+o248 next_v_serving[3]
+o249 next_v_serving[2]
+o25 next_v_floor_queue_2_3[4]
+o250 next_v_serving[1]
+o251 next_v_serving[0]
+o252 next_v_who[7]
+o253 next_v_who[6]
+o254 next_v_who[5]
+o255 next_v_who[4]
+o256 next_v_who[3]
+o257 next_v_who[2]
+o258 next_v_who[1]
+o259 next_v_who[0]
+o26 next_v_floor_queue_2_3[3]
+o27 next_v_floor_queue_2_3[2]
+o28 next_v_floor_queue_2_3[1]
+o29 next_v_floor_queue_2_3[0]
+o3 next_a_out_Person_2
+o30 next_a_waiting_Person_0
+o31 next_v_floor_queue_2_2[7]
+o32 next_v_floor_queue_2_2[6]
+o33 next_v_floor_queue_2_2[5]
+o34 next_v_floor_queue_2_2[4]
+o35 next_v_floor_queue_2_2[3]
+o36 next_v_floor_queue_2_2[2]
+o37 next_v_floor_queue_2_2[1]
+o38 next_v_floor_queue_2_2[0]
+o39 next_a_out_Person_0
+o4 next_v_floor_queue_3_0[7]
+o40 next_v_floor_queue_2_1[7]
+o41 next_v_floor_queue_2_1[6]
+o42 next_v_floor_queue_2_1[5]
+o43 next_v_floor_queue_2_1[4]
+o44 next_v_floor_queue_2_1[3]
+o45 next_v_floor_queue_2_1[2]
+o46 next_v_floor_queue_2_1[1]
+o47 next_v_floor_queue_2_1[0]
+o48 next_v_floor_queue_2_0[7]
+o49 next_v_floor_queue_2_0[6]
+o5 next_v_floor_queue_3_0[6]
+o50 next_v_floor_queue_2_0[5]
+o51 next_v_floor_queue_2_0[4]
+o52 next_v_floor_queue_2_0[3]
+o53 next_v_floor_queue_2_0[2]
+o54 next_v_floor_queue_2_0[1]
+o55 next_v_floor_queue_2_0[0]
+o56 next_dve_invalid
+o57 next_v_floor_queue_1_act[7]
+o58 next_v_floor_queue_1_act[6]
+o59 next_v_floor_queue_1_act[5]
+o6 next_v_floor_queue_3_0[5]
+o60 next_v_floor_queue_1_act[4]
+o61 next_v_floor_queue_1_act[3]
+o62 next_v_floor_queue_1_act[2]
+o63 next_v_floor_queue_1_act[1]
+o64 next_v_floor_queue_1_act[0]
+o65 next_a_transporting
+o66 next_v_floor_queue_1_3[7]
+o67 next_v_floor_queue_1_3[6]
+o68 next_v_floor_queue_1_3[5]
+o69 next_v_floor_queue_1_3[4]
+o7 next_v_floor_queue_3_0[4]
+o70 next_v_floor_queue_1_3[3]
+o71 next_v_floor_queue_1_3[2]
+o72 next_v_floor_queue_1_3[1]
+o73 next_v_floor_queue_1_3[0]
+o74 next_a_q_Elevator
+o75 next_v_floor_queue_1_2[7]
+o76 next_v_floor_queue_1_2[6]
+o77 next_v_floor_queue_1_2[5]
+o78 next_v_floor_queue_1_2[4]
+o79 next_v_floor_queue_1_2[3]
+o8 next_v_floor_queue_3_0[3]
+o80 next_v_floor_queue_1_2[2]
+o81 next_v_floor_queue_1_2[1]
+o82 next_v_floor_queue_1_2[0]
+o83 next_a_move_next
+o84 next_v_floor_queue_1_1[7]
+o85 next_v_floor_queue_1_1[6]
+o86 next_v_floor_queue_1_1[5]
+o87 next_v_floor_queue_1_1[4]
+o88 next_v_floor_queue_1_1[3]
+o89 next_v_floor_queue_1_1[2]
+o9 next_v_floor_queue_3_0[2]
+o90 next_v_floor_queue_1_1[1]
+o91 next_v_floor_queue_1_1[0]
+o92 next_a_waiting_Person_3
+o93 next_v_floor_queue_0_1[7]
+o94 next_v_floor_queue_0_1[6]
+o95 next_v_floor_queue_0_1[5]
+o96 next_v_floor_queue_0_1[4]
+o97 next_v_floor_queue_0_1[3]
+o98 next_v_floor_queue_0_1[2]
+o99 next_v_floor_queue_0_1[1]
+c
+hwmcc_aiger19_comb_direct_built

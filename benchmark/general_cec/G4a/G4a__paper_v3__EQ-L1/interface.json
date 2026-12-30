@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.1",
+  "case_id": "G4a__paper_v3__EQ-L1",
+  "suite": "G4a",
+  "design_family_id": "hwmcc_paper_v3",
+  "mode": "pair_and_miter",
+  "has_symbol_names": true,
+  "mapping_kind": "symbol_aligned",
+  "perm_convention": "gold_index_to_rev_index",
+  "rev_pi_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "rev_po_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G4a/G4a__paper_v3__EQ-L1/gold.aig",
+    "gold_sha256": "d2571f7811bf3806490fce41bf4d987b6783512b88e2fe870598ccf9d4d89805",
+    "rev_path": "benchmark/general_cec/G4a/G4a__paper_v3__EQ-L1/rev.aig",
+    "rev_sha256": "5e7fa8dc842ffe3c73b733311b9cb6585e03379f2e0a37aff25c24faddce115b",
+    "miter_path": "benchmark/general_cec/G4a/G4a__paper_v3__EQ-L1/miter.aig",
+    "miter_sha256": "fdfc185e99ebcabb2aa49acba464c43f6eec0fcad7f163ea089cd1bfbe810cf6"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "clk",
+      "rev_name": "clk",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "x[7]",
+      "rev_name": "x[7]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "x[6]",
+      "rev_name": "x[6]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "x[5]",
+      "rev_name": "x[5]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "x[4]",
+      "rev_name": "x[4]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "x[3]",
+      "rev_name": "x[3]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "x[2]",
+      "rev_name": "x[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "x[1]",
+      "rev_name": "x[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "x[0]",
+      "rev_name": "x[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "y[7]",
+      "rev_name": "y[7]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "y[6]",
+      "rev_name": "y[6]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "y[5]",
+      "rev_name": "y[5]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "y[4]",
+      "rev_name": "y[4]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "y[3]",
+      "rev_name": "y[3]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "y[2]",
+      "rev_name": "y[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "y[1]",
+      "rev_name": "y[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "y[0]",
+      "rev_name": "y[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "B_0",
+      "rev_name": "B_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "next_x[7]",
+      "rev_name": "next_x[7]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "next_x[6]",
+      "rev_name": "next_x[6]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "next_x[5]",
+      "rev_name": "next_x[5]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "next_x[4]",
+      "rev_name": "next_x[4]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "next_x[3]",
+      "rev_name": "next_x[3]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "next_x[2]",
+      "rev_name": "next_x[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "next_x[1]",
+      "rev_name": "next_x[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "next_x[0]",
+      "rev_name": "next_x[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "next_y[7]",
+      "rev_name": "next_y[7]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "next_y[6]",
+      "rev_name": "next_y[6]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "next_y[5]",
+      "rev_name": "next_y[5]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "next_y[4]",
+      "rev_name": "next_y[4]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "next_y[3]",
+      "rev_name": "next_y[3]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "next_y[2]",
+      "rev_name": "next_y[2]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "next_y[1]",
+      "rev_name": "next_y[1]",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "next_y[0]",
+      "rev_name": "next_y[0]",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_r2",
+    "perm_convention": "gold_index_to_rev_index",
+    "num_inputs": 17,
+    "num_po_compared": 17,
+    "pi_reordered": false,
+    "po_reordered": false,
+    "xor_lits_count": 17,
+    "miter_and_count": 433,
+    "root_lit": 901
+  },
+  "hwmcc_aiger19": {
+    "mode": "comb",
+    "init_state_policy": "all_latches_as_free_PI",
+    "conversion_verify": "DIRECT_BUILT_VERIFIED",
+    "src_header": {
+      "M": 209,
+      "I": 1,
+      "L": 16,
+      "O": 0,
+      "A": 192,
+      "B": 1,
+      "C": 0,
+      "J": 0,
+      "F": 0
+    },
+    "po_segments": {
+      "B": 1,
+      "L_NEXT": 16
+    }
+  },
+  "hwmcc_conversion": {
+    "mode": "comb",
+    "init_state_policy": "all_latches_as_free_PI",
+    "conversion_verify": "DIRECT_BUILT_VERIFIED"
+  }
+}

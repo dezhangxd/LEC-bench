@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "case_id": "g0_16_and18_vs_const0",
+  "suite": "G0-Ctrl",
+  "design_family_id": "g0_g0_16_and18_vs_const0",
+  "mode": "pair_and_miter",
+  "has_symbol_names": false,
+  "mapping_kind": "derived_bit_map",
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G0-Ctrl/g0_16_and18_vs_const0/gold.aig",
+    "gold_sha256": "ec41d7042b5a65c3c9b25760f099342a9ed4eec3936de1ea75bcf430e1c3dda1",
+    "rev_path": "benchmark/general_cec/G0-Ctrl/g0_16_and18_vs_const0/rev.aig",
+    "rev_sha256": "688f87334d8333ff62d39e318fa08845f6a141ff269720308224caae24a12c9b",
+    "miter_path": "benchmark/general_cec/G0-Ctrl/g0_16_and18_vs_const0/miter.aig",
+    "miter_sha256": "68f678265f12602df2ad3e3d5e238b695bd3943a15fc1a6173e0269f373b6d1f"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "pi_0",
+      "rev_name": "pi_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "pi_1",
+      "rev_name": "pi_1",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "pi_2",
+      "rev_name": "pi_2",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "pi_3",
+      "rev_name": "pi_3",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "pi_4",
+      "rev_name": "pi_4",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "pi_5",
+      "rev_name": "pi_5",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "pi_6",
+      "rev_name": "pi_6",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "pi_7",
+      "rev_name": "pi_7",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "pi_8",
+      "rev_name": "pi_8",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "pi_9",
+      "rev_name": "pi_9",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "pi_10",
+      "rev_name": "pi_10",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "pi_11",
+      "rev_name": "pi_11",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "pi_12",
+      "rev_name": "pi_12",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "pi_13",
+      "rev_name": "pi_13",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "pi_14",
+      "rev_name": "pi_14",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "pi_15",
+      "rev_name": "pi_15",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "pi_16",
+      "rev_name": "pi_16",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 17,
+      "rev_index": 17,
+      "name": "pi_17",
+      "rev_name": "pi_17",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "po_0",
+      "rev_name": "po_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_v1",
+    "num_inputs": 18,
+    "num_po_compared": 1,
+    "xor_lits_count": 1,
+    "miter_and_count": 20,
+    "root_lit": 77
+  },
+  "control_kind": "unscreened_functional_control",
+  "mutation_desc": "18-input AND vs const0 (minterm all-1s)"
+}

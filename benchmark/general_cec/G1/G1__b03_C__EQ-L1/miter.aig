@@ -1,0 +1,53 @@
+aig 426 34 0 1 392
+853
+CEIK!#)+35;=/9869B?	K9P8SUOOT$ŽŒ
+Šˆ†„‚€~ŒU¢ 
+žœš˜–”’4Š/:ˆ>†6D„:J‚>P€B#V~F'\|J+bzNfxPjvRqqsoumwkËt=…ƒ‚Ž‹Š•”’žœš$"Š)”$Ž+˜&’-œ(–/˜2Æœ3Èž5
+ÖÐ¢:Ö¢@¨;ª=è
+¸8»½···Ù×Õ
+ðøøÓ[]ÕÓÜÚÝçê¤+çš˜–”
+’ŽŒŠæ´²
+°®¬ª¨¦¤6ž8œ:š<˜#F–)‘“P”/•—
+\’7›f=Ÿ¡
+tŽG§©~ŒN­¯
+ŠŠXµ·”ˆ`»½
+.­æŽ oƒ…™¢Ÿ²©««®¾áãŒŽ4óˆúˆïñ–†”õ÷“¦”¢ýÿš"Š)ÿš$”+…‡¦& -°(ª/“•6¸2æŸ¡Â3†¥§
+Ì5­¯Šœ³µ
+à:”½¿æ@ì;ÃÅö=ËÍºÑÓ
+2dÎ€i0 STATO_REG_0__SCAN_IN
+i1 REQUEST1
+i10 CODA1_REG_0__SCAN_IN
+i11 CODA2_REG_2__SCAN_IN
+i12 CODA2_REG_1__SCAN_IN
+i13 CODA2_REG_0__SCAN_IN
+i14 CODA3_REG_2__SCAN_IN
+i15 CODA3_REG_1__SCAN_IN
+i16 CODA3_REG_0__SCAN_IN
+i17 GRANT_REG_3__SCAN_IN
+i18 GRANT_REG_2__SCAN_IN
+i19 GRANT_REG_1__SCAN_IN
+i2 REQUEST2
+i20 GRANT_REG_0__SCAN_IN
+i21 GRANT_O_REG_3__SCAN_IN
+i22 GRANT_O_REG_2__SCAN_IN
+i23 GRANT_O_REG_1__SCAN_IN
+i24 GRANT_O_REG_0__SCAN_IN
+i25 RU3_REG_SCAN_IN
+i26 FU1_REG_SCAN_IN
+i27 FU3_REG_SCAN_IN
+i28 RU1_REG_SCAN_IN
+i29 RU4_REG_SCAN_IN
+i3 REQUEST3
+i30 FU2_REG_SCAN_IN
+i31 FU4_REG_SCAN_IN
+i32 RU2_REG_SCAN_IN
+i33 STATO_REG_1__SCAN_IN
+i4 REQUEST4
+i5 CODA0_REG_2__SCAN_IN
+i6 CODA0_REG_1__SCAN_IN
+i7 CODA0_REG_0__SCAN_IN
+i8 CODA1_REG_2__SCAN_IN
+i9 CODA1_REG_1__SCAN_IN
+o0 miter_or_diff
+c
+canonical_zero_rewrite_or_miter_r2

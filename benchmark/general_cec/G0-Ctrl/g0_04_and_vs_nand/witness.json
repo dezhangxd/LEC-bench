@@ -1,0 +1,15 @@
+{
+  "case_id": "g0_04_and_vs_nand",
+  "pi_bits": [
+    1,
+    1
+  ],
+  "replay": {
+    "ok": true,
+    "status": "WITNESSED_NEQ",
+    "first_mismatch_po_index": 0,
+    "first_mismatch_po_name": "po_0",
+    "gold_val": 1,
+    "rev_val": 0
+  }
+}

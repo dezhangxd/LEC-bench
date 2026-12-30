@@ -1,0 +1,20 @@
+{
+  "candidate_id": "NEQ__G2-Core__ctrl__swap_and_rhs_pol",
+  "pi_bits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "replay": {
+    "ok": true,
+    "status": "WITNESSED_NEQ",
+    "first_mismatch_po_index": 9,
+    "first_mismatch_po_name": "alu_op_ext[2]",
+    "gold_val": 0,
+    "rev_val": 1
+  }
+}

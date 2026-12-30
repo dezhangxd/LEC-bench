@@ -1,0 +1,284 @@
+aig 648 201 0 37 447
+1296
+404
+552
+558
+560
+566
+572
+656
+748
+780
+812
+844
+884
+916
+922
+928
+934
+960
+962
+968
+994
+404
+1000
+1004
+1052
+1168
+1180
+1192
+1204
+1216
+1228
+1240
+1081
+1242
+560
+1248
+1284
+ÀV1æ	TìP7ôNúLâ!à#É%Õ'K)Ç+Ó-I/Å1Ñ3G5Ã7Ï9E;Á=Í?CA¿CËEAG>JK¬O<RÑ´W:º]4Àc.Æi*kmrojqpvˆˆÚÙ‡xáá…xçëëƒxïóxõîæìÞß×†–øöööö…¿ž¢ËËZ®­…-Ö¸º·‡áÄÄ¿‰É’¼ °²¶º¾ÂÂ	¾º¶ÓÑÑÑÑø×Ú	Þâ×çàë±Ž”F÷º–žRÃœ¦ì¾ú²‹}0Ñ¨´
+—Ú°¾ã¶ÆŠÀ˜´«{LñÂÔ
+·úÊÞƒÐæ¨Â¶¶Ëyh‘Üô
+×šäþ£ê†ÆÄÔ¸í¼™ðów¹þœÿÂ†¦ËŒ®ìÆúº“u¬Ù˜¼
+Ÿâ Æë¦Îëç¤ÓÛ}¢Ùóë¢ß™=¼±¶½ì÷y½ôý{ùÈµ—é¾Ö'ØÓØÃŽŸsß–¥u›•‹Ø¡ô¥“Ž—¼ç;º°®ÝîÀø:¹ì„ÐçíÕíñõùýƒÿý	ø’ñƒ	¢žžª²º#&Â-
+0
+ÊGû>¿Ôïó÷ûÿƒˆˆçFÊ„„óJÖ€ €ÿNâ+ü.ü‹Rî9ø<ø—VúGôJô£Z†	ÄÅ¯\’	ð¥³å¼™	£ûÜ˜¯õôŸËÞ®	µýÕê¸	½ÿ½	“±• i0 Clk
+i1 CtrlData[15]
+i10 CtrlData[6]
+i100 pi_100
+i101 pi_101
+i102 pi_102
+i103 pi_103
+i104 pi_104
+i105 pi_105
+i106 pi_106
+i107 pi_107
+i108 pi_108
+i109 pi_109
+i11 CtrlData[5]
+i110 pi_110
+i111 pi_111
+i112 pi_112
+i113 pi_113
+i114 pi_114
+i115 pi_115
+i116 pi_116
+i117 pi_117
+i118 pi_118
+i119 pi_119
+i12 CtrlData[4]
+i120 pi_120
+i121 pi_121
+i122 pi_122
+i123 pi_123
+i124 pi_124
+i125 pi_125
+i126 pi_126
+i127 pi_127
+i128 pi_128
+i129 pi_129
+i13 CtrlData[3]
+i130 pi_130
+i131 pi_131
+i132 pi_132
+i133 pi_133
+i134 pi_134
+i135 pi_135
+i136 pi_136
+i137 pi_137
+i138 pi_138
+i139 pi_139
+i14 CtrlData[2]
+i140 pi_140
+i141 pi_141
+i142 pi_142
+i143 pi_143
+i144 pi_144
+i145 pi_145
+i146 pi_146
+i147 pi_147
+i148 pi_148
+i149 pi_149
+i15 CtrlData[1]
+i150 pi_150
+i151 pi_151
+i152 pi_152
+i153 pi_153
+i154 pi_154
+i155 pi_155
+i156 pi_156
+i157 pi_157
+i158 pi_158
+i159 pi_159
+i16 CtrlData[0]
+i160 pi_160
+i161 pi_161
+i162 pi_162
+i163 pi_163
+i164 pi_164
+i165 WCtrlData_q3
+i166 WCtrlDataStart_q2
+i167 WCtrlDataStart_q1
+i168 RStat_q2
+i169 RStatStart_q2
+i17 Divider[7]
+i170 RStatStart_q1
+i171 InProgress
+i172 BitCounter[5]
+i173 BitCounter[4]
+i174 BitCounter[3]
+i175 BitCounter[2]
+i176 BitCounter[1]
+i177 BitCounter[0]
+i178 InProgress_q1
+i179 SyncStatMdcEn
+i18 Divider[6]
+i180 OutCtrl.MdcFrame_d2
+i181 RStatStart
+i182 OutCtrl.MdoEn
+i183 InProgress_q2
+i184 WCtrlDataStart
+i185 WCtrlData_q2
+i186 InProgress_q3
+i187 EndBusy
+i188 OutCtrl.MdoEn_d2
+i189 ClkGen.Counter[7]
+i19 Divider[5]
+i190 ClkGen.Counter[6]
+i191 ClkGen.Counter[5]
+i192 ClkGen.Counter[4]
+i193 ClkGen.Counter[3]
+i194 ClkGen.Counter[2]
+i195 ClkGen.Counter[1]
+i196 ClkGen.Counter[0]
+i197 OutCtrl.MdcFrame
+i198 RStat_q3
+i199 ClkGen.Mdc
+i2 CtrlData[14]
+i20 Divider[4]
+i200 WriteOp
+i21 Divider[3]
+i22 Divider[2]
+i23 Divider[1]
+i24 Divider[0]
+i25 Fiad[4]
+i26 Fiad[3]
+i27 Fiad[2]
+i28 Fiad[1]
+i29 Fiad[0]
+i3 CtrlData[13]
+i30 Mdi
+i31 NoPre
+i32 RStat
+i33 Reset
+i34 Rgad[4]
+i35 Rgad[3]
+i36 Rgad[2]
+i37 Rgad[1]
+i38 Rgad[0]
+i39 ScanIncr
+i4 CtrlData[12]
+i40 ScanStat
+i41 WCtrlData
+i42 pi_42
+i43 pi_43
+i44 pi_44
+i45 pi_45
+i46 pi_46
+i47 pi_47
+i48 pi_48
+i49 pi_49
+i5 CtrlData[11]
+i50 pi_50
+i51 pi_51
+i52 pi_52
+i53 pi_53
+i54 pi_54
+i55 pi_55
+i56 pi_56
+i57 pi_57
+i58 pi_58
+i59 pi_59
+i6 CtrlData[10]
+i60 pi_60
+i61 pi_61
+i62 pi_62
+i63 pi_63
+i64 pi_64
+i65 pi_65
+i66 pi_66
+i67 pi_67
+i68 pi_68
+i69 pi_69
+i7 CtrlData[9]
+i70 pi_70
+i71 pi_71
+i72 pi_72
+i73 pi_73
+i74 pi_74
+i75 pi_75
+i76 pi_76
+i77 pi_77
+i78 pi_78
+i79 pi_79
+i8 CtrlData[8]
+i80 pi_80
+i81 pi_81
+i82 pi_82
+i83 pi_83
+i84 pi_84
+i85 pi_85
+i86 pi_86
+i87 pi_87
+i88 pi_88
+i89 pi_89
+i9 CtrlData[7]
+i90 pi_90
+i91 pi_91
+i92 pi_92
+i93 pi_93
+i94 pi_94
+i95 pi_95
+i96 pi_96
+i97 pi_97
+i98 pi_98
+i99 pi_99
+o0 B_0
+o1 next_WCtrlData_q3
+o10 next_BitCounter[3]
+o11 next_BitCounter[2]
+o12 next_BitCounter[1]
+o13 next_BitCounter[0]
+o14 next_InProgress_q1
+o15 next_SyncStatMdcEn
+o16 next_OutCtrl.MdcFrame_d2
+o17 next_RStatStart
+o18 next_OutCtrl.MdoEn
+o19 next_InProgress_q2
+o2 next_WCtrlDataStart_q2
+o20 next_WCtrlDataStart
+o21 next_WCtrlData_q2
+o22 next_InProgress_q3
+o23 next_EndBusy
+o24 next_OutCtrl.MdoEn_d2
+o25 next_ClkGen.Counter[7]
+o26 next_ClkGen.Counter[6]
+o27 next_ClkGen.Counter[5]
+o28 next_ClkGen.Counter[4]
+o29 next_ClkGen.Counter[3]
+o3 next_WCtrlDataStart_q1
+o30 next_ClkGen.Counter[2]
+o31 next_ClkGen.Counter[1]
+o32 next_ClkGen.Counter[0]
+o33 next_OutCtrl.MdcFrame
+o34 next_RStat_q3
+o35 next_ClkGen.Mdc
+o36 next_WriteOp
+o4 next_RStat_q2
+o5 next_RStatStart_q2
+o6 next_RStatStart_q1
+o7 next_InProgress
+o8 next_BitCounter[5]
+o9 next_BitCounter[4]
+c
+hwmcc_aiger19_comb_direct_built

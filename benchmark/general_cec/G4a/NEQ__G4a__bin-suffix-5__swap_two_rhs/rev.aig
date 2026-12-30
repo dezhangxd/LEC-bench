@@ -1,0 +1,183 @@
+aig 528 104 0 38 424
+214
+1056
+1
+134
+132
+130
+66
+68
+70
+72
+74
+76
+78
+80
+82
+84
+86
+88
+90
+92
+94
+96
+98
+100
+102
+104
+106
+108
+110
+112
+114
+116
+118
+120
+122
+124
+126
+128
+AELTQXUOQ"O#Q*O+Q2O3Q:O;QBOCQJOKQROSQZO[QbOcQjOkQrOsQzO{QÇOÉQäOãQíOìQöOõQ¢O£Q™O´Q≤O≥Q∫OªQ¬O√Q OÀQ“O”Q⁄O€Q‚O„QÍOÎQÚOÛQ&.6>FNV^fnv~Üéñû¶Æ∂æ∆Œ÷∞≥Ë‰√¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡∂O∑QæOøQ∆O«QÕP–P_ƒ"d√(hÁÍΩø	ÓÓÀÕ	¸¸Ÿ€	ääÁÈ	òòı˜	¶¶ÉÖ	¥¥ëì	¬¬ü°	––≠Ø	ﬁﬁªΩ	ÏÏ…À	˙˙◊Ÿ	ààÂÁ	ññÛı	§§ÅÉ	≤≤èë	¿¿ùü	ŒŒ´≠	‹‹πª	ÍÍ«…	¯¯’◊	ÜÜ„Â	îîÒÛ	¢¢ˇÅ	∞∞çè	ææõù	ÃÃ©´	⁄⁄ππ(6DR`n|äò¶¥¬–ﬁÏ˙àñ§≤¿Œ‹Í¯ö¢™≤πΩªÇòüΩ¡èçççççççççççççççççççççççççççéçé>Gççïìíi0 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[31]
+i1 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[30]
+i10 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[21]
+i100 !{$(in_main#0)<x>}[3]
+i101 !{$(in_main#0)<x>}[2]
+i102 !{$(in_main#0)<x>}[1]
+i103 !{$(in_main#0)<x>}[0]
+i11 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[20]
+i12 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[19]
+i13 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[18]
+i14 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[17]
+i15 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[16]
+i16 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[15]
+i17 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[14]
+i18 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[13]
+i19 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[12]
+i2 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[29]
+i20 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[11]
+i21 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[10]
+i22 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[9]
+i23 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[8]
+i24 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[7]
+i25 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[6]
+i26 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[5]
+i27 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[4]
+i28 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[3]
+i29 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[2]
+i3 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[28]
+i30 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[1]
+i31 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[0]
+i32 !{$(in_main#0)<x>}.next[31]
+i33 !{$(in_main#0)<x>}.next[30]
+i34 !{$(in_main#0)<x>}.next[29]
+i35 !{$(in_main#0)<x>}.next[28]
+i36 !{$(in_main#0)<x>}.next[27]
+i37 !{$(in_main#0)<x>}.next[26]
+i38 !{$(in_main#0)<x>}.next[25]
+i39 !{$(in_main#0)<x>}.next[24]
+i4 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[27]
+i40 !{$(in_main#0)<x>}.next[23]
+i41 !{$(in_main#0)<x>}.next[22]
+i42 !{$(in_main#0)<x>}.next[21]
+i43 !{$(in_main#0)<x>}.next[20]
+i44 !{$(in_main#0)<x>}.next[19]
+i45 !{$(in_main#0)<x>}.next[18]
+i46 !{$(in_main#0)<x>}.next[17]
+i47 !{$(in_main#0)<x>}.next[16]
+i48 !{$(in_main#0)<x>}.next[15]
+i49 !{$(in_main#0)<x>}.next[14]
+i5 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[26]
+i50 !{$(in_main#0)<x>}.next[13]
+i51 !{$(in_main#0)<x>}.next[12]
+i52 !{$(in_main#0)<x>}.next[11]
+i53 !{$(in_main#0)<x>}.next[10]
+i54 !{$(in_main#0)<x>}.next[9]
+i55 !{$(in_main#0)<x>}.next[8]
+i56 !{$(in_main#0)<x>}.next[7]
+i57 !{$(in_main#0)<x>}.next[6]
+i58 !{$(in_main#0)<x>}.next[5]
+i59 !{$(in_main#0)<x>}.next[4]
+i6 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[25]
+i60 !{$(in_main#0)<x>}.next[3]
+i61 !{$(in_main#0)<x>}.next[2]
+i62 !{$(in_main#0)<x>}.next[1]
+i63 !{$(in_main#0)<x>}.next[0]
+i64 !pc[0].next
+i65 !pc[1].next
+i66 !pc[2].next
+i67 valid
+i68 reset0
+i69 !pc[2]
+i7 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[24]
+i70 !pc[1]
+i71 !pc[0]
+i72 !{$(in_main#0)<x>}[31]
+i73 !{$(in_main#0)<x>}[30]
+i74 !{$(in_main#0)<x>}[29]
+i75 !{$(in_main#0)<x>}[28]
+i76 !{$(in_main#0)<x>}[27]
+i77 !{$(in_main#0)<x>}[26]
+i78 !{$(in_main#0)<x>}[25]
+i79 !{$(in_main#0)<x>}[24]
+i8 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[23]
+i80 !{$(in_main#0)<x>}[23]
+i81 !{$(in_main#0)<x>}[22]
+i82 !{$(in_main#0)<x>}[21]
+i83 !{$(in_main#0)<x>}[20]
+i84 !{$(in_main#0)<x>}[19]
+i85 !{$(in_main#0)<x>}[18]
+i86 !{$(in_main#0)<x>}[17]
+i87 !{$(in_main#0)<x>}[16]
+i88 !{$(in_main#0)<x>}[15]
+i89 !{$(in_main#0)<x>}[14]
+i9 !{$(in_main#0)<$(in___VERIFIER_nondet_int#0)<h#<__VERIFIER_nondet_int.return>>>}[22]
+i90 !{$(in_main#0)<x>}[13]
+i91 !{$(in_main#0)<x>}[12]
+i92 !{$(in_main#0)<x>}[11]
+i93 !{$(in_main#0)<x>}[10]
+i94 !{$(in_main#0)<x>}[9]
+i95 !{$(in_main#0)<x>}[8]
+i96 !{$(in_main#0)<x>}[7]
+i97 !{$(in_main#0)<x>}[6]
+i98 !{$(in_main#0)<x>}[5]
+i99 !{$(in_main#0)<x>}[4]
+o0 B_0
+o1 next_valid
+o10 next_!{$(in_main#0)<x>}[27]
+o11 next_!{$(in_main#0)<x>}[26]
+o12 next_!{$(in_main#0)<x>}[25]
+o13 next_!{$(in_main#0)<x>}[24]
+o14 next_!{$(in_main#0)<x>}[23]
+o15 next_!{$(in_main#0)<x>}[22]
+o16 next_!{$(in_main#0)<x>}[21]
+o17 next_!{$(in_main#0)<x>}[20]
+o18 next_!{$(in_main#0)<x>}[19]
+o19 next_!{$(in_main#0)<x>}[18]
+o2 next_reset0
+o20 next_!{$(in_main#0)<x>}[17]
+o21 next_!{$(in_main#0)<x>}[16]
+o22 next_!{$(in_main#0)<x>}[15]
+o23 next_!{$(in_main#0)<x>}[14]
+o24 next_!{$(in_main#0)<x>}[13]
+o25 next_!{$(in_main#0)<x>}[12]
+o26 next_!{$(in_main#0)<x>}[11]
+o27 next_!{$(in_main#0)<x>}[10]
+o28 next_!{$(in_main#0)<x>}[9]
+o29 next_!{$(in_main#0)<x>}[8]
+o3 next_!pc[2]
+o30 next_!{$(in_main#0)<x>}[7]
+o31 next_!{$(in_main#0)<x>}[6]
+o32 next_!{$(in_main#0)<x>}[5]
+o33 next_!{$(in_main#0)<x>}[4]
+o34 next_!{$(in_main#0)<x>}[3]
+o35 next_!{$(in_main#0)<x>}[2]
+o36 next_!{$(in_main#0)<x>}[1]
+o37 next_!{$(in_main#0)<x>}[0]
+o4 next_!pc[1]
+o5 next_!pc[0]
+o6 next_!{$(in_main#0)<x>}[31]
+o7 next_!{$(in_main#0)<x>}[30]
+o8 next_!{$(in_main#0)<x>}[29]
+o9 next_!{$(in_main#0)<x>}[28]
+c
+mutation:de_morgan_flip_gate_352_ref_758

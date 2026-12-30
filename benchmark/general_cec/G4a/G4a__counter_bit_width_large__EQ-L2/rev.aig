@@ -1,0 +1,749 @@
+aig 1509 255 0 215 1254
+624
+637
+643
+649
+655
+661
+667
+673
+679
+685
+691
+704
+716
+728
+740
+944
+960
+972
+988
+1000
+1016
+1028
+1044
+1056
+1072
+1085
+1102
+1118
+1130
+1138
+1179
+1188
+1198
+1208
+1218
+1228
+1238
+1248
+1259
+1269
+1279
+1289
+1299
+1309
+1319
+1325
+1333
+1339
+1345
+1351
+1357
+1363
+1369
+1375
+1381
+1387
+1393
+1399
+1405
+1411
+1446
+1454
+1468
+1474
+1481
+1487
+1493
+1499
+1505
+1511
+1517
+1523
+1529
+1535
+1541
+1547
+1553
+1559
+1565
+1570
+1581
+1587
+1593
+1599
+1605
+1611
+1617
+1623
+1629
+1635
+1641
+1647
+1653
+1659
+1669
+1675
+1681
+1687
+1693
+1699
+1705
+1711
+1717
+1723
+1729
+1735
+1741
+1747
+1764
+1770
+1777
+1783
+1789
+1795
+1801
+1807
+1813
+1819
+1825
+1831
+1837
+1843
+1849
+1855
+1861
+1873
+1885
+1897
+1909
+1921
+1933
+1945
+1957
+1969
+1981
+1993
+2005
+2017
+2029
+2041
+2053
+2260
+2276
+2288
+2304
+2316
+2332
+2344
+2360
+2372
+2388
+2401
+2418
+2434
+2446
+2459
+2471
+2483
+2495
+2507
+2519
+2531
+2543
+2555
+2567
+2579
+2591
+2603
+2615
+2627
+2639
+2647
+2653
+2659
+2665
+2671
+2677
+2683
+2689
+2695
+2701
+2712
+2724
+2736
+2748
+2789
+2798
+2808
+2818
+2828
+2838
+2848
+2858
+2869
+2879
+2889
+2899
+2909
+2919
+2929
+2935
+2941
+2947
+2953
+2959
+2965
+2971
+2977
+2983
+2989
+2995
+3001
+3007
+3013
+3019
+ïòäõéğ„…ˆŠ‹’“–—”•›·º·º·ÎÀÁ>şdÓ£¡ÜÌ¤	Ÿ¢ ›™œ!— š'•&˜-“,–3‘2”98’–”œ´EIŒ’¨²QUŠ´°]aˆ&À®im†q„„ÿ‘„ˆ‘‚—‘‡‘Š–¡‘‘¤Ÿ‘¯‘¯‘¦§Ä¹‘ÈÂÂË‘ÆÖÓ‘Ï‘>·ØŞâÖ«Úé
+ŞõŞú
+"â‡%âŠ
+.æ—1æš
+:ê§=êª
+Fî·Iîº
+ÂÂ¹È½‚ĞĞÉÍ€*²+²ÕÙş;CèèåéüR¢S¢ñõúck€€…øz’{’‘ö‹“˜˜¡ô¢‚£‚©­ò³º°°¹ÇòÊòÃÅñÉîÜäÊÊ×ÛìğøÙ×ç‹ ãïóê‰ÀâìÎÒÖÚŞâæêîòöúş‚‡…ÅÇC‚ÏÑ@şÙÛ>'ú&ãå<3ö2íï:?ò>÷ù8KîJƒ6WêV‹4‘3eæe±›1qâq¯¥/}Ş}­¯-‰Ú‰«¹+•Ö•©Ã)¡Ò¡§Í'ù­¥×%ƒ×†~‚	Œ€€	‚ş”„ü˜†úœˆ ø Š&ö¤Œ,ô¨2ò¬8ğ°’>î´”Dì¸–Jê¼˜Pè±	µ	·	¶	½	¾	Ë
+¶	Î	œ¿
+ä
+®´)Ä
+#Ï
+€
+vH°	†
+tN®	Œ
+rT¬	’
+pZª	˜
+n`¨	
+lf¦	¤
+jl¤	ª
+hr¢	°
+fx 	¶
+d~	¼
+b„œ	Â
+`Šš	È
+^˜	Î
+\––	¬¢®
+œ—ˆ¶ö	µ
+ô		³
+ò	±
+ğ	¯
+î	­
+ ì	!«
+&ê	'©
+,è	-§
+2æ	3¥
+8ä	9£
+>â	?¡
+Dà	EŸ
+JŞ	K
+PÜ	Q›
+‹ì^š	ñ
+˜		ï
+–	í
+”	ë
+’	é
+ 	!ç
+&	'å
+,Œ	-ã
+2Š	3á
+8ˆ	9ß
+>†	?İ
+D„	EÛ
+J‚	KÙ
+P€	Q×
+¤ÂĞ¨„¬«„›˜Ô‘†BÄ€ŠDÊşFĞü’HÖú–JÜøšLâöNèô¢Pîò¦RôğªTúî®V€ì²X†ê¶ZŒèº\’æ‚šš‰ı Œœ¦‡‡ ¬–²…‘"¸  ¾ƒ›$Äª¢Ê¥&Ğ´¤Öÿ¯(Ü¾¦âı¹*èÈ¨îûÃ,ôÒªúùÍ.€Ü¬†÷×0Œæ®’õá2˜ğ°óë4¤ú²ªñõ6°„´¶ïÿ8¼¶Âí‰:È˜¸Îë“<Ô™ÁšÚÊÍƒËƒçƒÜØàôäçƒïƒíƒñƒö‹ƒŠ‚‹‚˜„Ÿƒ›ƒ¥ƒ±ƒ°¯ƒ´>•®´¸ ¬°Á´Í´Ò
+$¸ß'¸â
+0¼ï3¼ò
+<Àÿ?À‚
+HÄKÄ’
+ššËÊÏ˜¨¨Ûß–*Š+Šçë”;CÀÀ÷û’RúSúƒ‡ckØØ“—zê{êŸ£Œ‹“ğğ¯³Š¢Ú£Ú»¿ˆ³ºˆˆËÇÊÊÊÕ×‡Û„Üæä¢¢éí‚ğú¯±ù»…€Æ<À­‹¶ÊÒ:Ì«•¸ÖŞ8Ø©Ÿºâê6ä§©¼îö4ğ¥³¾ú‚2ü£½À†0ˆ¡ÇÂ’š.”ŸÑÄ¦, ÛÆª²*¬›åÈ¶¾(¸™ïÊÂÊ&Ä—ùÌÎÖ$Ğ•ƒÎÚâ"Ü“Ğæî è‘—Òòúô¡ÔşÉßò4¤Ñİ¢×Û İÙã×œéÕ šïÓ&˜õÑ,–ûÏ2”Í8’Œ°‹Ê˜œ¼œ—›È¤šÈš£§Æ°˜Ô˜¯³ÄÔØÜàäèìğôøü€„ˆ‹³—ˆ½¥š„Ç­œ'€&Ñµ3ü2Û½ ?ø>åÅ¢KôJïÍ¤WğVùÕ¦Ø§eìeŸà©qèqè«}ä}›ğ­‰à‰™ø¯•Ü•—€±¡Ø¡•ˆ³ÿ­“µ‰?®Zö ´XüºV‚œÀTˆšÆR˜ÌP”–ÒNš”ØL ’ŞJ¦äH¬êF²ŒğD¸ŠöB¾ˆü@Ä†i0 ap_clk
+i1 ap_rst
+i2 out_V[13]
+i3 out_V[12]
+i4 out_V[11]
+i5 out_V[10]
+i6 out_V[9]
+i7 out_V[8]
+i8 out_V[7]
+i9 out_V[6]
+i10 out_V[5]
+i11 out_V[4]
+i12 out_V[3]
+i13 out_V[2]
+i14 out_V[1]
+i15 out_V[0]
+i16 out_V_ap_vld
+i17 seed_V[15]
+i18 seed_V[14]
+i19 seed_V[13]
+i20 seed_V[12]
+i21 seed_V[11]
+i22 seed_V[10]
+i23 seed_V[9]
+i24 seed_V[8]
+i25 seed_V[7]
+i26 seed_V[6]
+i27 seed_V[5]
+i28 seed_V[4]
+i29 seed_V[3]
+i30 seed_V[2]
+i31 seed_V[1]
+i32 seed_V[0]
+i33 pi_33
+i34 pi_34
+i35 pi_35
+i36 pi_36
+i37 pi_37
+i38 pi_38
+i39 pi_39
+i40 pi_40
+i41 u2.limit_V_2_reg_220[13]
+i42 u2.limit_V_2_reg_220[12]
+i43 u2.limit_V_2_reg_220[11]
+i44 u2.limit_V_2_reg_220[10]
+i45 u2.limit_V_2_reg_220[9]
+i46 u2.limit_V_2_reg_220[8]
+i47 u2.limit_V_2_reg_220[7]
+i48 u2.limit_V_2_reg_220[6]
+i49 u2.limit_V_2_reg_220[5]
+i50 u2.limit_V_2_reg_220[4]
+i51 u2.limit_V_2_reg_220[3]
+i52 u2.limit_V_2_reg_220[2]
+i53 u2.limit_V_2_reg_220[1]
+i54 u2.limit_V_2_reg_220[0]
+i55 u2.select_ln879_1_reg_225[13]
+i56 u2.select_ln879_1_reg_225[12]
+i57 u2.select_ln879_1_reg_225[11]
+i58 u2.select_ln879_1_reg_225[10]
+i59 u2.select_ln879_1_reg_225[9]
+i60 u2.select_ln879_1_reg_225[8]
+i61 u2.select_ln879_1_reg_225[7]
+i62 u2.select_ln879_1_reg_225[6]
+i63 u2.select_ln879_1_reg_225[5]
+i64 u2.select_ln879_1_reg_225[4]
+i65 u2.select_ln879_1_reg_225[3]
+i66 u2.select_ln879_1_reg_225[2]
+i67 u2.select_ln879_1_reg_225[1]
+i68 u2.select_ln879_1_reg_225[0]
+i69 v1_buf
+i70 u2.add_ln320_reg_212[15]
+i71 u2.add_ln320_reg_212[14]
+i72 u2.add_ln320_reg_212[13]
+i73 u2.add_ln320_reg_212[12]
+i74 u2.add_ln320_reg_212[11]
+i75 u2.add_ln320_reg_212[10]
+i76 u2.add_ln320_reg_212[9]
+i77 u2.add_ln320_reg_212[8]
+i78 u2.add_ln320_reg_212[7]
+i79 u2.add_ln320_reg_212[6]
+i80 u2.add_ln320_reg_212[5]
+i81 u2.add_ln320_reg_212[4]
+i82 u2.add_ln320_reg_212[3]
+i83 u2.add_ln320_reg_212[2]
+i84 u2.add_ln320_reg_212[1]
+i85 u2.add_ln320_reg_212[0]
+i86 u1.limit_V_1_reg_76[13]
+i87 u1.limit_V_1_reg_76[12]
+i88 u1.limit_V_1_reg_76[11]
+i89 u1.limit_V_1_reg_76[10]
+i90 u1.limit_V_1_reg_76[9]
+i91 u1.limit_V_1_reg_76[8]
+i92 u1.limit_V_1_reg_76[7]
+i93 u1.limit_V_1_reg_76[6]
+i94 u1.limit_V_1_reg_76[5]
+i95 u1.limit_V_1_reg_76[4]
+i96 u1.limit_V_1_reg_76[3]
+i97 u1.limit_V_1_reg_76[2]
+i98 u1.limit_V_1_reg_76[1]
+i99 u1.limit_V_1_reg_76[0]
+i100 u2.ap_CS_fsm[4]
+i101 u2.ap_CS_fsm[3]
+i102 u2.ap_CS_fsm[2]
+i103 u2.ap_CS_fsm[1]
+i104 u2.ap_CS_fsm[0]
+i105 u2.limit_V_1_reg_76[13]
+i106 u2.limit_V_1_reg_76[12]
+i107 u2.limit_V_1_reg_76[11]
+i108 u2.limit_V_1_reg_76[10]
+i109 u2.limit_V_1_reg_76[9]
+i110 u2.limit_V_1_reg_76[8]
+i111 u2.limit_V_1_reg_76[7]
+i112 u2.limit_V_1_reg_76[6]
+i113 u2.limit_V_1_reg_76[5]
+i114 u2.limit_V_1_reg_76[4]
+i115 u2.limit_V_1_reg_76[3]
+i116 u2.limit_V_1_reg_76[2]
+i117 u2.limit_V_1_reg_76[1]
+i118 u2.limit_V_1_reg_76[0]
+i119 v2_buf
+i120 counter_output1_buf[13]
+i121 counter_output1_buf[12]
+i122 counter_output1_buf[11]
+i123 counter_output1_buf[10]
+i124 counter_output1_buf[9]
+i125 counter_output1_buf[8]
+i126 counter_output1_buf[7]
+i127 counter_output1_buf[6]
+i128 counter_output1_buf[5]
+i129 counter_output1_buf[4]
+i130 counter_output1_buf[3]
+i131 counter_output1_buf[2]
+i132 counter_output1_buf[1]
+i133 counter_output1_buf[0]
+i134 counter_output2_buf[13]
+i135 counter_output2_buf[12]
+i136 counter_output2_buf[11]
+i137 counter_output2_buf[10]
+i138 counter_output2_buf[9]
+i139 counter_output2_buf[8]
+i140 counter_output2_buf[7]
+i141 counter_output2_buf[6]
+i142 counter_output2_buf[5]
+i143 counter_output2_buf[4]
+i144 counter_output2_buf[3]
+i145 counter_output2_buf[2]
+i146 counter_output2_buf[1]
+i147 counter_output2_buf[0]
+i148 u1.ap_CS_fsm[2]
+i149 u1.ap_CS_fsm[1]
+i150 u1.ap_CS_fsm[0]
+i151 u1.p_053_0_reg_87[13]
+i152 u1.p_053_0_reg_87[12]
+i153 u1.p_053_0_reg_87[11]
+i154 u1.p_053_0_reg_87[10]
+i155 u1.p_053_0_reg_87[9]
+i156 u1.p_053_0_reg_87[8]
+i157 u1.p_053_0_reg_87[7]
+i158 u1.p_053_0_reg_87[6]
+i159 u1.p_053_0_reg_87[5]
+i160 u1.p_053_0_reg_87[4]
+i161 u1.p_053_0_reg_87[3]
+i162 u1.p_053_0_reg_87[2]
+i163 u1.p_053_0_reg_87[1]
+i164 u1.p_053_0_reg_87[0]
+i165 u1.limit_V_in_reg_67[15]
+i166 u1.limit_V_in_reg_67[14]
+i167 u1.limit_V_in_reg_67[13]
+i168 u1.limit_V_in_reg_67[12]
+i169 u1.limit_V_in_reg_67[11]
+i170 u1.limit_V_in_reg_67[10]
+i171 u1.limit_V_in_reg_67[9]
+i172 u1.limit_V_in_reg_67[8]
+i173 u1.limit_V_in_reg_67[7]
+i174 u1.limit_V_in_reg_67[6]
+i175 u1.limit_V_in_reg_67[5]
+i176 u1.limit_V_in_reg_67[4]
+i177 u1.limit_V_in_reg_67[3]
+i178 u1.limit_V_in_reg_67[2]
+i179 u1.limit_V_in_reg_67[1]
+i180 u1.limit_V_in_reg_67[0]
+i181 u1.select_ln879_1_reg_225[13]
+i182 u1.select_ln879_1_reg_225[12]
+i183 u1.select_ln879_1_reg_225[11]
+i184 u1.select_ln879_1_reg_225[10]
+i185 u1.select_ln879_1_reg_225[9]
+i186 u1.select_ln879_1_reg_225[8]
+i187 u1.select_ln879_1_reg_225[7]
+i188 u1.select_ln879_1_reg_225[6]
+i189 u1.select_ln879_1_reg_225[5]
+i190 u1.select_ln879_1_reg_225[4]
+i191 u1.select_ln879_1_reg_225[3]
+i192 u1.select_ln879_1_reg_225[2]
+i193 u1.select_ln879_1_reg_225[1]
+i194 u1.select_ln879_1_reg_225[0]
+i195 u2.limit_V_in_reg_67[15]
+i196 u2.limit_V_in_reg_67[14]
+i197 u2.limit_V_in_reg_67[13]
+i198 u2.limit_V_in_reg_67[12]
+i199 u2.limit_V_in_reg_67[11]
+i200 u2.limit_V_in_reg_67[10]
+i201 u2.limit_V_in_reg_67[9]
+i202 u2.limit_V_in_reg_67[8]
+i203 u2.limit_V_in_reg_67[7]
+i204 u2.limit_V_in_reg_67[6]
+i205 u2.limit_V_in_reg_67[5]
+i206 u2.limit_V_in_reg_67[4]
+i207 u2.limit_V_in_reg_67[3]
+i208 u2.limit_V_in_reg_67[2]
+i209 u2.limit_V_in_reg_67[1]
+i210 u2.limit_V_in_reg_67[0]
+i211 u1.limit_V_2_reg_220[13]
+i212 u1.limit_V_2_reg_220[12]
+i213 u1.limit_V_2_reg_220[11]
+i214 u1.limit_V_2_reg_220[10]
+i215 u1.limit_V_2_reg_220[9]
+i216 u1.limit_V_2_reg_220[8]
+i217 u1.limit_V_2_reg_220[7]
+i218 u1.limit_V_2_reg_220[6]
+i219 u1.limit_V_2_reg_220[5]
+i220 u1.limit_V_2_reg_220[4]
+i221 u1.limit_V_2_reg_220[3]
+i222 u1.limit_V_2_reg_220[2]
+i223 u1.limit_V_2_reg_220[1]
+i224 u1.limit_V_2_reg_220[0]
+i225 u1.add_ln320_reg_212[15]
+i226 u1.add_ln320_reg_212[14]
+i227 u1.add_ln320_reg_212[13]
+i228 u1.add_ln320_reg_212[12]
+i229 u1.add_ln320_reg_212[11]
+i230 u1.add_ln320_reg_212[10]
+i231 u1.add_ln320_reg_212[9]
+i232 u1.add_ln320_reg_212[8]
+i233 u1.add_ln320_reg_212[7]
+i234 u1.add_ln320_reg_212[6]
+i235 u1.add_ln320_reg_212[5]
+i236 u1.add_ln320_reg_212[4]
+i237 u1.add_ln320_reg_212[3]
+i238 u1.add_ln320_reg_212[2]
+i239 u1.add_ln320_reg_212[1]
+i240 u1.add_ln320_reg_212[0]
+i241 u2.p_053_0_reg_87[13]
+i242 u2.p_053_0_reg_87[12]
+i243 u2.p_053_0_reg_87[11]
+i244 u2.p_053_0_reg_87[10]
+i245 u2.p_053_0_reg_87[9]
+i246 u2.p_053_0_reg_87[8]
+i247 u2.p_053_0_reg_87[7]
+i248 u2.p_053_0_reg_87[6]
+i249 u2.p_053_0_reg_87[5]
+i250 u2.p_053_0_reg_87[4]
+i251 u2.p_053_0_reg_87[3]
+i252 u2.p_053_0_reg_87[2]
+i253 u2.p_053_0_reg_87[1]
+i254 u2.p_053_0_reg_87[0]
+o0 B_0
+o1 next_u2.limit_V_2_reg_220[13]
+o2 next_u2.limit_V_2_reg_220[12]
+o3 next_u2.limit_V_2_reg_220[11]
+o4 next_u2.limit_V_2_reg_220[10]
+o5 next_u2.limit_V_2_reg_220[9]
+o6 next_u2.limit_V_2_reg_220[8]
+o7 next_u2.limit_V_2_reg_220[7]
+o8 next_u2.limit_V_2_reg_220[6]
+o9 next_u2.limit_V_2_reg_220[5]
+o10 next_u2.limit_V_2_reg_220[4]
+o11 next_u2.limit_V_2_reg_220[3]
+o12 next_u2.limit_V_2_reg_220[2]
+o13 next_u2.limit_V_2_reg_220[1]
+o14 next_u2.limit_V_2_reg_220[0]
+o15 next_u2.select_ln879_1_reg_225[13]
+o16 next_u2.select_ln879_1_reg_225[12]
+o17 next_u2.select_ln879_1_reg_225[11]
+o18 next_u2.select_ln879_1_reg_225[10]
+o19 next_u2.select_ln879_1_reg_225[9]
+o20 next_u2.select_ln879_1_reg_225[8]
+o21 next_u2.select_ln879_1_reg_225[7]
+o22 next_u2.select_ln879_1_reg_225[6]
+o23 next_u2.select_ln879_1_reg_225[5]
+o24 next_u2.select_ln879_1_reg_225[4]
+o25 next_u2.select_ln879_1_reg_225[3]
+o26 next_u2.select_ln879_1_reg_225[2]
+o27 next_u2.select_ln879_1_reg_225[1]
+o28 next_u2.select_ln879_1_reg_225[0]
+o29 next_v1_buf
+o30 next_u2.add_ln320_reg_212[15]
+o31 next_u2.add_ln320_reg_212[14]
+o32 next_u2.add_ln320_reg_212[13]
+o33 next_u2.add_ln320_reg_212[12]
+o34 next_u2.add_ln320_reg_212[11]
+o35 next_u2.add_ln320_reg_212[10]
+o36 next_u2.add_ln320_reg_212[9]
+o37 next_u2.add_ln320_reg_212[8]
+o38 next_u2.add_ln320_reg_212[7]
+o39 next_u2.add_ln320_reg_212[6]
+o40 next_u2.add_ln320_reg_212[5]
+o41 next_u2.add_ln320_reg_212[4]
+o42 next_u2.add_ln320_reg_212[3]
+o43 next_u2.add_ln320_reg_212[2]
+o44 next_u2.add_ln320_reg_212[1]
+o45 next_u2.add_ln320_reg_212[0]
+o46 next_u1.limit_V_1_reg_76[13]
+o47 next_u1.limit_V_1_reg_76[12]
+o48 next_u1.limit_V_1_reg_76[11]
+o49 next_u1.limit_V_1_reg_76[10]
+o50 next_u1.limit_V_1_reg_76[9]
+o51 next_u1.limit_V_1_reg_76[8]
+o52 next_u1.limit_V_1_reg_76[7]
+o53 next_u1.limit_V_1_reg_76[6]
+o54 next_u1.limit_V_1_reg_76[5]
+o55 next_u1.limit_V_1_reg_76[4]
+o56 next_u1.limit_V_1_reg_76[3]
+o57 next_u1.limit_V_1_reg_76[2]
+o58 next_u1.limit_V_1_reg_76[1]
+o59 next_u1.limit_V_1_reg_76[0]
+o60 next_u2.ap_CS_fsm[4]
+o61 next_u2.ap_CS_fsm[3]
+o62 next_u2.ap_CS_fsm[2]
+o63 next_u2.ap_CS_fsm[1]
+o64 next_u2.ap_CS_fsm[0]
+o65 next_u2.limit_V_1_reg_76[13]
+o66 next_u2.limit_V_1_reg_76[12]
+o67 next_u2.limit_V_1_reg_76[11]
+o68 next_u2.limit_V_1_reg_76[10]
+o69 next_u2.limit_V_1_reg_76[9]
+o70 next_u2.limit_V_1_reg_76[8]
+o71 next_u2.limit_V_1_reg_76[7]
+o72 next_u2.limit_V_1_reg_76[6]
+o73 next_u2.limit_V_1_reg_76[5]
+o74 next_u2.limit_V_1_reg_76[4]
+o75 next_u2.limit_V_1_reg_76[3]
+o76 next_u2.limit_V_1_reg_76[2]
+o77 next_u2.limit_V_1_reg_76[1]
+o78 next_u2.limit_V_1_reg_76[0]
+o79 next_v2_buf
+o80 next_counter_output1_buf[13]
+o81 next_counter_output1_buf[12]
+o82 next_counter_output1_buf[11]
+o83 next_counter_output1_buf[10]
+o84 next_counter_output1_buf[9]
+o85 next_counter_output1_buf[8]
+o86 next_counter_output1_buf[7]
+o87 next_counter_output1_buf[6]
+o88 next_counter_output1_buf[5]
+o89 next_counter_output1_buf[4]
+o90 next_counter_output1_buf[3]
+o91 next_counter_output1_buf[2]
+o92 next_counter_output1_buf[1]
+o93 next_counter_output1_buf[0]
+o94 next_counter_output2_buf[13]
+o95 next_counter_output2_buf[12]
+o96 next_counter_output2_buf[11]
+o97 next_counter_output2_buf[10]
+o98 next_counter_output2_buf[9]
+o99 next_counter_output2_buf[8]
+o100 next_counter_output2_buf[7]
+o101 next_counter_output2_buf[6]
+o102 next_counter_output2_buf[5]
+o103 next_counter_output2_buf[4]
+o104 next_counter_output2_buf[3]
+o105 next_counter_output2_buf[2]
+o106 next_counter_output2_buf[1]
+o107 next_counter_output2_buf[0]
+o108 next_u1.ap_CS_fsm[2]
+o109 next_u1.ap_CS_fsm[1]
+o110 next_u1.ap_CS_fsm[0]
+o111 next_u1.p_053_0_reg_87[13]
+o112 next_u1.p_053_0_reg_87[12]
+o113 next_u1.p_053_0_reg_87[11]
+o114 next_u1.p_053_0_reg_87[10]
+o115 next_u1.p_053_0_reg_87[9]
+o116 next_u1.p_053_0_reg_87[8]
+o117 next_u1.p_053_0_reg_87[7]
+o118 next_u1.p_053_0_reg_87[6]
+o119 next_u1.p_053_0_reg_87[5]
+o120 next_u1.p_053_0_reg_87[4]
+o121 next_u1.p_053_0_reg_87[3]
+o122 next_u1.p_053_0_reg_87[2]
+o123 next_u1.p_053_0_reg_87[1]
+o124 next_u1.p_053_0_reg_87[0]
+o125 next_u1.limit_V_in_reg_67[15]
+o126 next_u1.limit_V_in_reg_67[14]
+o127 next_u1.limit_V_in_reg_67[13]
+o128 next_u1.limit_V_in_reg_67[12]
+o129 next_u1.limit_V_in_reg_67[11]
+o130 next_u1.limit_V_in_reg_67[10]
+o131 next_u1.limit_V_in_reg_67[9]
+o132 next_u1.limit_V_in_reg_67[8]
+o133 next_u1.limit_V_in_reg_67[7]
+o134 next_u1.limit_V_in_reg_67[6]
+o135 next_u1.limit_V_in_reg_67[5]
+o136 next_u1.limit_V_in_reg_67[4]
+o137 next_u1.limit_V_in_reg_67[3]
+o138 next_u1.limit_V_in_reg_67[2]
+o139 next_u1.limit_V_in_reg_67[1]
+o140 next_u1.limit_V_in_reg_67[0]
+o141 next_u1.select_ln879_1_reg_225[13]
+o142 next_u1.select_ln879_1_reg_225[12]
+o143 next_u1.select_ln879_1_reg_225[11]
+o144 next_u1.select_ln879_1_reg_225[10]
+o145 next_u1.select_ln879_1_reg_225[9]
+o146 next_u1.select_ln879_1_reg_225[8]
+o147 next_u1.select_ln879_1_reg_225[7]
+o148 next_u1.select_ln879_1_reg_225[6]
+o149 next_u1.select_ln879_1_reg_225[5]
+o150 next_u1.select_ln879_1_reg_225[4]
+o151 next_u1.select_ln879_1_reg_225[3]
+o152 next_u1.select_ln879_1_reg_225[2]
+o153 next_u1.select_ln879_1_reg_225[1]
+o154 next_u1.select_ln879_1_reg_225[0]
+o155 next_u2.limit_V_in_reg_67[15]
+o156 next_u2.limit_V_in_reg_67[14]
+o157 next_u2.limit_V_in_reg_67[13]
+o158 next_u2.limit_V_in_reg_67[12]
+o159 next_u2.limit_V_in_reg_67[11]
+o160 next_u2.limit_V_in_reg_67[10]
+o161 next_u2.limit_V_in_reg_67[9]
+o162 next_u2.limit_V_in_reg_67[8]
+o163 next_u2.limit_V_in_reg_67[7]
+o164 next_u2.limit_V_in_reg_67[6]
+o165 next_u2.limit_V_in_reg_67[5]
+o166 next_u2.limit_V_in_reg_67[4]
+o167 next_u2.limit_V_in_reg_67[3]
+o168 next_u2.limit_V_in_reg_67[2]
+o169 next_u2.limit_V_in_reg_67[1]
+o170 next_u2.limit_V_in_reg_67[0]
+o171 next_u1.limit_V_2_reg_220[13]
+o172 next_u1.limit_V_2_reg_220[12]
+o173 next_u1.limit_V_2_reg_220[11]
+o174 next_u1.limit_V_2_reg_220[10]
+o175 next_u1.limit_V_2_reg_220[9]
+o176 next_u1.limit_V_2_reg_220[8]
+o177 next_u1.limit_V_2_reg_220[7]
+o178 next_u1.limit_V_2_reg_220[6]
+o179 next_u1.limit_V_2_reg_220[5]
+o180 next_u1.limit_V_2_reg_220[4]
+o181 next_u1.limit_V_2_reg_220[3]
+o182 next_u1.limit_V_2_reg_220[2]
+o183 next_u1.limit_V_2_reg_220[1]
+o184 next_u1.limit_V_2_reg_220[0]
+o185 next_u1.add_ln320_reg_212[15]
+o186 next_u1.add_ln320_reg_212[14]
+o187 next_u1.add_ln320_reg_212[13]
+o188 next_u1.add_ln320_reg_212[12]
+o189 next_u1.add_ln320_reg_212[11]
+o190 next_u1.add_ln320_reg_212[10]
+o191 next_u1.add_ln320_reg_212[9]
+o192 next_u1.add_ln320_reg_212[8]
+o193 next_u1.add_ln320_reg_212[7]
+o194 next_u1.add_ln320_reg_212[6]
+o195 next_u1.add_ln320_reg_212[5]
+o196 next_u1.add_ln320_reg_212[4]
+o197 next_u1.add_ln320_reg_212[3]
+o198 next_u1.add_ln320_reg_212[2]
+o199 next_u1.add_ln320_reg_212[1]
+o200 next_u1.add_ln320_reg_212[0]
+o201 next_u2.p_053_0_reg_87[13]
+o202 next_u2.p_053_0_reg_87[12]
+o203 next_u2.p_053_0_reg_87[11]
+o204 next_u2.p_053_0_reg_87[10]
+o205 next_u2.p_053_0_reg_87[9]
+o206 next_u2.p_053_0_reg_87[8]
+o207 next_u2.p_053_0_reg_87[7]
+o208 next_u2.p_053_0_reg_87[6]
+o209 next_u2.p_053_0_reg_87[5]
+o210 next_u2.p_053_0_reg_87[4]
+o211 next_u2.p_053_0_reg_87[3]
+o212 next_u2.p_053_0_reg_87[2]
+o213 next_u2.p_053_0_reg_87[1]
+o214 next_u2.p_053_0_reg_87[0]
+c
+/home/zhangxd/general_cec_eval/benchmarks/main/G4a/G4a__counter_bit_width_large__EQ-L2/gold 
+This file was written by ABC on Tue Dec 29 03:35:23 2026
+For information about AIGER format, refer to http://fmv.jku.at/aiger

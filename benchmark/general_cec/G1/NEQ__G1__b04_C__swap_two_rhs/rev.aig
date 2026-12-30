@@ -1,0 +1,237 @@
+aig 622 77 0 74 545
+42
+40
+38
+36
+34
+32
+30
+28
+1245
+1241
+1237
+1233
+1229
+1225
+1221
+1217
+1189
+1185
+1181
+1177
+1173
+1169
+1165
+1161
+1073
+1069
+1065
+1061
+1057
+1053
+1049
+1045
+959
+955
+951
+947
+943
+939
+935
+931
+927
+923
+919
+915
+911
+907
+903
+899
+895
+891
+887
+883
+879
+875
+871
+867
+863
+859
+855
+851
+847
+843
+839
+835
+831
+821
+811
+801
+791
+783
+775
+767
+643
+1038
+ñä	ä
+ävzy}Çä!ä!ä"0äø6Ω?ä6:÷öóòîîõõ§®ØØ"æ”ƒ—Õ6ì<ÜëÿBñÓ2ñìËD¶	˛4
+ÆïÄFæñ6¬óîH“™8¬-®JÊæ:⁄+ºL¯–>Ë)∆NîÏ<$(+! JJdd~~òùõùëèwu]"[)C,A0#!	0PPQ'%-/∂£¶∞≤¥∂
+∏∫ºæ¿¬ƒ∆» Ã Œ"–$“&‘(÷*ÿ,⁄.‹0ﬁ2™4¨6Æ8∞:≤<¥>∂@∏AÊ‰‚‡
+ﬁ‹⁄ÿÈ¸◊ü•´
+±∏íè·ãÑ~
+xrkn$ë≤µÂ˘=£Aú Eñ$Iê(ä*"É$Ü,±ÑÜàä
+åéêí>| 6c
+»8i∆:o‹$s>"ﬁ*yèD,‡2ÅóJ6‚:yüQ@‰BÅßYæ÷˛¬‘Ä∆“Ç ËÑŒÍÜ“Ïà÷Óä⁄åﬁÚé‚ÙêÊˆíÍ¯îÓ˙ñÚ¸òˆ˛ö˙Äú˛ÇûÇÑ†ÜÜ¢äà§éä¶íå®ñé™öê¨ûíÆ¢î∞¶ñ≤™ò¥Æö∂≤ú∏∂û∫∫†ºßß¨Æ∞≤
+¥∂∏∫ë;á;¿àê9ê9ô;ô;§9§9≠;≠;∏9∑;¬9¡;6ÛN±N≥P	µR∑TπVªXΩZø\Ä)Û+¯)˝+˝+à)à)ë+ë+ú)ú)•+•+Ø+∞)6]“÷€›ﬂ·	„ÂÁÈ‘tµ∑	πªΩø¡ √"<—òÈÎÌÔ	ÒÛı˜O—¢	ß	©		´	≠	Ø	±	≥	 µ	"i0 RESTART
+i1 AVERAGE
+i10 DATA_IN_0_
+i11 STATO_REG_0__SCAN_IN
+i12 STATO_REG_1__SCAN_IN
+i13 DATA_OUT_REG_0__SCAN_IN
+i14 DATA_OUT_REG_1__SCAN_IN
+i15 DATA_OUT_REG_2__SCAN_IN
+i16 DATA_OUT_REG_3__SCAN_IN
+i17 DATA_OUT_REG_4__SCAN_IN
+i18 DATA_OUT_REG_5__SCAN_IN
+i19 DATA_OUT_REG_6__SCAN_IN
+i2 ENABLE
+i20 DATA_OUT_REG_7__SCAN_IN
+i21 REG4_REG_0__SCAN_IN
+i22 REG4_REG_1__SCAN_IN
+i23 REG4_REG_2__SCAN_IN
+i24 RMAX_REG_7__SCAN_IN
+i25 RMAX_REG_6__SCAN_IN
+i26 RMAX_REG_5__SCAN_IN
+i27 RMAX_REG_4__SCAN_IN
+i28 RMAX_REG_3__SCAN_IN
+i29 RMAX_REG_2__SCAN_IN
+i3 DATA_IN_7_
+i30 RMAX_REG_1__SCAN_IN
+i31 RMAX_REG_0__SCAN_IN
+i32 RMIN_REG_7__SCAN_IN
+i33 RMIN_REG_6__SCAN_IN
+i34 RMIN_REG_5__SCAN_IN
+i35 RMIN_REG_4__SCAN_IN
+i36 RMIN_REG_3__SCAN_IN
+i37 RMIN_REG_2__SCAN_IN
+i38 RMIN_REG_1__SCAN_IN
+i39 RMIN_REG_0__SCAN_IN
+i4 DATA_IN_6_
+i40 RLAST_REG_7__SCAN_IN
+i41 RLAST_REG_6__SCAN_IN
+i42 RLAST_REG_5__SCAN_IN
+i43 RLAST_REG_4__SCAN_IN
+i44 RLAST_REG_3__SCAN_IN
+i45 RLAST_REG_2__SCAN_IN
+i46 RLAST_REG_1__SCAN_IN
+i47 RLAST_REG_0__SCAN_IN
+i48 REG1_REG_7__SCAN_IN
+i49 REG1_REG_6__SCAN_IN
+i5 DATA_IN_5_
+i50 REG1_REG_5__SCAN_IN
+i51 REG1_REG_4__SCAN_IN
+i52 REG1_REG_3__SCAN_IN
+i53 REG1_REG_2__SCAN_IN
+i54 REG1_REG_1__SCAN_IN
+i55 REG1_REG_0__SCAN_IN
+i56 REG2_REG_7__SCAN_IN
+i57 REG2_REG_6__SCAN_IN
+i58 REG2_REG_5__SCAN_IN
+i59 REG2_REG_4__SCAN_IN
+i6 DATA_IN_4_
+i60 REG2_REG_3__SCAN_IN
+i61 REG2_REG_2__SCAN_IN
+i62 REG2_REG_1__SCAN_IN
+i63 REG2_REG_0__SCAN_IN
+i64 REG3_REG_7__SCAN_IN
+i65 REG3_REG_6__SCAN_IN
+i66 REG3_REG_5__SCAN_IN
+i67 REG3_REG_4__SCAN_IN
+i68 REG3_REG_3__SCAN_IN
+i69 REG3_REG_2__SCAN_IN
+i7 DATA_IN_3_
+i70 REG3_REG_1__SCAN_IN
+i71 REG3_REG_0__SCAN_IN
+i72 REG4_REG_7__SCAN_IN
+i73 REG4_REG_6__SCAN_IN
+i74 REG4_REG_5__SCAN_IN
+i75 REG4_REG_4__SCAN_IN
+i76 REG4_REG_3__SCAN_IN
+i8 DATA_IN_2_
+i9 DATA_IN_1_
+o0 DATA_OUT_REG_7__SCAN_IN
+o1 DATA_OUT_REG_6__SCAN_IN
+o10 U342
+o11 U341
+o12 U340
+o13 U339
+o14 U338
+o15 U337
+o16 U336
+o17 U335
+o18 U334
+o19 U333
+o2 DATA_OUT_REG_5__SCAN_IN
+o20 U332
+o21 U331
+o22 U330
+o23 U329
+o24 U328
+o25 U327
+o26 U326
+o27 U325
+o28 U324
+o29 U323
+o3 DATA_OUT_REG_4__SCAN_IN
+o30 U322
+o31 U321
+o32 U320
+o33 U319
+o34 U318
+o35 U317
+o36 U316
+o37 U315
+o38 U314
+o39 U313
+o4 DATA_OUT_REG_3__SCAN_IN
+o40 U312
+o41 U311
+o42 U310
+o43 U309
+o44 U308
+o45 U307
+o46 U306
+o47 U305
+o48 U304
+o49 U303
+o5 DATA_OUT_REG_2__SCAN_IN
+o50 U302
+o51 U301
+o52 U300
+o53 U299
+o54 U298
+o55 U297
+o56 U296
+o57 U295
+o58 U294
+o59 U293
+o6 DATA_OUT_REG_1__SCAN_IN
+o60 U292
+o61 U291
+o62 U290
+o63 U289
+o64 U288
+o65 U287
+o66 U286
+o67 U285
+o68 U284
+o69 U283
+o7 DATA_OUT_REG_0__SCAN_IN
+o70 U282
+o71 U281
+o72 U280
+o73 U375
+o8 U344
+o9 U343
+c
+mutation:de_morgan_flip_gate_276_ref_716

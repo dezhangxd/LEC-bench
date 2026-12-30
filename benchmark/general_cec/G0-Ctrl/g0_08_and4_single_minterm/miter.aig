@@ -1,0 +1,9 @@
+aig 10 4 0 1 6
+21
+i0 pi_0
+i1 pi_1
+i2 pi_2
+i3 pi_3
+o0 miter_or_diff
+c
+canonical_zero_rewrite_or_miter

@@ -1,0 +1,739 @@
+aig 2206 392 0 148 1814
+0
+1074
+4412
+1
+680
+652
+650
+648
+678
+586
+588
+590
+592
+594
+596
+598
+600
+636
+676
+570
+572
+574
+576
+578
+580
+582
+584
+634
+674
+554
+556
+558
+560
+562
+564
+566
+568
+632
+672
+538
+540
+542
+544
+546
+548
+550
+552
+630
+670
+522
+524
+526
+528
+530
+532
+534
+536
+628
+606
+668
+506
+508
+510
+512
+514
+516
+518
+520
+626
+604
+666
+490
+492
+494
+496
+498
+500
+502
+504
+624
+656
+410
+412
+414
+416
+418
+420
+422
+424
+614
+654
+394
+396
+398
+400
+402
+404
+406
+408
+612
+658
+426
+428
+430
+432
+434
+436
+438
+440
+616
+660
+442
+444
+446
+448
+450
+452
+454
+456
+618
+662
+458
+460
+462
+464
+466
+468
+470
+472
+620
+602
+664
+474
+476
+478
+480
+482
+484
+486
+488
+622
+608
+610
+638
+640
+642
+644
+646
+≈√”—√ø—œÉÅëèÅˇèç≥±√¡—–˜ÛÜÉÛÒÅˇ6õôß•óï£°Öû¥µÇÄêéÄ˝éå¿æŒÃæºÃ ‰‚Ú·ﬂÔÌΩªÀ…ªù…«>~™√âù˙ÚÀ
+∆…´õõåÑ÷Ÿ©≠üûñ#,ËÎ≠Ω°Æ¶3<¯˚Øœ£¿∏ENäç±ﬂô–»U^öùß"Fß•˜óË‡n€≥π£âïÒ
+·‹Œ«√–∫Ìö	'ı¶O˚ûÉÉ§aâ†ïëú$?ó¢*q.•ôK›£”—œ”é÷	e“›ú
+ü„î”Îö±ÒñÂ˘í&èˇò,¡ãê8w6∞î±Ö≠∏úπçæöøã∆û«èÃ†Õë‘¢’ì⁄ò€âÊñÁá6@÷Ü◊îŸû¢§ˇ˝˚ï”^É^¨&„¶”$w¨µ≥±Ä∂NÇæ&·ﬂ›‡—í∫6ùñáöáûáûá®áÆá§áâ” ê—éù‚áµsâ÷}Ü˝zLﬂFXÖcøzt≥hu'©ÁööBAòAŒ†>”<8(â¶-Ò∏€ìƒFù¿Æ	∫∫ãñ“	¸÷ë2∂\h é§	Æ≥Páﬂ`î˛∆-º˚ÈÀå¿¿ı¡òéƒ¢¬¥æ´ì≥êÀÕëü∫%ù«¿9¬§."N†Òûöö$ez±†¨	™÷÷
+ÇÚÊºå—”º™	∆°	⁄˚ÜÜ◊Ù(⁄®	‰ã‡∞	Íõ√	„úØ±
+Ù¥	˛±ÉÅëèÈï	bò	ô	Ô	·»Ÿ€
+,ç¢Ñ∏á∂áæá∫áæáæá»áK≥iç£
+›¸ã
+≠
+ÂÜõù∑
+Èê´=î
+Hœ
+ö·ıø¢
+ò◊’ß… 
+√˚˝Ò
+ñÉìëÂïÌ 
+¡àà8Ûëò£µ≥õîµ±ªΩ∂çé‹
+éúú˝≈†ôÕœâÕ¨•·„D0îäºœ—Õó’≤©ÒÛ§∫Ní®⁄ÎÌÅ†õñØhê¬ÙÖµdÄ˛åäÛ¨√‹éÕ0≠Äƒñò¢πØë∑îãœ
+‚˚≥ø¡ª$T◊é®‚ôÜÇÜå‚N–O”∑µ≈√∑”\÷◊¯á˙Ä®"*Î√éáπªüçßÑ˚πtÕª≤ÉÉ^Ã »Ã»¶‹óì`Ö
+Õ	*Â	jØ
+£ôbìîü≠Z•ØbÆµb¥π)√`¬«c±µî	!Õb…5üRÃ ⁄ÿ¬Ç≥£Vùû©∑NØ∑V∂ΩVº√V¬ÀT…”T“◊W¡%€V◊9«≈≈≈≈≈≈≈∆∆XØ∑◊ˇX¥≤¬¿†ñ	ììÂŸåØ®ñô+˛R7
+Õ¥∏3±ØøΩñü∫Ÿ∑Ç¡\ªº«’TÕÅ“Ÿ\ÿﬂ\ﬁ„ÈZÔZÓÛ]›#˜\Û5=?FföÒù%ıÛÒÛÿ˘ „ΩÛÓﬁﬂ‡ÙèŒ Á¢®‡íÜ≠˚ñ·ó„&æô»»ò≈Œ“∆Œ›€€€€€€›•#Ì»Ñ¥å˜Ù¸
+8¨•óª'›âËà
+ÎPÍÒPı˚NÅNÄÖQÔ†
+,ñå˛âüë*ÕÀÁﬂıÛ´•¡øùó≥´6T”«Ô~Ωß√¡¡¡¡√∏πóïïïïó™àΩ≠ﬂ”û°ã@÷º∂ÄŒ“⁄¬ÆÿŒÕ‹œµ•	Qó‹g√—«ßâüâìâßâ‘ÓµâÆa
+æÏUØâ≤‡¡â«âŸâí¬ÜõPÉ®Æ˚›¨¥†ﬁ»Í \ªì	æë	òø	ô¡	¶ºßºæﬂ∆©ÎÀÂï*ëüè•ﬁ≈ﬂ«€’ﬁ”µË	û¯	˜õ√á©¥£ú°â¡°€êøáÖ˚¯ﬂ˚·À≥¬OÔâ⁄ñ[˘â˘âèâèâÿºı¯	&Û∫≠–	íóìôÇ∫Íß¸Àû≈ Zö·¶¨ß¨ïHççÌ†ì´á	Î•´™æ´æ
+ãªÖ	¢£	â› Ö	ø«…ó¨ß	≠©	’P‘∞∞ÊÉ	éÌ	èÔ	‡∫·∫ÆÖˆ¢˜¢∑áÇ©ó√ûÔ°Ò∫ß"RñÚ˙“›¥¨®ï˛é»⁄»¢˛È¸ËØ◊ø≥÷¡ï7»uπ©ˇ
+ÜÙÂîÿ∂≥©ÊÙ®–	ùœ	°¥¡
+ç	'ıÙñ¡’◊ˇ«
+»â¬ÃÃÓ¢Ô¢ùÆï]ª”‰ë≤ï≈«*hÑt˝”@’ïñ€Ô
+ì ≈Â—Ö	∂¥∑¥ê‘îî‡
+Ì	«‡ñ·ñÃ∂Õ∂:„ÚãÛç
+ñî	óî	¢‡Øöò	õò	Ω√
+≈
+É›∑Ó
+íÔ
+í
+Ù…ıÀﬁàﬂàØ	–	∂—	∂	Â¯îîù¶Ë	ıó¢∆çπ‡	Ï	Õ†±˙∂Ç≠¶≈î‚ó‚Å
+œ‘Ú	ÿ‘	Ò‘	‚
+ã««ï
+¿Ÿ¸û…
+£ü˝”’ˇÚ	û–	î‡	ÕØ>œ≈√—œô∑
+ÛÔ«˘ó•Ò˝«∑çãùíõ¯µ˚∑Á	›∞	ÀÄ‹É‹¢“Ôπ«£∂≈	Õ>^ﬁç
+›Ω◊¶®ß®õ«
+ê∆ë∆≥!ìwÔ!&–Æõ–ƒœ‹Ãàÿª´¡Ò¯’æø ¡ 
+4º‡ﬁ‚ÏÑ÷Ê‹≤	Êô!„•	§Ôì!ï!åôó!≤ñåæ‘!‘!œè◊¥´Ï!Ï!ıúáù"õ"
+'÷âƒ©4N¿‘i0 f0_v_next_0[7]
+i1 f0_v_next_0[6]
+i2 f0_v_next_0[5]
+i3 f0_v_next_0[4]
+i4 f0_v_next_0[3]
+i5 f0_v_next_0[2]
+i6 f0_v_next_0[1]
+i7 f0_v_next_0[0]
+i8 f0_v_next_1[7]
+i9 f0_v_next_1[6]
+i10 f0_v_next_1[5]
+i11 f0_v_next_1[4]
+i12 f0_v_next_1[3]
+i13 f0_v_next_1[2]
+i14 f0_v_next_1[1]
+i15 f0_v_next_1[0]
+i16 f0_v_next_2[7]
+i17 f0_v_next_2[6]
+i18 f0_v_next_2[5]
+i19 f0_v_next_2[4]
+i20 f0_v_next_2[3]
+i21 f0_v_next_2[2]
+i22 f0_v_next_2[1]
+i23 f0_v_next_2[0]
+i24 f0_v_next_3[7]
+i25 f0_v_next_3[6]
+i26 f0_v_next_3[5]
+i27 f0_v_next_3[4]
+i28 f0_v_next_3[3]
+i29 f0_v_next_3[2]
+i30 f0_v_next_3[1]
+i31 f0_v_next_3[0]
+i32 f0_v_locked_0[7]
+i33 f0_v_locked_0[6]
+i34 f0_v_locked_0[5]
+i35 f0_v_locked_0[4]
+i36 f0_v_locked_0[3]
+i37 f0_v_locked_0[2]
+i38 f0_v_locked_0[1]
+i39 f0_v_locked_0[0]
+i40 f0_v_locked_1[7]
+i41 f0_v_locked_1[6]
+i42 f0_v_locked_1[5]
+i43 f0_v_locked_1[4]
+i44 f0_v_locked_1[3]
+i45 f0_v_locked_1[2]
+i46 f0_v_locked_1[1]
+i47 f0_v_locked_1[0]
+i48 f0_v_locked_2[7]
+i49 f0_v_locked_2[6]
+i50 f0_v_locked_2[5]
+i51 f0_v_locked_2[4]
+i52 f0_v_locked_2[3]
+i53 f0_v_locked_2[2]
+i54 f0_v_locked_2[1]
+i55 f0_v_locked_2[0]
+i56 f0_v_locked_3[7]
+i57 f0_v_locked_3[6]
+i58 f0_v_locked_3[5]
+i59 f0_v_locked_3[4]
+i60 f0_v_locked_3[3]
+i61 f0_v_locked_3[2]
+i62 f0_v_locked_3[1]
+i63 f0_v_locked_3[0]
+i64 f0_v_tail[7]
+i65 f0_v_tail[6]
+i66 f0_v_tail[5]
+i67 f0_v_tail[4]
+i68 f0_v_tail[3]
+i69 f0_v_tail[2]
+i70 f0_v_tail[1]
+i71 f0_v_tail[0]
+i72 f0_v_pred_P_0[7]
+i73 f0_v_pred_P_0[6]
+i74 f0_v_pred_P_0[5]
+i75 f0_v_pred_P_0[4]
+i76 f0_v_pred_P_0[3]
+i77 f0_v_pred_P_0[2]
+i78 f0_v_pred_P_0[1]
+i79 f0_v_pred_P_0[0]
+i80 f0_v_pred_P_1[7]
+i81 f0_v_pred_P_1[6]
+i82 f0_v_pred_P_1[5]
+i83 f0_v_pred_P_1[4]
+i84 f0_v_pred_P_1[3]
+i85 f0_v_pred_P_1[2]
+i86 f0_v_pred_P_1[1]
+i87 f0_v_pred_P_1[0]
+i88 f0_v_pred_P_2[7]
+i89 f0_v_pred_P_2[6]
+i90 f0_v_pred_P_2[5]
+i91 f0_v_pred_P_2[4]
+i92 f0_v_pred_P_2[3]
+i93 f0_v_pred_P_2[2]
+i94 f0_v_pred_P_2[1]
+i95 f0_v_pred_P_2[0]
+i96 f0_v_pred_P_3[7]
+i97 f0_v_pred_P_3[6]
+i98 f0_v_pred_P_3[5]
+i99 f0_v_pred_P_3[4]
+i100 f0_v_pred_P_3[3]
+i101 f0_v_pred_P_3[2]
+i102 f0_v_pred_P_3[1]
+i103 f0_v_pred_P_3[0]
+i104 f0_a_NCS_P_0
+i105 f0_a_p2_P_0
+i106 f0_a_p3_P_0
+i107 f0_a_p4_P_0
+i108 f0_a_p5_P_0
+i109 f0_a_p6_P_0
+i110 f0_a_CS_P_0
+i111 f0_a_p9_P_0
+i112 f0_a_p13_P_0
+i113 f0_a_p10_P_0
+i114 f0_a_NCS_P_1
+i115 f0_a_p2_P_1
+i116 f0_a_p3_P_1
+i117 f0_a_p4_P_1
+i118 f0_a_p5_P_1
+i119 f0_a_p6_P_1
+i120 f0_a_CS_P_1
+i121 f0_a_p9_P_1
+i122 f0_a_p13_P_1
+i123 f0_a_p10_P_1
+i124 f0_a_NCS_P_2
+i125 f0_a_p2_P_2
+i126 f0_a_p3_P_2
+i127 f0_a_p4_P_2
+i128 f0_a_p5_P_2
+i129 f0_a_p6_P_2
+i130 f0_a_CS_P_2
+i131 f0_a_p9_P_2
+i132 f0_a_p13_P_2
+i133 f0_a_p10_P_2
+i134 f0_a_NCS_P_3
+i135 f0_a_p2_P_3
+i136 f0_a_p3_P_3
+i137 f0_a_p4_P_3
+i138 f0_a_p5_P_3
+i139 f0_a_p6_P_3
+i140 f0_a_CS_P_3
+i141 f0_a_p9_P_3
+i142 f0_a_p13_P_3
+i143 f0_a_p10_P_3
+i144 f0_f00
+i145 f0_f01
+i146 f0_f02
+i147 f0_f03
+i148 f0_f04
+i149 f0_f05
+i150 f0_f06
+i151 f0_f07
+i152 f0_f08
+i153 f0_f09
+i154 f0_f10
+i155 f0_f11
+i156 f0_f12
+i157 f0_f13
+i158 f0_f14
+i159 f0_f15
+i160 f0_f16
+i161 f0_f17
+i162 f0_f18
+i163 f0_f19
+i164 f0_f20
+i165 f0_f21
+i166 f0_f22
+i167 f0_f23
+i168 f0_f24
+i169 f0_f25
+i170 f0_f26
+i171 f0_f27
+i172 f0_f28
+i173 f0_f29
+i174 f0_f30
+i175 f0_f31
+i176 f0_f32
+i177 f0_f33
+i178 f0_f34
+i179 f0_f35
+i180 f0_f36
+i181 f0_f37
+i182 f0_f38
+i183 f0_f39
+i184 f0_f40
+i185 f0_f41
+i186 f0_f42
+i187 f0_f43
+i188 f0_f44
+i189 f0_f45
+i190 f0_f46
+i191 f0_f47
+i192 f0_f48
+i193 f0_f49
+i194 f0_f50
+i195 f0_f51
+i196 f1_v_next_0[7]
+i197 f1_v_next_0[6]
+i198 f1_v_next_0[5]
+i199 f1_v_next_0[4]
+i200 f1_v_next_0[3]
+i201 f1_v_next_0[2]
+i202 f1_v_next_0[1]
+i203 f1_v_next_0[0]
+i204 f1_v_next_1[7]
+i205 f1_v_next_1[6]
+i206 f1_v_next_1[5]
+i207 f1_v_next_1[4]
+i208 f1_v_next_1[3]
+i209 f1_v_next_1[2]
+i210 f1_v_next_1[1]
+i211 f1_v_next_1[0]
+i212 f1_v_next_2[7]
+i213 f1_v_next_2[6]
+i214 f1_v_next_2[5]
+i215 f1_v_next_2[4]
+i216 f1_v_next_2[3]
+i217 f1_v_next_2[2]
+i218 f1_v_next_2[1]
+i219 f1_v_next_2[0]
+i220 f1_v_next_3[7]
+i221 f1_v_next_3[6]
+i222 f1_v_next_3[5]
+i223 f1_v_next_3[4]
+i224 f1_v_next_3[3]
+i225 f1_v_next_3[2]
+i226 f1_v_next_3[1]
+i227 f1_v_next_3[0]
+i228 f1_v_locked_0[7]
+i229 f1_v_locked_0[6]
+i230 f1_v_locked_0[5]
+i231 f1_v_locked_0[4]
+i232 f1_v_locked_0[3]
+i233 f1_v_locked_0[2]
+i234 f1_v_locked_0[1]
+i235 f1_v_locked_0[0]
+i236 f1_v_locked_1[7]
+i237 f1_v_locked_1[6]
+i238 f1_v_locked_1[5]
+i239 f1_v_locked_1[4]
+i240 f1_v_locked_1[3]
+i241 f1_v_locked_1[2]
+i242 f1_v_locked_1[1]
+i243 f1_v_locked_1[0]
+i244 f1_v_locked_2[7]
+i245 f1_v_locked_2[6]
+i246 f1_v_locked_2[5]
+i247 f1_v_locked_2[4]
+i248 f1_v_locked_2[3]
+i249 f1_v_locked_2[2]
+i250 f1_v_locked_2[1]
+i251 f1_v_locked_2[0]
+i252 f1_v_locked_3[7]
+i253 f1_v_locked_3[6]
+i254 f1_v_locked_3[5]
+i255 f1_v_locked_3[4]
+i256 f1_v_locked_3[3]
+i257 f1_v_locked_3[2]
+i258 f1_v_locked_3[1]
+i259 f1_v_locked_3[0]
+i260 f1_v_tail[7]
+i261 f1_v_tail[6]
+i262 f1_v_tail[5]
+i263 f1_v_tail[4]
+i264 f1_v_tail[3]
+i265 f1_v_tail[2]
+i266 f1_v_tail[1]
+i267 f1_v_tail[0]
+i268 f1_v_pred_P_0[7]
+i269 f1_v_pred_P_0[6]
+i270 f1_v_pred_P_0[5]
+i271 f1_v_pred_P_0[4]
+i272 f1_v_pred_P_0[3]
+i273 f1_v_pred_P_0[2]
+i274 f1_v_pred_P_0[1]
+i275 f1_v_pred_P_0[0]
+i276 f1_v_pred_P_1[7]
+i277 f1_v_pred_P_1[6]
+i278 f1_v_pred_P_1[5]
+i279 f1_v_pred_P_1[4]
+i280 f1_v_pred_P_1[3]
+i281 f1_v_pred_P_1[2]
+i282 f1_v_pred_P_1[1]
+i283 f1_v_pred_P_1[0]
+i284 f1_v_pred_P_2[7]
+i285 f1_v_pred_P_2[6]
+i286 f1_v_pred_P_2[5]
+i287 f1_v_pred_P_2[4]
+i288 f1_v_pred_P_2[3]
+i289 f1_v_pred_P_2[2]
+i290 f1_v_pred_P_2[1]
+i291 f1_v_pred_P_2[0]
+i292 f1_v_pred_P_3[7]
+i293 f1_v_pred_P_3[6]
+i294 f1_v_pred_P_3[5]
+i295 f1_v_pred_P_3[4]
+i296 f1_v_pred_P_3[3]
+i297 f1_v_pred_P_3[2]
+i298 f1_v_pred_P_3[1]
+i299 f1_v_pred_P_3[0]
+i300 f1_a_NCS_P_0
+i301 f1_a_p2_P_0
+i302 f1_a_p3_P_0
+i303 f1_a_p4_P_0
+i304 f1_a_p5_P_0
+i305 f1_a_p6_P_0
+i306 f1_a_CS_P_0
+i307 f1_a_p9_P_0
+i308 f1_a_p13_P_0
+i309 f1_a_p10_P_0
+i310 f1_a_NCS_P_1
+i311 f1_a_p2_P_1
+i312 f1_a_p3_P_1
+i313 f1_a_p4_P_1
+i314 f1_a_p5_P_1
+i315 f1_a_p6_P_1
+i316 f1_a_CS_P_1
+i317 f1_a_p9_P_1
+i318 f1_a_p13_P_1
+i319 f1_a_p10_P_1
+i320 f1_a_NCS_P_2
+i321 f1_a_p2_P_2
+i322 f1_a_p3_P_2
+i323 f1_a_p4_P_2
+i324 f1_a_p5_P_2
+i325 f1_a_p6_P_2
+i326 f1_a_CS_P_2
+i327 f1_a_p9_P_2
+i328 f1_a_p13_P_2
+i329 f1_a_p10_P_2
+i330 f1_a_NCS_P_3
+i331 f1_a_p2_P_3
+i332 f1_a_p3_P_3
+i333 f1_a_p4_P_3
+i334 f1_a_p5_P_3
+i335 f1_a_p6_P_3
+i336 f1_a_CS_P_3
+i337 f1_a_p9_P_3
+i338 f1_a_p13_P_3
+i339 f1_a_p10_P_3
+i340 f1_f00
+i341 f1_f01
+i342 f1_f02
+i343 f1_f03
+i344 f1_f04
+i345 f1_f05
+i346 f1_f06
+i347 f1_f07
+i348 f1_f08
+i349 f1_f09
+i350 f1_f10
+i351 f1_f11
+i352 f1_f12
+i353 f1_f13
+i354 f1_f14
+i355 f1_f15
+i356 f1_f16
+i357 f1_f17
+i358 f1_f18
+i359 f1_f19
+i360 f1_f20
+i361 f1_f21
+i362 f1_f22
+i363 f1_f23
+i364 f1_f24
+i365 f1_f25
+i366 f1_f26
+i367 f1_f27
+i368 f1_f28
+i369 f1_f29
+i370 f1_f30
+i371 f1_f31
+i372 f1_f32
+i373 f1_f33
+i374 f1_f34
+i375 f1_f35
+i376 f1_f36
+i377 f1_f37
+i378 f1_f38
+i379 f1_f39
+i380 f1_f40
+i381 f1_f41
+i382 f1_f42
+i383 f1_f43
+i384 f1_f44
+i385 f1_f45
+i386 f1_f46
+i387 f1_f47
+i388 f1_f48
+i389 f1_f49
+i390 f1_f50
+i391 f1_f51
+o0 f0_B_0
+o1 f1_B_0
+o2 f1_next_dve_valid
+o3 f1_next_dve_initialized
+o4 f1_next_nexta_p10_P_3
+o5 f1_next_nexta_p6_P_2
+o6 f1_next_nexta_p5_P_2
+o7 f1_next_nexta_p4_P_2
+o8 f1_next_nexta_p13_P_3
+o9 f1_next_nextv_pred_P_3[7]
+o10 f1_next_nextv_pred_P_3[6]
+o11 f1_next_nextv_pred_P_3[5]
+o12 f1_next_nextv_pred_P_3[4]
+o13 f1_next_nextv_pred_P_3[3]
+o14 f1_next_nextv_pred_P_3[2]
+o15 f1_next_nextv_pred_P_3[1]
+o16 f1_next_nextv_pred_P_3[0]
+o17 f1_next_nexta_p9_P_1
+o18 f1_next_nexta_p9_P_3
+o19 f1_next_nextv_pred_P_2[7]
+o20 f1_next_nextv_pred_P_2[6]
+o21 f1_next_nextv_pred_P_2[5]
+o22 f1_next_nextv_pred_P_2[4]
+o23 f1_next_nextv_pred_P_2[3]
+o24 f1_next_nextv_pred_P_2[2]
+o25 f1_next_nextv_pred_P_2[1]
+o26 f1_next_nextv_pred_P_2[0]
+o27 f1_next_nexta_CS_P_1
+o28 f1_next_nexta_CS_P_3
+o29 f1_next_nextv_pred_P_1[7]
+o30 f1_next_nextv_pred_P_1[6]
+o31 f1_next_nextv_pred_P_1[5]
+o32 f1_next_nextv_pred_P_1[4]
+o33 f1_next_nextv_pred_P_1[3]
+o34 f1_next_nextv_pred_P_1[2]
+o35 f1_next_nextv_pred_P_1[1]
+o36 f1_next_nextv_pred_P_1[0]
+o37 f1_next_nexta_p6_P_1
+o38 f1_next_nexta_p6_P_3
+o39 f1_next_nextv_pred_P_0[7]
+o40 f1_next_nextv_pred_P_0[6]
+o41 f1_next_nextv_pred_P_0[5]
+o42 f1_next_nextv_pred_P_0[4]
+o43 f1_next_nextv_pred_P_0[3]
+o44 f1_next_nextv_pred_P_0[2]
+o45 f1_next_nextv_pred_P_0[1]
+o46 f1_next_nextv_pred_P_0[0]
+o47 f1_next_nexta_p5_P_1
+o48 f1_next_nexta_p5_P_3
+o49 f1_next_nextv_tail[7]
+o50 f1_next_nextv_tail[6]
+o51 f1_next_nextv_tail[5]
+o52 f1_next_nextv_tail[4]
+o53 f1_next_nextv_tail[3]
+o54 f1_next_nextv_tail[2]
+o55 f1_next_nextv_tail[1]
+o56 f1_next_nextv_tail[0]
+o57 f1_next_nexta_p4_P_1
+o58 f1_next_nexta_p3_P_0
+o59 f1_next_nexta_p4_P_3
+o60 f1_next_nextv_locked_3[7]
+o61 f1_next_nextv_locked_3[6]
+o62 f1_next_nextv_locked_3[5]
+o63 f1_next_nextv_locked_3[4]
+o64 f1_next_nextv_locked_3[3]
+o65 f1_next_nextv_locked_3[2]
+o66 f1_next_nextv_locked_3[1]
+o67 f1_next_nextv_locked_3[0]
+o68 f1_next_nexta_p3_P_1
+o69 f1_next_nexta_p2_P_0
+o70 f1_next_nexta_p3_P_3
+o71 f1_next_nextv_locked_2[7]
+o72 f1_next_nextv_locked_2[6]
+o73 f1_next_nextv_locked_2[5]
+o74 f1_next_nextv_locked_2[4]
+o75 f1_next_nextv_locked_2[3]
+o76 f1_next_nextv_locked_2[2]
+o77 f1_next_nextv_locked_2[1]
+o78 f1_next_nextv_locked_2[0]
+o79 f1_next_nexta_p2_P_1
+o80 f1_next_nexta_p9_P_2
+o81 f1_next_nextv_next_1[7]
+o82 f1_next_nextv_next_1[6]
+o83 f1_next_nextv_next_1[5]
+o84 f1_next_nextv_next_1[4]
+o85 f1_next_nextv_next_1[3]
+o86 f1_next_nextv_next_1[2]
+o87 f1_next_nextv_next_1[1]
+o88 f1_next_nextv_next_1[0]
+o89 f1_next_nexta_CS_P_0
+o90 f1_next_nexta_CS_P_2
+o91 f1_next_nextv_next_0[7]
+o92 f1_next_nextv_next_0[6]
+o93 f1_next_nextv_next_0[5]
+o94 f1_next_nextv_next_0[4]
+o95 f1_next_nextv_next_0[3]
+o96 f1_next_nextv_next_0[2]
+o97 f1_next_nextv_next_0[1]
+o98 f1_next_nextv_next_0[0]
+o99 f1_next_nexta_p6_P_0
+o100 f1_next_nexta_p13_P_2
+o101 f1_next_nextv_next_2[7]
+o102 f1_next_nextv_next_2[6]
+o103 f1_next_nextv_next_2[5]
+o104 f1_next_nextv_next_2[4]
+o105 f1_next_nextv_next_2[3]
+o106 f1_next_nextv_next_2[2]
+o107 f1_next_nextv_next_2[1]
+o108 f1_next_nextv_next_2[0]
+o109 f1_next_nexta_p9_P_0
+o110 f1_next_nexta_p10_P_2
+o111 f1_next_nextv_next_3[7]
+o112 f1_next_nextv_next_3[6]
+o113 f1_next_nextv_next_3[5]
+o114 f1_next_nextv_next_3[4]
+o115 f1_next_nextv_next_3[3]
+o116 f1_next_nextv_next_3[2]
+o117 f1_next_nextv_next_3[1]
+o118 f1_next_nextv_next_3[0]
+o119 f1_next_nexta_p13_P_0
+o120 f1_next_nexta_NCS_P_3
+o121 f1_next_nextv_locked_0[7]
+o122 f1_next_nextv_locked_0[6]
+o123 f1_next_nextv_locked_0[5]
+o124 f1_next_nextv_locked_0[4]
+o125 f1_next_nextv_locked_0[3]
+o126 f1_next_nextv_locked_0[2]
+o127 f1_next_nextv_locked_0[1]
+o128 f1_next_nextv_locked_0[0]
+o129 f1_next_nexta_p10_P_0
+o130 f1_next_nexta_NCS_P_0
+o131 f1_next_nexta_p2_P_3
+o132 f1_next_nextv_locked_1[7]
+o133 f1_next_nextv_locked_1[6]
+o134 f1_next_nextv_locked_1[5]
+o135 f1_next_nextv_locked_1[4]
+o136 f1_next_nextv_locked_1[3]
+o137 f1_next_nextv_locked_1[2]
+o138 f1_next_nextv_locked_1[1]
+o139 f1_next_nextv_locked_1[0]
+o140 f1_next_nexta_NCS_P_1
+o141 f1_next_nexta_p4_P_0
+o142 f1_next_nexta_p5_P_0
+o143 f1_next_nexta_p13_P_1
+o144 f1_next_nexta_p10_P_1
+o145 f1_next_nexta_NCS_P_2
+o146 f1_next_nexta_p2_P_2
+o147 f1_next_nexta_p3_P_2
+c
+/home/zhangxd/general_cec_eval/benchmarks/main/G4b/G4b__mcs.3.prop1-back-serstep_f2__EQ-L2/gold 
+This file was written by ABC on Tue Dec 29 03:35:24 2026
+For information about AIGER format, refer to http://fmv.jku.at/aiger

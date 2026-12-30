@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.1",
+  "case_id": "G3-IC15__iccad2015-22",
+  "suite": "G3-IC15",
+  "design_family_id": "ic15_iccad2015-22",
+  "mode": "miter_only",
+  "interpretation_boundary": "raw_single_output_boolean_formula_no_po_name",
+  "artifacts": {
+    "miter_path": "benchmark/general_cec/G3-IC15/G3-IC15__iccad2015-22/miter.aig",
+    "miter_sha256": "949e7a64af33ba6be31f27ac4574393b00d7c755f6f966cf7ad43f5c4284ac9b"
+  },
+  "outputs": [
+    {
+      "index": 0,
+      "role": "miter_root_only"
+    }
+  ]
+}

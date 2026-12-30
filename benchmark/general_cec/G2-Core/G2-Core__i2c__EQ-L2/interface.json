@@ -1,0 +1,2638 @@
+{
+  "schema_version": "1.1",
+  "case_id": "G2-Core__i2c__EQ-L2",
+  "suite": "G2-Core",
+  "design_family_id": "epfl_i2c",
+  "mode": "pair_and_miter",
+  "has_symbol_names": true,
+  "mapping_kind": "symbol_aligned",
+  "perm_convention": "gold_index_to_rev_index",
+  "rev_pi_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "rev_po_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141
+  ],
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G2-Core/G2-Core__i2c__EQ-L2/gold.aig",
+    "gold_sha256": "9f2d2b06f3a24d37416bcb7e56e0bca71e82391716ba626f3b10dec978c08d2e",
+    "rev_path": "benchmark/general_cec/G2-Core/G2-Core__i2c__EQ-L2/rev.aig",
+    "rev_sha256": "70d48e3ea9ded454ab39668aae25c2f5e214d2e47aaff041ccf302eae6b6ba12",
+    "miter_path": "benchmark/general_cec/G2-Core/G2-Core__i2c__EQ-L2/miter.aig",
+    "miter_sha256": "30bd40b68b1b94fc625d5b6ea5f14d1d658450441b95af74b13c7273837a3f95"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "pi000",
+      "rev_name": "pi000",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "pi001",
+      "rev_name": "pi001",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "pi002",
+      "rev_name": "pi002",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "pi003",
+      "rev_name": "pi003",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "pi004",
+      "rev_name": "pi004",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "pi005",
+      "rev_name": "pi005",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "pi006",
+      "rev_name": "pi006",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "pi007",
+      "rev_name": "pi007",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "pi008",
+      "rev_name": "pi008",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "pi009",
+      "rev_name": "pi009",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "pi010",
+      "rev_name": "pi010",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "pi011",
+      "rev_name": "pi011",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "pi012",
+      "rev_name": "pi012",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "pi013",
+      "rev_name": "pi013",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "pi014",
+      "rev_name": "pi014",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "pi015",
+      "rev_name": "pi015",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "pi016",
+      "rev_name": "pi016",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 17,
+      "rev_index": 17,
+      "name": "pi017",
+      "rev_name": "pi017",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 18,
+      "rev_index": 18,
+      "name": "pi018",
+      "rev_name": "pi018",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 19,
+      "rev_index": 19,
+      "name": "pi019",
+      "rev_name": "pi019",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 20,
+      "rev_index": 20,
+      "name": "pi020",
+      "rev_name": "pi020",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 21,
+      "rev_index": 21,
+      "name": "pi021",
+      "rev_name": "pi021",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 22,
+      "rev_index": 22,
+      "name": "pi022",
+      "rev_name": "pi022",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 23,
+      "rev_index": 23,
+      "name": "pi023",
+      "rev_name": "pi023",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 24,
+      "rev_index": 24,
+      "name": "pi024",
+      "rev_name": "pi024",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 25,
+      "rev_index": 25,
+      "name": "pi025",
+      "rev_name": "pi025",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 26,
+      "rev_index": 26,
+      "name": "pi026",
+      "rev_name": "pi026",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 27,
+      "rev_index": 27,
+      "name": "pi027",
+      "rev_name": "pi027",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 28,
+      "rev_index": 28,
+      "name": "pi028",
+      "rev_name": "pi028",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 29,
+      "rev_index": 29,
+      "name": "pi029",
+      "rev_name": "pi029",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 30,
+      "rev_index": 30,
+      "name": "pi030",
+      "rev_name": "pi030",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 31,
+      "rev_index": 31,
+      "name": "pi031",
+      "rev_name": "pi031",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 32,
+      "rev_index": 32,
+      "name": "pi032",
+      "rev_name": "pi032",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 33,
+      "rev_index": 33,
+      "name": "pi033",
+      "rev_name": "pi033",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 34,
+      "rev_index": 34,
+      "name": "pi034",
+      "rev_name": "pi034",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 35,
+      "rev_index": 35,
+      "name": "pi035",
+      "rev_name": "pi035",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 36,
+      "rev_index": 36,
+      "name": "pi036",
+      "rev_name": "pi036",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 37,
+      "rev_index": 37,
+      "name": "pi037",
+      "rev_name": "pi037",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 38,
+      "rev_index": 38,
+      "name": "pi038",
+      "rev_name": "pi038",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 39,
+      "rev_index": 39,
+      "name": "pi039",
+      "rev_name": "pi039",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 40,
+      "rev_index": 40,
+      "name": "pi040",
+      "rev_name": "pi040",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 41,
+      "rev_index": 41,
+      "name": "pi041",
+      "rev_name": "pi041",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 42,
+      "rev_index": 42,
+      "name": "pi042",
+      "rev_name": "pi042",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 43,
+      "rev_index": 43,
+      "name": "pi043",
+      "rev_name": "pi043",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 44,
+      "rev_index": 44,
+      "name": "pi044",
+      "rev_name": "pi044",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 45,
+      "rev_index": 45,
+      "name": "pi045",
+      "rev_name": "pi045",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 46,
+      "rev_index": 46,
+      "name": "pi046",
+      "rev_name": "pi046",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 47,
+      "rev_index": 47,
+      "name": "pi047",
+      "rev_name": "pi047",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 48,
+      "rev_index": 48,
+      "name": "pi048",
+      "rev_name": "pi048",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 49,
+      "rev_index": 49,
+      "name": "pi049",
+      "rev_name": "pi049",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 50,
+      "rev_index": 50,
+      "name": "pi050",
+      "rev_name": "pi050",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 51,
+      "rev_index": 51,
+      "name": "pi051",
+      "rev_name": "pi051",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 52,
+      "rev_index": 52,
+      "name": "pi052",
+      "rev_name": "pi052",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 53,
+      "rev_index": 53,
+      "name": "pi053",
+      "rev_name": "pi053",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 54,
+      "rev_index": 54,
+      "name": "pi054",
+      "rev_name": "pi054",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 55,
+      "rev_index": 55,
+      "name": "pi055",
+      "rev_name": "pi055",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 56,
+      "rev_index": 56,
+      "name": "pi056",
+      "rev_name": "pi056",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 57,
+      "rev_index": 57,
+      "name": "pi057",
+      "rev_name": "pi057",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 58,
+      "rev_index": 58,
+      "name": "pi058",
+      "rev_name": "pi058",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 59,
+      "rev_index": 59,
+      "name": "pi059",
+      "rev_name": "pi059",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 60,
+      "rev_index": 60,
+      "name": "pi060",
+      "rev_name": "pi060",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 61,
+      "rev_index": 61,
+      "name": "pi061",
+      "rev_name": "pi061",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 62,
+      "rev_index": 62,
+      "name": "pi062",
+      "rev_name": "pi062",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 63,
+      "rev_index": 63,
+      "name": "pi063",
+      "rev_name": "pi063",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 64,
+      "rev_index": 64,
+      "name": "pi064",
+      "rev_name": "pi064",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 65,
+      "rev_index": 65,
+      "name": "pi065",
+      "rev_name": "pi065",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 66,
+      "rev_index": 66,
+      "name": "pi066",
+      "rev_name": "pi066",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 67,
+      "rev_index": 67,
+      "name": "pi067",
+      "rev_name": "pi067",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 68,
+      "rev_index": 68,
+      "name": "pi068",
+      "rev_name": "pi068",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 69,
+      "rev_index": 69,
+      "name": "pi069",
+      "rev_name": "pi069",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 70,
+      "rev_index": 70,
+      "name": "pi070",
+      "rev_name": "pi070",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 71,
+      "rev_index": 71,
+      "name": "pi071",
+      "rev_name": "pi071",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 72,
+      "rev_index": 72,
+      "name": "pi072",
+      "rev_name": "pi072",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 73,
+      "rev_index": 73,
+      "name": "pi073",
+      "rev_name": "pi073",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 74,
+      "rev_index": 74,
+      "name": "pi074",
+      "rev_name": "pi074",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 75,
+      "rev_index": 75,
+      "name": "pi075",
+      "rev_name": "pi075",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 76,
+      "rev_index": 76,
+      "name": "pi076",
+      "rev_name": "pi076",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 77,
+      "rev_index": 77,
+      "name": "pi077",
+      "rev_name": "pi077",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 78,
+      "rev_index": 78,
+      "name": "pi078",
+      "rev_name": "pi078",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 79,
+      "rev_index": 79,
+      "name": "pi079",
+      "rev_name": "pi079",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 80,
+      "rev_index": 80,
+      "name": "pi080",
+      "rev_name": "pi080",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 81,
+      "rev_index": 81,
+      "name": "pi081",
+      "rev_name": "pi081",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 82,
+      "rev_index": 82,
+      "name": "pi082",
+      "rev_name": "pi082",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 83,
+      "rev_index": 83,
+      "name": "pi083",
+      "rev_name": "pi083",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 84,
+      "rev_index": 84,
+      "name": "pi084",
+      "rev_name": "pi084",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 85,
+      "rev_index": 85,
+      "name": "pi085",
+      "rev_name": "pi085",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 86,
+      "rev_index": 86,
+      "name": "pi086",
+      "rev_name": "pi086",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 87,
+      "rev_index": 87,
+      "name": "pi087",
+      "rev_name": "pi087",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 88,
+      "rev_index": 88,
+      "name": "pi088",
+      "rev_name": "pi088",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 89,
+      "rev_index": 89,
+      "name": "pi089",
+      "rev_name": "pi089",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 90,
+      "rev_index": 90,
+      "name": "pi090",
+      "rev_name": "pi090",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 91,
+      "rev_index": 91,
+      "name": "pi091",
+      "rev_name": "pi091",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 92,
+      "rev_index": 92,
+      "name": "pi092",
+      "rev_name": "pi092",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 93,
+      "rev_index": 93,
+      "name": "pi093",
+      "rev_name": "pi093",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 94,
+      "rev_index": 94,
+      "name": "pi094",
+      "rev_name": "pi094",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 95,
+      "rev_index": 95,
+      "name": "pi095",
+      "rev_name": "pi095",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 96,
+      "rev_index": 96,
+      "name": "pi096",
+      "rev_name": "pi096",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 97,
+      "rev_index": 97,
+      "name": "pi097",
+      "rev_name": "pi097",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 98,
+      "rev_index": 98,
+      "name": "pi098",
+      "rev_name": "pi098",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 99,
+      "rev_index": 99,
+      "name": "pi099",
+      "rev_name": "pi099",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 100,
+      "rev_index": 100,
+      "name": "pi100",
+      "rev_name": "pi100",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 101,
+      "rev_index": 101,
+      "name": "pi101",
+      "rev_name": "pi101",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 102,
+      "rev_index": 102,
+      "name": "pi102",
+      "rev_name": "pi102",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 103,
+      "rev_index": 103,
+      "name": "pi103",
+      "rev_name": "pi103",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 104,
+      "rev_index": 104,
+      "name": "pi104",
+      "rev_name": "pi104",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 105,
+      "rev_index": 105,
+      "name": "pi105",
+      "rev_name": "pi105",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 106,
+      "rev_index": 106,
+      "name": "pi106",
+      "rev_name": "pi106",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 107,
+      "rev_index": 107,
+      "name": "pi107",
+      "rev_name": "pi107",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 108,
+      "rev_index": 108,
+      "name": "pi108",
+      "rev_name": "pi108",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 109,
+      "rev_index": 109,
+      "name": "pi109",
+      "rev_name": "pi109",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 110,
+      "rev_index": 110,
+      "name": "pi110",
+      "rev_name": "pi110",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 111,
+      "rev_index": 111,
+      "name": "pi111",
+      "rev_name": "pi111",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 112,
+      "rev_index": 112,
+      "name": "pi112",
+      "rev_name": "pi112",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 113,
+      "rev_index": 113,
+      "name": "pi113",
+      "rev_name": "pi113",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 114,
+      "rev_index": 114,
+      "name": "pi114",
+      "rev_name": "pi114",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 115,
+      "rev_index": 115,
+      "name": "pi115",
+      "rev_name": "pi115",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 116,
+      "rev_index": 116,
+      "name": "pi116",
+      "rev_name": "pi116",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 117,
+      "rev_index": 117,
+      "name": "pi117",
+      "rev_name": "pi117",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 118,
+      "rev_index": 118,
+      "name": "pi118",
+      "rev_name": "pi118",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 119,
+      "rev_index": 119,
+      "name": "pi119",
+      "rev_name": "pi119",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 120,
+      "rev_index": 120,
+      "name": "pi120",
+      "rev_name": "pi120",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 121,
+      "rev_index": 121,
+      "name": "pi121",
+      "rev_name": "pi121",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 122,
+      "rev_index": 122,
+      "name": "pi122",
+      "rev_name": "pi122",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 123,
+      "rev_index": 123,
+      "name": "pi123",
+      "rev_name": "pi123",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 124,
+      "rev_index": 124,
+      "name": "pi124",
+      "rev_name": "pi124",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 125,
+      "rev_index": 125,
+      "name": "pi125",
+      "rev_name": "pi125",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 126,
+      "rev_index": 126,
+      "name": "pi126",
+      "rev_name": "pi126",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 127,
+      "rev_index": 127,
+      "name": "pi127",
+      "rev_name": "pi127",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 128,
+      "rev_index": 128,
+      "name": "pi128",
+      "rev_name": "pi128",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 129,
+      "rev_index": 129,
+      "name": "pi129",
+      "rev_name": "pi129",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 130,
+      "rev_index": 130,
+      "name": "pi130",
+      "rev_name": "pi130",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 131,
+      "rev_index": 131,
+      "name": "pi131",
+      "rev_name": "pi131",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 132,
+      "rev_index": 132,
+      "name": "pi132",
+      "rev_name": "pi132",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 133,
+      "rev_index": 133,
+      "name": "pi133",
+      "rev_name": "pi133",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 134,
+      "rev_index": 134,
+      "name": "pi134",
+      "rev_name": "pi134",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 135,
+      "rev_index": 135,
+      "name": "pi135",
+      "rev_name": "pi135",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 136,
+      "rev_index": 136,
+      "name": "pi136",
+      "rev_name": "pi136",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 137,
+      "rev_index": 137,
+      "name": "pi137",
+      "rev_name": "pi137",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 138,
+      "rev_index": 138,
+      "name": "pi138",
+      "rev_name": "pi138",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 139,
+      "rev_index": 139,
+      "name": "pi139",
+      "rev_name": "pi139",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 140,
+      "rev_index": 140,
+      "name": "pi140",
+      "rev_name": "pi140",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 141,
+      "rev_index": 141,
+      "name": "pi141",
+      "rev_name": "pi141",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 142,
+      "rev_index": 142,
+      "name": "pi142",
+      "rev_name": "pi142",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 143,
+      "rev_index": 143,
+      "name": "pi143",
+      "rev_name": "pi143",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 144,
+      "rev_index": 144,
+      "name": "pi144",
+      "rev_name": "pi144",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 145,
+      "rev_index": 145,
+      "name": "pi145",
+      "rev_name": "pi145",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 146,
+      "rev_index": 146,
+      "name": "pi146",
+      "rev_name": "pi146",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "po000",
+      "rev_name": "po000",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "po001",
+      "rev_name": "po001",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "po002",
+      "rev_name": "po002",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "po003",
+      "rev_name": "po003",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "po004",
+      "rev_name": "po004",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "po005",
+      "rev_name": "po005",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "po006",
+      "rev_name": "po006",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "po007",
+      "rev_name": "po007",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "po008",
+      "rev_name": "po008",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "po009",
+      "rev_name": "po009",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "po010",
+      "rev_name": "po010",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "po011",
+      "rev_name": "po011",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "po012",
+      "rev_name": "po012",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "po013",
+      "rev_name": "po013",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "po014",
+      "rev_name": "po014",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "po015",
+      "rev_name": "po015",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "po016",
+      "rev_name": "po016",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 17,
+      "rev_index": 17,
+      "name": "po017",
+      "rev_name": "po017",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 18,
+      "rev_index": 18,
+      "name": "po018",
+      "rev_name": "po018",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 19,
+      "rev_index": 19,
+      "name": "po019",
+      "rev_name": "po019",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 20,
+      "rev_index": 20,
+      "name": "po020",
+      "rev_name": "po020",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 21,
+      "rev_index": 21,
+      "name": "po021",
+      "rev_name": "po021",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 22,
+      "rev_index": 22,
+      "name": "po022",
+      "rev_name": "po022",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 23,
+      "rev_index": 23,
+      "name": "po023",
+      "rev_name": "po023",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 24,
+      "rev_index": 24,
+      "name": "po024",
+      "rev_name": "po024",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 25,
+      "rev_index": 25,
+      "name": "po025",
+      "rev_name": "po025",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 26,
+      "rev_index": 26,
+      "name": "po026",
+      "rev_name": "po026",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 27,
+      "rev_index": 27,
+      "name": "po027",
+      "rev_name": "po027",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 28,
+      "rev_index": 28,
+      "name": "po028",
+      "rev_name": "po028",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 29,
+      "rev_index": 29,
+      "name": "po029",
+      "rev_name": "po029",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 30,
+      "rev_index": 30,
+      "name": "po030",
+      "rev_name": "po030",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 31,
+      "rev_index": 31,
+      "name": "po031",
+      "rev_name": "po031",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 32,
+      "rev_index": 32,
+      "name": "po032",
+      "rev_name": "po032",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 33,
+      "rev_index": 33,
+      "name": "po033",
+      "rev_name": "po033",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 34,
+      "rev_index": 34,
+      "name": "po034",
+      "rev_name": "po034",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 35,
+      "rev_index": 35,
+      "name": "po035",
+      "rev_name": "po035",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 36,
+      "rev_index": 36,
+      "name": "po036",
+      "rev_name": "po036",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 37,
+      "rev_index": 37,
+      "name": "po037",
+      "rev_name": "po037",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 38,
+      "rev_index": 38,
+      "name": "po038",
+      "rev_name": "po038",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 39,
+      "rev_index": 39,
+      "name": "po039",
+      "rev_name": "po039",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 40,
+      "rev_index": 40,
+      "name": "po040",
+      "rev_name": "po040",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 41,
+      "rev_index": 41,
+      "name": "po041",
+      "rev_name": "po041",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 42,
+      "rev_index": 42,
+      "name": "po042",
+      "rev_name": "po042",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 43,
+      "rev_index": 43,
+      "name": "po043",
+      "rev_name": "po043",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 44,
+      "rev_index": 44,
+      "name": "po044",
+      "rev_name": "po044",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 45,
+      "rev_index": 45,
+      "name": "po045",
+      "rev_name": "po045",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 46,
+      "rev_index": 46,
+      "name": "po046",
+      "rev_name": "po046",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 47,
+      "rev_index": 47,
+      "name": "po047",
+      "rev_name": "po047",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 48,
+      "rev_index": 48,
+      "name": "po048",
+      "rev_name": "po048",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 49,
+      "rev_index": 49,
+      "name": "po049",
+      "rev_name": "po049",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 50,
+      "rev_index": 50,
+      "name": "po050",
+      "rev_name": "po050",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 51,
+      "rev_index": 51,
+      "name": "po051",
+      "rev_name": "po051",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 52,
+      "rev_index": 52,
+      "name": "po052",
+      "rev_name": "po052",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 53,
+      "rev_index": 53,
+      "name": "po053",
+      "rev_name": "po053",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 54,
+      "rev_index": 54,
+      "name": "po054",
+      "rev_name": "po054",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 55,
+      "rev_index": 55,
+      "name": "po055",
+      "rev_name": "po055",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 56,
+      "rev_index": 56,
+      "name": "po056",
+      "rev_name": "po056",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 57,
+      "rev_index": 57,
+      "name": "po057",
+      "rev_name": "po057",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 58,
+      "rev_index": 58,
+      "name": "po058",
+      "rev_name": "po058",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 59,
+      "rev_index": 59,
+      "name": "po059",
+      "rev_name": "po059",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 60,
+      "rev_index": 60,
+      "name": "po060",
+      "rev_name": "po060",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 61,
+      "rev_index": 61,
+      "name": "po061",
+      "rev_name": "po061",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 62,
+      "rev_index": 62,
+      "name": "po062",
+      "rev_name": "po062",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 63,
+      "rev_index": 63,
+      "name": "po063",
+      "rev_name": "po063",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 64,
+      "rev_index": 64,
+      "name": "po064",
+      "rev_name": "po064",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 65,
+      "rev_index": 65,
+      "name": "po065",
+      "rev_name": "po065",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 66,
+      "rev_index": 66,
+      "name": "po066",
+      "rev_name": "po066",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 67,
+      "rev_index": 67,
+      "name": "po067",
+      "rev_name": "po067",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 68,
+      "rev_index": 68,
+      "name": "po068",
+      "rev_name": "po068",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 69,
+      "rev_index": 69,
+      "name": "po069",
+      "rev_name": "po069",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 70,
+      "rev_index": 70,
+      "name": "po070",
+      "rev_name": "po070",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 71,
+      "rev_index": 71,
+      "name": "po071",
+      "rev_name": "po071",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 72,
+      "rev_index": 72,
+      "name": "po072",
+      "rev_name": "po072",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 73,
+      "rev_index": 73,
+      "name": "po073",
+      "rev_name": "po073",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 74,
+      "rev_index": 74,
+      "name": "po074",
+      "rev_name": "po074",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 75,
+      "rev_index": 75,
+      "name": "po075",
+      "rev_name": "po075",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 76,
+      "rev_index": 76,
+      "name": "po076",
+      "rev_name": "po076",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 77,
+      "rev_index": 77,
+      "name": "po077",
+      "rev_name": "po077",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 78,
+      "rev_index": 78,
+      "name": "po078",
+      "rev_name": "po078",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 79,
+      "rev_index": 79,
+      "name": "po079",
+      "rev_name": "po079",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 80,
+      "rev_index": 80,
+      "name": "po080",
+      "rev_name": "po080",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 81,
+      "rev_index": 81,
+      "name": "po081",
+      "rev_name": "po081",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 82,
+      "rev_index": 82,
+      "name": "po082",
+      "rev_name": "po082",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 83,
+      "rev_index": 83,
+      "name": "po083",
+      "rev_name": "po083",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 84,
+      "rev_index": 84,
+      "name": "po084",
+      "rev_name": "po084",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 85,
+      "rev_index": 85,
+      "name": "po085",
+      "rev_name": "po085",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 86,
+      "rev_index": 86,
+      "name": "po086",
+      "rev_name": "po086",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 87,
+      "rev_index": 87,
+      "name": "po087",
+      "rev_name": "po087",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 88,
+      "rev_index": 88,
+      "name": "po088",
+      "rev_name": "po088",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 89,
+      "rev_index": 89,
+      "name": "po089",
+      "rev_name": "po089",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 90,
+      "rev_index": 90,
+      "name": "po090",
+      "rev_name": "po090",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 91,
+      "rev_index": 91,
+      "name": "po091",
+      "rev_name": "po091",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 92,
+      "rev_index": 92,
+      "name": "po092",
+      "rev_name": "po092",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 93,
+      "rev_index": 93,
+      "name": "po093",
+      "rev_name": "po093",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 94,
+      "rev_index": 94,
+      "name": "po094",
+      "rev_name": "po094",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 95,
+      "rev_index": 95,
+      "name": "po095",
+      "rev_name": "po095",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 96,
+      "rev_index": 96,
+      "name": "po096",
+      "rev_name": "po096",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 97,
+      "rev_index": 97,
+      "name": "po097",
+      "rev_name": "po097",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 98,
+      "rev_index": 98,
+      "name": "po098",
+      "rev_name": "po098",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 99,
+      "rev_index": 99,
+      "name": "po099",
+      "rev_name": "po099",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 100,
+      "rev_index": 100,
+      "name": "po100",
+      "rev_name": "po100",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 101,
+      "rev_index": 101,
+      "name": "po101",
+      "rev_name": "po101",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 102,
+      "rev_index": 102,
+      "name": "po102",
+      "rev_name": "po102",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 103,
+      "rev_index": 103,
+      "name": "po103",
+      "rev_name": "po103",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 104,
+      "rev_index": 104,
+      "name": "po104",
+      "rev_name": "po104",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 105,
+      "rev_index": 105,
+      "name": "po105",
+      "rev_name": "po105",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 106,
+      "rev_index": 106,
+      "name": "po106",
+      "rev_name": "po106",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 107,
+      "rev_index": 107,
+      "name": "po107",
+      "rev_name": "po107",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 108,
+      "rev_index": 108,
+      "name": "po108",
+      "rev_name": "po108",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 109,
+      "rev_index": 109,
+      "name": "po109",
+      "rev_name": "po109",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 110,
+      "rev_index": 110,
+      "name": "po110",
+      "rev_name": "po110",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 111,
+      "rev_index": 111,
+      "name": "po111",
+      "rev_name": "po111",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 112,
+      "rev_index": 112,
+      "name": "po112",
+      "rev_name": "po112",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 113,
+      "rev_index": 113,
+      "name": "po113",
+      "rev_name": "po113",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 114,
+      "rev_index": 114,
+      "name": "po114",
+      "rev_name": "po114",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 115,
+      "rev_index": 115,
+      "name": "po115",
+      "rev_name": "po115",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 116,
+      "rev_index": 116,
+      "name": "po116",
+      "rev_name": "po116",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 117,
+      "rev_index": 117,
+      "name": "po117",
+      "rev_name": "po117",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 118,
+      "rev_index": 118,
+      "name": "po118",
+      "rev_name": "po118",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 119,
+      "rev_index": 119,
+      "name": "po119",
+      "rev_name": "po119",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 120,
+      "rev_index": 120,
+      "name": "po120",
+      "rev_name": "po120",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 121,
+      "rev_index": 121,
+      "name": "po121",
+      "rev_name": "po121",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 122,
+      "rev_index": 122,
+      "name": "po122",
+      "rev_name": "po122",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 123,
+      "rev_index": 123,
+      "name": "po123",
+      "rev_name": "po123",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 124,
+      "rev_index": 124,
+      "name": "po124",
+      "rev_name": "po124",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 125,
+      "rev_index": 125,
+      "name": "po125",
+      "rev_name": "po125",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 126,
+      "rev_index": 126,
+      "name": "po126",
+      "rev_name": "po126",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 127,
+      "rev_index": 127,
+      "name": "po127",
+      "rev_name": "po127",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 128,
+      "rev_index": 128,
+      "name": "po128",
+      "rev_name": "po128",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 129,
+      "rev_index": 129,
+      "name": "po129",
+      "rev_name": "po129",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 130,
+      "rev_index": 130,
+      "name": "po130",
+      "rev_name": "po130",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 131,
+      "rev_index": 131,
+      "name": "po131",
+      "rev_name": "po131",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 132,
+      "rev_index": 132,
+      "name": "po132",
+      "rev_name": "po132",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 133,
+      "rev_index": 133,
+      "name": "po133",
+      "rev_name": "po133",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 134,
+      "rev_index": 134,
+      "name": "po134",
+      "rev_name": "po134",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 135,
+      "rev_index": 135,
+      "name": "po135",
+      "rev_name": "po135",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 136,
+      "rev_index": 136,
+      "name": "po136",
+      "rev_name": "po136",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 137,
+      "rev_index": 137,
+      "name": "po137",
+      "rev_name": "po137",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 138,
+      "rev_index": 138,
+      "name": "po138",
+      "rev_name": "po138",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 139,
+      "rev_index": 139,
+      "name": "po139",
+      "rev_name": "po139",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 140,
+      "rev_index": 140,
+      "name": "po140",
+      "rev_name": "po140",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 141,
+      "rev_index": 141,
+      "name": "po141",
+      "rev_name": "po141",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_r2",
+    "perm_convention": "gold_index_to_rev_index",
+    "num_inputs": 147,
+    "num_po_compared": 142,
+    "pi_reordered": false,
+    "po_reordered": false,
+    "xor_lits_count": 142,
+    "miter_and_count": 2979,
+    "root_lit": 6253
+  }
+}

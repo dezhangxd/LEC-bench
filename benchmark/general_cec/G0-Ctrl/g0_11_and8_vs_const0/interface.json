@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "case_id": "g0_11_and8_vs_const0",
+  "suite": "G0-Ctrl",
+  "design_family_id": "g0_g0_11_and8_vs_const0",
+  "mode": "pair_and_miter",
+  "has_symbol_names": false,
+  "mapping_kind": "derived_bit_map",
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G0-Ctrl/g0_11_and8_vs_const0/gold.aig",
+    "gold_sha256": "b5598c57e73a09be9704a10b9b48f6ce760ee2477a9455cac90c067ecd8c8eca",
+    "rev_path": "benchmark/general_cec/G0-Ctrl/g0_11_and8_vs_const0/rev.aig",
+    "rev_sha256": "03c2804d93b936bc859fafccde367a5a8a96bf753f290f8ada2c90854bde31c3",
+    "miter_path": "benchmark/general_cec/G0-Ctrl/g0_11_and8_vs_const0/miter.aig",
+    "miter_sha256": "703232229440544980a96477094db57349b7eade0f4072b76b938db3122d8678"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "pi_0",
+      "rev_name": "pi_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "pi_1",
+      "rev_name": "pi_1",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "pi_2",
+      "rev_name": "pi_2",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "pi_3",
+      "rev_name": "pi_3",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "pi_4",
+      "rev_name": "pi_4",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "pi_5",
+      "rev_name": "pi_5",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "pi_6",
+      "rev_name": "pi_6",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "pi_7",
+      "rev_name": "pi_7",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "po_0",
+      "rev_name": "po_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_v1",
+    "num_inputs": 8,
+    "num_po_compared": 1,
+    "xor_lits_count": 1,
+    "miter_and_count": 10,
+    "root_lit": 37
+  },
+  "control_kind": "unscreened_functional_control",
+  "mutation_desc": "8-input AND vs const0 (minterm all-1s)"
+}

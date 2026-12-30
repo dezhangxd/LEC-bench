@@ -1,0 +1,2701 @@
+{
+  "schema_version": "1.1",
+  "case_id": "G3-SoC__simple_spi__EQ-L1",
+  "suite": "G3-SoC",
+  "design_family_id": "soc_simple_spi",
+  "mode": "pair_and_miter",
+  "has_symbol_names": true,
+  "mapping_kind": "symbol_aligned",
+  "perm_convention": "gold_index_to_rev_index",
+  "rev_pi_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163
+  ],
+  "rev_po_perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
+  ],
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G3-SoC/G3-SoC__simple_spi__EQ-L1/gold.aig",
+    "gold_sha256": "8c4ee1e2ecd50b19f8a0b8560326a63b97bc60718a3c5c6cbf97a56d34eda9ff",
+    "rev_path": "benchmark/general_cec/G3-SoC/G3-SoC__simple_spi__EQ-L1/rev.aig",
+    "rev_sha256": "597a0021f30438c8f53c247bd57dfbb82b1f3facc017fe808fe63d6c2c2031eb",
+    "miter_path": "benchmark/general_cec/G3-SoC/G3-SoC__simple_spi__EQ-L1/miter.aig",
+    "miter_sha256": "6a6cc831658e48bb1e988a10c776ba279595a8908bf3b1ae3de1ac83f8406f0c"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "ys__n0",
+      "rev_name": "ys__n0",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "ys__n1",
+      "rev_name": "ys__n1",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "ys__n3",
+      "rev_name": "ys__n3",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "ys__n4",
+      "rev_name": "ys__n4",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "ys__n6",
+      "rev_name": "ys__n6",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "ys__n7",
+      "rev_name": "ys__n7",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "ys__n10",
+      "rev_name": "ys__n10",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "ys__n12",
+      "rev_name": "ys__n12",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "ys__n15",
+      "rev_name": "ys__n15",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "ys__n16",
+      "rev_name": "ys__n16",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "ys__n18",
+      "rev_name": "ys__n18",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "ys__n19",
+      "rev_name": "ys__n19",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "ys__n21",
+      "rev_name": "ys__n21",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "ys__n22",
+      "rev_name": "ys__n22",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "ys__n24",
+      "rev_name": "ys__n24",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "ys__n25",
+      "rev_name": "ys__n25",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "ys__n27",
+      "rev_name": "ys__n27",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 17,
+      "rev_index": 17,
+      "name": "ys__n28",
+      "rev_name": "ys__n28",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 18,
+      "rev_index": 18,
+      "name": "ys__n30",
+      "rev_name": "ys__n30",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 19,
+      "rev_index": 19,
+      "name": "ys__n31",
+      "rev_name": "ys__n31",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 20,
+      "rev_index": 20,
+      "name": "ys__n33",
+      "rev_name": "ys__n33",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 21,
+      "rev_index": 21,
+      "name": "ys__n34",
+      "rev_name": "ys__n34",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 22,
+      "rev_index": 22,
+      "name": "ys__n36",
+      "rev_name": "ys__n36",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 23,
+      "rev_index": 23,
+      "name": "ys__n37",
+      "rev_name": "ys__n37",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 24,
+      "rev_index": 24,
+      "name": "ys__n39",
+      "rev_name": "ys__n39",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 25,
+      "rev_index": 25,
+      "name": "ys__n40",
+      "rev_name": "ys__n40",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 26,
+      "rev_index": 26,
+      "name": "ys__n42",
+      "rev_name": "ys__n42",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 27,
+      "rev_index": 27,
+      "name": "ys__n44",
+      "rev_name": "ys__n44",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 28,
+      "rev_index": 28,
+      "name": "ys__n45",
+      "rev_name": "ys__n45",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 29,
+      "rev_index": 29,
+      "name": "ys__n47",
+      "rev_name": "ys__n47",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 30,
+      "rev_index": 30,
+      "name": "ys__n48",
+      "rev_name": "ys__n48",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 31,
+      "rev_index": 31,
+      "name": "ys__n50",
+      "rev_name": "ys__n50",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 32,
+      "rev_index": 32,
+      "name": "ys__n51",
+      "rev_name": "ys__n51",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 33,
+      "rev_index": 33,
+      "name": "ys__n53",
+      "rev_name": "ys__n53",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 34,
+      "rev_index": 34,
+      "name": "ys__n54",
+      "rev_name": "ys__n54",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 35,
+      "rev_index": 35,
+      "name": "ys__n56",
+      "rev_name": "ys__n56",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 36,
+      "rev_index": 36,
+      "name": "ys__n57",
+      "rev_name": "ys__n57",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 37,
+      "rev_index": 37,
+      "name": "ys__n59",
+      "rev_name": "ys__n59",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 38,
+      "rev_index": 38,
+      "name": "ys__n60",
+      "rev_name": "ys__n60",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 39,
+      "rev_index": 39,
+      "name": "ys__n62",
+      "rev_name": "ys__n62",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 40,
+      "rev_index": 40,
+      "name": "ys__n63",
+      "rev_name": "ys__n63",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 41,
+      "rev_index": 41,
+      "name": "ys__n65",
+      "rev_name": "ys__n65",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 42,
+      "rev_index": 42,
+      "name": "ys__n66",
+      "rev_name": "ys__n66",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 43,
+      "rev_index": 43,
+      "name": "ys__n70",
+      "rev_name": "ys__n70",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 44,
+      "rev_index": 44,
+      "name": "ys__n72",
+      "rev_name": "ys__n72",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 45,
+      "rev_index": 45,
+      "name": "ys__n74",
+      "rev_name": "ys__n74",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 46,
+      "rev_index": 46,
+      "name": "ys__n76",
+      "rev_name": "ys__n76",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 47,
+      "rev_index": 47,
+      "name": "ys__n78",
+      "rev_name": "ys__n78",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 48,
+      "rev_index": 48,
+      "name": "ys__n80",
+      "rev_name": "ys__n80",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 49,
+      "rev_index": 49,
+      "name": "ys__n82",
+      "rev_name": "ys__n82",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 50,
+      "rev_index": 50,
+      "name": "ys__n84",
+      "rev_name": "ys__n84",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 51,
+      "rev_index": 51,
+      "name": "ys__n88",
+      "rev_name": "ys__n88",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 52,
+      "rev_index": 52,
+      "name": "ys__n90",
+      "rev_name": "ys__n90",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 53,
+      "rev_index": 53,
+      "name": "ys__n92",
+      "rev_name": "ys__n92",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 54,
+      "rev_index": 54,
+      "name": "ys__n94",
+      "rev_name": "ys__n94",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 55,
+      "rev_index": 55,
+      "name": "ys__n96",
+      "rev_name": "ys__n96",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 56,
+      "rev_index": 56,
+      "name": "ys__n98",
+      "rev_name": "ys__n98",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 57,
+      "rev_index": 57,
+      "name": "ys__n100",
+      "rev_name": "ys__n100",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 58,
+      "rev_index": 58,
+      "name": "ys__n102",
+      "rev_name": "ys__n102",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 59,
+      "rev_index": 59,
+      "name": "ys__n104",
+      "rev_name": "ys__n104",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 60,
+      "rev_index": 60,
+      "name": "ys__n106",
+      "rev_name": "ys__n106",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 61,
+      "rev_index": 61,
+      "name": "ys__n111",
+      "rev_name": "ys__n111",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 62,
+      "rev_index": 62,
+      "name": "ys__n115",
+      "rev_name": "ys__n115",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 63,
+      "rev_index": 63,
+      "name": "ys__n118",
+      "rev_name": "ys__n118",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 64,
+      "rev_index": 64,
+      "name": "ys__n120",
+      "rev_name": "ys__n120",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 65,
+      "rev_index": 65,
+      "name": "ys__n126",
+      "rev_name": "ys__n126",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 66,
+      "rev_index": 66,
+      "name": "ys__n129",
+      "rev_name": "ys__n129",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 67,
+      "rev_index": 67,
+      "name": "ys__n130",
+      "rev_name": "ys__n130",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 68,
+      "rev_index": 68,
+      "name": "ys__n133",
+      "rev_name": "ys__n133",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 69,
+      "rev_index": 69,
+      "name": "ys__n135",
+      "rev_name": "ys__n135",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 70,
+      "rev_index": 70,
+      "name": "ys__n140",
+      "rev_name": "ys__n140",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 71,
+      "rev_index": 71,
+      "name": "ys__n142",
+      "rev_name": "ys__n142",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 72,
+      "rev_index": 72,
+      "name": "ys__n144",
+      "rev_name": "ys__n144",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 73,
+      "rev_index": 73,
+      "name": "ys__n145",
+      "rev_name": "ys__n145",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 74,
+      "rev_index": 74,
+      "name": "ys__n154",
+      "rev_name": "ys__n154",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 75,
+      "rev_index": 75,
+      "name": "ys__n158",
+      "rev_name": "ys__n158",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 76,
+      "rev_index": 76,
+      "name": "ys__n160",
+      "rev_name": "ys__n160",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 77,
+      "rev_index": 77,
+      "name": "ys__n162",
+      "rev_name": "ys__n162",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 78,
+      "rev_index": 78,
+      "name": "ys__n164",
+      "rev_name": "ys__n164",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 79,
+      "rev_index": 79,
+      "name": "ys__n165",
+      "rev_name": "ys__n165",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 80,
+      "rev_index": 80,
+      "name": "ys__n173",
+      "rev_name": "ys__n173",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 81,
+      "rev_index": 81,
+      "name": "ys__n175",
+      "rev_name": "ys__n175",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 82,
+      "rev_index": 82,
+      "name": "ys__n177",
+      "rev_name": "ys__n177",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 83,
+      "rev_index": 83,
+      "name": "ys__n179",
+      "rev_name": "ys__n179",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 84,
+      "rev_index": 84,
+      "name": "ys__n180",
+      "rev_name": "ys__n180",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 85,
+      "rev_index": 85,
+      "name": "ys__n188",
+      "rev_name": "ys__n188",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 86,
+      "rev_index": 86,
+      "name": "ys__n192",
+      "rev_name": "ys__n192",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 87,
+      "rev_index": 87,
+      "name": "ys__n194",
+      "rev_name": "ys__n194",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 88,
+      "rev_index": 88,
+      "name": "ys__n196",
+      "rev_name": "ys__n196",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 89,
+      "rev_index": 89,
+      "name": "ys__n198",
+      "rev_name": "ys__n198",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 90,
+      "rev_index": 90,
+      "name": "ys__n199",
+      "rev_name": "ys__n199",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 91,
+      "rev_index": 91,
+      "name": "ys__n207",
+      "rev_name": "ys__n207",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 92,
+      "rev_index": 92,
+      "name": "ys__n209",
+      "rev_name": "ys__n209",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 93,
+      "rev_index": 93,
+      "name": "ys__n211",
+      "rev_name": "ys__n211",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 94,
+      "rev_index": 94,
+      "name": "ys__n213",
+      "rev_name": "ys__n213",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 95,
+      "rev_index": 95,
+      "name": "ys__n214",
+      "rev_name": "ys__n214",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 96,
+      "rev_index": 96,
+      "name": "ys__n219",
+      "rev_name": "ys__n219",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 97,
+      "rev_index": 97,
+      "name": "ys__n221",
+      "rev_name": "ys__n221",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 98,
+      "rev_index": 98,
+      "name": "ys__n223",
+      "rev_name": "ys__n223",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 99,
+      "rev_index": 99,
+      "name": "ys__n225",
+      "rev_name": "ys__n225",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 100,
+      "rev_index": 100,
+      "name": "ys__n226",
+      "rev_name": "ys__n226",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 101,
+      "rev_index": 101,
+      "name": "ys__n231",
+      "rev_name": "ys__n231",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 102,
+      "rev_index": 102,
+      "name": "ys__n233",
+      "rev_name": "ys__n233",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 103,
+      "rev_index": 103,
+      "name": "ys__n235",
+      "rev_name": "ys__n235",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 104,
+      "rev_index": 104,
+      "name": "ys__n237",
+      "rev_name": "ys__n237",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 105,
+      "rev_index": 105,
+      "name": "ys__n238",
+      "rev_name": "ys__n238",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 106,
+      "rev_index": 106,
+      "name": "ys__n243",
+      "rev_name": "ys__n243",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 107,
+      "rev_index": 107,
+      "name": "ys__n247",
+      "rev_name": "ys__n247",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 108,
+      "rev_index": 108,
+      "name": "ys__n249",
+      "rev_name": "ys__n249",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 109,
+      "rev_index": 109,
+      "name": "ys__n251",
+      "rev_name": "ys__n251",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 110,
+      "rev_index": 110,
+      "name": "ys__n252",
+      "rev_name": "ys__n252",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 111,
+      "rev_index": 111,
+      "name": "ys__n257",
+      "rev_name": "ys__n257",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 112,
+      "rev_index": 112,
+      "name": "ys__n260",
+      "rev_name": "ys__n260",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 113,
+      "rev_index": 113,
+      "name": "ys__n264",
+      "rev_name": "ys__n264",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 114,
+      "rev_index": 114,
+      "name": "ys__n266",
+      "rev_name": "ys__n266",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 115,
+      "rev_index": 115,
+      "name": "ys__n268",
+      "rev_name": "ys__n268",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 116,
+      "rev_index": 116,
+      "name": "ys__n270",
+      "rev_name": "ys__n270",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 117,
+      "rev_index": 117,
+      "name": "ys__n272",
+      "rev_name": "ys__n272",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 118,
+      "rev_index": 118,
+      "name": "ys__n274",
+      "rev_name": "ys__n274",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 119,
+      "rev_index": 119,
+      "name": "ys__n276",
+      "rev_name": "ys__n276",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 120,
+      "rev_index": 120,
+      "name": "ys__n278",
+      "rev_name": "ys__n278",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 121,
+      "rev_index": 121,
+      "name": "ys__n290",
+      "rev_name": "ys__n290",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 122,
+      "rev_index": 122,
+      "name": "ys__n291",
+      "rev_name": "ys__n291",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 123,
+      "rev_index": 123,
+      "name": "ys__n293",
+      "rev_name": "ys__n293",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 124,
+      "rev_index": 124,
+      "name": "ys__n301",
+      "rev_name": "ys__n301",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 125,
+      "rev_index": 125,
+      "name": "ys__n302",
+      "rev_name": "ys__n302",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 126,
+      "rev_index": 126,
+      "name": "ys__n308",
+      "rev_name": "ys__n308",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 127,
+      "rev_index": 127,
+      "name": "ys__n309",
+      "rev_name": "ys__n309",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 128,
+      "rev_index": 128,
+      "name": "ys__n311",
+      "rev_name": "ys__n311",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 129,
+      "rev_index": 129,
+      "name": "ys__n312",
+      "rev_name": "ys__n312",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 130,
+      "rev_index": 130,
+      "name": "ys__n315",
+      "rev_name": "ys__n315",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 131,
+      "rev_index": 131,
+      "name": "ys__n316",
+      "rev_name": "ys__n316",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 132,
+      "rev_index": 132,
+      "name": "ys__n318",
+      "rev_name": "ys__n318",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 133,
+      "rev_index": 133,
+      "name": "ys__n319",
+      "rev_name": "ys__n319",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 134,
+      "rev_index": 134,
+      "name": "ys__n323",
+      "rev_name": "ys__n323",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 135,
+      "rev_index": 135,
+      "name": "ys__n324",
+      "rev_name": "ys__n324",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 136,
+      "rev_index": 136,
+      "name": "ys__n326",
+      "rev_name": "ys__n326",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 137,
+      "rev_index": 137,
+      "name": "ys__n327",
+      "rev_name": "ys__n327",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 138,
+      "rev_index": 138,
+      "name": "ys__n331",
+      "rev_name": "ys__n331",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 139,
+      "rev_index": 139,
+      "name": "ys__n338",
+      "rev_name": "ys__n338",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 140,
+      "rev_index": 140,
+      "name": "ys__n339",
+      "rev_name": "ys__n339",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 141,
+      "rev_index": 141,
+      "name": "ys__n341",
+      "rev_name": "ys__n341",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 142,
+      "rev_index": 142,
+      "name": "ys__n348",
+      "rev_name": "ys__n348",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 143,
+      "rev_index": 143,
+      "name": "ys__n361",
+      "rev_name": "ys__n361",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 144,
+      "rev_index": 144,
+      "name": "ys__n365",
+      "rev_name": "ys__n365",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 145,
+      "rev_index": 145,
+      "name": "ys__n372",
+      "rev_name": "ys__n372",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 146,
+      "rev_index": 146,
+      "name": "ys__n392",
+      "rev_name": "ys__n392",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 147,
+      "rev_index": 147,
+      "name": "ys__n400",
+      "rev_name": "ys__n400",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 148,
+      "rev_index": 148,
+      "name": "ys__n403",
+      "rev_name": "ys__n403",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 149,
+      "rev_index": 149,
+      "name": "ys__n413",
+      "rev_name": "ys__n413",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 150,
+      "rev_index": 150,
+      "name": "ys__n423",
+      "rev_name": "ys__n423",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 151,
+      "rev_index": 151,
+      "name": "ys__n433",
+      "rev_name": "ys__n433",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 152,
+      "rev_index": 152,
+      "name": "ys__n443",
+      "rev_name": "ys__n443",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 153,
+      "rev_index": 153,
+      "name": "ys__n453",
+      "rev_name": "ys__n453",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 154,
+      "rev_index": 154,
+      "name": "ys__n463",
+      "rev_name": "ys__n463",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 155,
+      "rev_index": 155,
+      "name": "ys__n502",
+      "rev_name": "ys__n502",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 156,
+      "rev_index": 156,
+      "name": "ys__n504",
+      "rev_name": "ys__n504",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 157,
+      "rev_index": 157,
+      "name": "ys__n531",
+      "rev_name": "ys__n531",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 158,
+      "rev_index": 158,
+      "name": "ys__n551",
+      "rev_name": "ys__n551",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 159,
+      "rev_index": 159,
+      "name": "ys__n606",
+      "rev_name": "ys__n606",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 160,
+      "rev_index": 160,
+      "name": "ys__n617",
+      "rev_name": "ys__n617",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 161,
+      "rev_index": 161,
+      "name": "ys__n624",
+      "rev_name": "ys__n624",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 162,
+      "rev_index": 162,
+      "name": "ys__n625",
+      "rev_name": "ys__n625",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 163,
+      "rev_index": 163,
+      "name": "ys__n627",
+      "rev_name": "ys__n627",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "ys__n17",
+      "rev_name": "ys__n17",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "ys__n20",
+      "rev_name": "ys__n20",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 2,
+      "rev_index": 2,
+      "name": "ys__n23",
+      "rev_name": "ys__n23",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 3,
+      "rev_index": 3,
+      "name": "ys__n26",
+      "rev_name": "ys__n26",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 4,
+      "rev_index": 4,
+      "name": "ys__n29",
+      "rev_name": "ys__n29",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 5,
+      "rev_index": 5,
+      "name": "ys__n32",
+      "rev_name": "ys__n32",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 6,
+      "rev_index": 6,
+      "name": "ys__n35",
+      "rev_name": "ys__n35",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 7,
+      "rev_index": 7,
+      "name": "ys__n38",
+      "rev_name": "ys__n38",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 8,
+      "rev_index": 8,
+      "name": "ys__n46",
+      "rev_name": "ys__n46",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 9,
+      "rev_index": 9,
+      "name": "ys__n49",
+      "rev_name": "ys__n49",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 10,
+      "rev_index": 10,
+      "name": "ys__n52",
+      "rev_name": "ys__n52",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 11,
+      "rev_index": 11,
+      "name": "ys__n55",
+      "rev_name": "ys__n55",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 12,
+      "rev_index": 12,
+      "name": "ys__n58",
+      "rev_name": "ys__n58",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 13,
+      "rev_index": 13,
+      "name": "ys__n61",
+      "rev_name": "ys__n61",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 14,
+      "rev_index": 14,
+      "name": "ys__n64",
+      "rev_name": "ys__n64",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 15,
+      "rev_index": 15,
+      "name": "ys__n67",
+      "rev_name": "ys__n67",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 16,
+      "rev_index": 16,
+      "name": "ys__n71",
+      "rev_name": "ys__n71",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 17,
+      "rev_index": 17,
+      "name": "ys__n73",
+      "rev_name": "ys__n73",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 18,
+      "rev_index": 18,
+      "name": "ys__n75",
+      "rev_name": "ys__n75",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 19,
+      "rev_index": 19,
+      "name": "ys__n77",
+      "rev_name": "ys__n77",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 20,
+      "rev_index": 20,
+      "name": "ys__n79",
+      "rev_name": "ys__n79",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 21,
+      "rev_index": 21,
+      "name": "ys__n81",
+      "rev_name": "ys__n81",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 22,
+      "rev_index": 22,
+      "name": "ys__n83",
+      "rev_name": "ys__n83",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 23,
+      "rev_index": 23,
+      "name": "ys__n85",
+      "rev_name": "ys__n85",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 24,
+      "rev_index": 24,
+      "name": "ys__n89",
+      "rev_name": "ys__n89",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 25,
+      "rev_index": 25,
+      "name": "ys__n91",
+      "rev_name": "ys__n91",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 26,
+      "rev_index": 26,
+      "name": "ys__n93",
+      "rev_name": "ys__n93",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 27,
+      "rev_index": 27,
+      "name": "ys__n95",
+      "rev_name": "ys__n95",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 28,
+      "rev_index": 28,
+      "name": "ys__n97",
+      "rev_name": "ys__n97",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 29,
+      "rev_index": 29,
+      "name": "ys__n99",
+      "rev_name": "ys__n99",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 30,
+      "rev_index": 30,
+      "name": "ys__n101",
+      "rev_name": "ys__n101",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 31,
+      "rev_index": 31,
+      "name": "ys__n103",
+      "rev_name": "ys__n103",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 32,
+      "rev_index": 32,
+      "name": "ys__n107",
+      "rev_name": "ys__n107",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 33,
+      "rev_index": 33,
+      "name": "ys__n113",
+      "rev_name": "ys__n113",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 34,
+      "rev_index": 34,
+      "name": "ys__n117",
+      "rev_name": "ys__n117",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 35,
+      "rev_index": 35,
+      "name": "ys__n122",
+      "rev_name": "ys__n122",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 36,
+      "rev_index": 36,
+      "name": "ys__n124",
+      "rev_name": "ys__n124",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 37,
+      "rev_index": 37,
+      "name": "ys__n128",
+      "rev_name": "ys__n128",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 38,
+      "rev_index": 38,
+      "name": "ys__n132",
+      "rev_name": "ys__n132",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 39,
+      "rev_index": 39,
+      "name": "ys__n137",
+      "rev_name": "ys__n137",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 40,
+      "rev_index": 40,
+      "name": "ys__n159",
+      "rev_name": "ys__n159",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 41,
+      "rev_index": 41,
+      "name": "ys__n174",
+      "rev_name": "ys__n174",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 42,
+      "rev_index": 42,
+      "name": "ys__n193",
+      "rev_name": "ys__n193",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 43,
+      "rev_index": 43,
+      "name": "ys__n208",
+      "rev_name": "ys__n208",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 44,
+      "rev_index": 44,
+      "name": "ys__n220",
+      "rev_name": "ys__n220",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 45,
+      "rev_index": 45,
+      "name": "ys__n232",
+      "rev_name": "ys__n232",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 46,
+      "rev_index": 46,
+      "name": "ys__n246",
+      "rev_name": "ys__n246",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 47,
+      "rev_index": 47,
+      "name": "ys__n261",
+      "rev_name": "ys__n261",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 48,
+      "rev_index": 48,
+      "name": "ys__n265",
+      "rev_name": "ys__n265",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 49,
+      "rev_index": 49,
+      "name": "ys__n267",
+      "rev_name": "ys__n267",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 50,
+      "rev_index": 50,
+      "name": "ys__n269",
+      "rev_name": "ys__n269",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 51,
+      "rev_index": 51,
+      "name": "ys__n271",
+      "rev_name": "ys__n271",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 52,
+      "rev_index": 52,
+      "name": "ys__n273",
+      "rev_name": "ys__n273",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 53,
+      "rev_index": 53,
+      "name": "ys__n275",
+      "rev_name": "ys__n275",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 54,
+      "rev_index": 54,
+      "name": "ys__n277",
+      "rev_name": "ys__n277",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 55,
+      "rev_index": 55,
+      "name": "ys__n279",
+      "rev_name": "ys__n279",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 56,
+      "rev_index": 56,
+      "name": "ys__n282",
+      "rev_name": "ys__n282",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 57,
+      "rev_index": 57,
+      "name": "ys__n283",
+      "rev_name": "ys__n283",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 58,
+      "rev_index": 58,
+      "name": "ys__n284",
+      "rev_name": "ys__n284",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 59,
+      "rev_index": 59,
+      "name": "ys__n285",
+      "rev_name": "ys__n285",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 60,
+      "rev_index": 60,
+      "name": "ys__n286",
+      "rev_name": "ys__n286",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 61,
+      "rev_index": 61,
+      "name": "ys__n287",
+      "rev_name": "ys__n287",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 62,
+      "rev_index": 62,
+      "name": "ys__n288",
+      "rev_name": "ys__n288",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 63,
+      "rev_index": 63,
+      "name": "ys__n289",
+      "rev_name": "ys__n289",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 64,
+      "rev_index": 64,
+      "name": "ys__n296",
+      "rev_name": "ys__n296",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 65,
+      "rev_index": 65,
+      "name": "ys__n300",
+      "rev_name": "ys__n300",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 66,
+      "rev_index": 66,
+      "name": "ys__n336",
+      "rev_name": "ys__n336",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 67,
+      "rev_index": 67,
+      "name": "ys__n346",
+      "rev_name": "ys__n346",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 68,
+      "rev_index": 68,
+      "name": "ys__n354",
+      "rev_name": "ys__n354",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 69,
+      "rev_index": 69,
+      "name": "ys__n371",
+      "rev_name": "ys__n371",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 70,
+      "rev_index": 70,
+      "name": "ys__n382",
+      "rev_name": "ys__n382",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 71,
+      "rev_index": 71,
+      "name": "ys__n384",
+      "rev_name": "ys__n384",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 72,
+      "rev_index": 72,
+      "name": "ys__n385",
+      "rev_name": "ys__n385",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 73,
+      "rev_index": 73,
+      "name": "ys__n386",
+      "rev_name": "ys__n386",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 74,
+      "rev_index": 74,
+      "name": "ys__n387",
+      "rev_name": "ys__n387",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 75,
+      "rev_index": 75,
+      "name": "ys__n388",
+      "rev_name": "ys__n388",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 76,
+      "rev_index": 76,
+      "name": "ys__n389",
+      "rev_name": "ys__n389",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 77,
+      "rev_index": 77,
+      "name": "ys__n390",
+      "rev_name": "ys__n390",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 78,
+      "rev_index": 78,
+      "name": "ys__n391",
+      "rev_name": "ys__n391",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 79,
+      "rev_index": 79,
+      "name": "ys__n402",
+      "rev_name": "ys__n402",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 80,
+      "rev_index": 80,
+      "name": "ys__n412",
+      "rev_name": "ys__n412",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 81,
+      "rev_index": 81,
+      "name": "ys__n422",
+      "rev_name": "ys__n422",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 82,
+      "rev_index": 82,
+      "name": "ys__n432",
+      "rev_name": "ys__n432",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 83,
+      "rev_index": 83,
+      "name": "ys__n442",
+      "rev_name": "ys__n442",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 84,
+      "rev_index": 84,
+      "name": "ys__n452",
+      "rev_name": "ys__n452",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 85,
+      "rev_index": 85,
+      "name": "ys__n462",
+      "rev_name": "ys__n462",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 86,
+      "rev_index": 86,
+      "name": "ys__n472",
+      "rev_name": "ys__n472",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 87,
+      "rev_index": 87,
+      "name": "ys__n505",
+      "rev_name": "ys__n505",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 88,
+      "rev_index": 88,
+      "name": "ys__n508",
+      "rev_name": "ys__n508",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 89,
+      "rev_index": 89,
+      "name": "ys__n511",
+      "rev_name": "ys__n511",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 90,
+      "rev_index": 90,
+      "name": "ys__n518",
+      "rev_name": "ys__n518",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 91,
+      "rev_index": 91,
+      "name": "ys__n523",
+      "rev_name": "ys__n523",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 92,
+      "rev_index": 92,
+      "name": "ys__n527",
+      "rev_name": "ys__n527",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 93,
+      "rev_index": 93,
+      "name": "ys__n533",
+      "rev_name": "ys__n533",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 94,
+      "rev_index": 94,
+      "name": "ys__n536",
+      "rev_name": "ys__n536",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 95,
+      "rev_index": 95,
+      "name": "ys__n543",
+      "rev_name": "ys__n543",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 96,
+      "rev_index": 96,
+      "name": "ys__n547",
+      "rev_name": "ys__n547",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 97,
+      "rev_index": 97,
+      "name": "ys__n553",
+      "rev_name": "ys__n553",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 98,
+      "rev_index": 98,
+      "name": "ys__n556",
+      "rev_name": "ys__n556",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 99,
+      "rev_index": 99,
+      "name": "ys__n558",
+      "rev_name": "ys__n558",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 100,
+      "rev_index": 100,
+      "name": "ys__n559",
+      "rev_name": "ys__n559",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 101,
+      "rev_index": 101,
+      "name": "ys__n560",
+      "rev_name": "ys__n560",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 102,
+      "rev_index": 102,
+      "name": "ys__n561",
+      "rev_name": "ys__n561",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 103,
+      "rev_index": 103,
+      "name": "ys__n562",
+      "rev_name": "ys__n562",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 104,
+      "rev_index": 104,
+      "name": "ys__n563",
+      "rev_name": "ys__n563",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 105,
+      "rev_index": 105,
+      "name": "ys__n564",
+      "rev_name": "ys__n564",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 106,
+      "rev_index": 106,
+      "name": "ys__n565",
+      "rev_name": "ys__n565",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 107,
+      "rev_index": 107,
+      "name": "ys__n568",
+      "rev_name": "ys__n568",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 108,
+      "rev_index": 108,
+      "name": "ys__n570",
+      "rev_name": "ys__n570",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 109,
+      "rev_index": 109,
+      "name": "ys__n572",
+      "rev_name": "ys__n572",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 110,
+      "rev_index": 110,
+      "name": "ys__n574",
+      "rev_name": "ys__n574",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 111,
+      "rev_index": 111,
+      "name": "ys__n576",
+      "rev_name": "ys__n576",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 112,
+      "rev_index": 112,
+      "name": "ys__n578",
+      "rev_name": "ys__n578",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 113,
+      "rev_index": 113,
+      "name": "ys__n580",
+      "rev_name": "ys__n580",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 114,
+      "rev_index": 114,
+      "name": "ys__n582",
+      "rev_name": "ys__n582",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 115,
+      "rev_index": 115,
+      "name": "ys__n584",
+      "rev_name": "ys__n584",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 116,
+      "rev_index": 116,
+      "name": "ys__n586",
+      "rev_name": "ys__n586",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 117,
+      "rev_index": 117,
+      "name": "ys__n588",
+      "rev_name": "ys__n588",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 118,
+      "rev_index": 118,
+      "name": "ys__n590",
+      "rev_name": "ys__n590",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 119,
+      "rev_index": 119,
+      "name": "ys__n592",
+      "rev_name": "ys__n592",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 120,
+      "rev_index": 120,
+      "name": "ys__n594",
+      "rev_name": "ys__n594",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 121,
+      "rev_index": 121,
+      "name": "ys__n596",
+      "rev_name": "ys__n596",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 122,
+      "rev_index": 122,
+      "name": "ys__n598",
+      "rev_name": "ys__n598",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 123,
+      "rev_index": 123,
+      "name": "ys__n607",
+      "rev_name": "ys__n607",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 124,
+      "rev_index": 124,
+      "name": "ys__n615",
+      "rev_name": "ys__n615",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 125,
+      "rev_index": 125,
+      "name": "ys__n616",
+      "rev_name": "ys__n616",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 126,
+      "rev_index": 126,
+      "name": "ys__n618",
+      "rev_name": "ys__n618",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 127,
+      "rev_index": 127,
+      "name": "ys__n621",
+      "rev_name": "ys__n621",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 128,
+      "rev_index": 128,
+      "name": "ys__n623",
+      "rev_name": "ys__n623",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 129,
+      "rev_index": 129,
+      "name": "ys__n638",
+      "rev_name": "ys__n638",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 130,
+      "rev_index": 130,
+      "name": "ys__n644",
+      "rev_name": "ys__n644",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 131,
+      "rev_index": 131,
+      "name": "ys__n649",
+      "rev_name": "ys__n649",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_r2",
+    "perm_convention": "gold_index_to_rev_index",
+    "num_inputs": 164,
+    "num_po_compared": 132,
+    "pi_reordered": false,
+    "po_reordered": false,
+    "xor_lits_count": 132,
+    "miter_and_count": 2291,
+    "root_lit": 4911
+  }
+}

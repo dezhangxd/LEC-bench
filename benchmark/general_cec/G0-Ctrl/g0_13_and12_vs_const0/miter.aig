@@ -1,0 +1,17 @@
+aig 26 12 0 1 14
+53
+/-i0 pi_0
+i1 pi_1
+i10 pi_10
+i11 pi_11
+i2 pi_2
+i3 pi_3
+i4 pi_4
+i5 pi_5
+i6 pi_6
+i7 pi_7
+i8 pi_8
+i9 pi_9
+o0 miter_or_diff
+c
+canonical_zero_rewrite_or_miter

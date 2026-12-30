@@ -1,0 +1,180 @@
+aig 451 60 0 58 391
+560
+902
+900
+898
+896
+894
+892
+890
+888
+886
+884
+882
+881
+878
+876
+875
+872
+871
+869
+866
+864
+856
+848
+840
+832
+824
+816
+808
+800
+792
+784
+776
+768
+760
+752
+744
+736
+728
+720
+712
+706
+700
+694
+688
+682
+676
+670
+664
+658
+652
+646
+640
+634
+628
+622
+616
+610
+604
+#!!!!!!!!!!!!!!!!!%&K&N&O&O&O&O&O&O&O&O&O&O&O&O&O&O&O&O&O&P&*V&d&r&"€&0Ž&>œ&Lª&Z¸&hÆ&vÔ&„â&’ð& þ&®Œ&¼š&Ê¨&Ø¶&æñóï'ò%ñ'ô%ó'ö%õ'ø%÷'ú%ù'ü%û'þ%ý'€%ÿ'‚%'„%ƒ'†%…'ˆ%‡'Š%‰'Œ%‹'Ž%'%'’%‘'”%“'
+"&*.26:>BFJNRVZ^bfjorvz~‚†ŠŽ’å“›	§³¿Ë×ãïû‡“Ÿ«!·#Ã%Ï'Û*¶&Ö0¸Ü6ºâ<¼èB¾ îHÀ(ôNÂ0úTÄ8€ZÆ@†`ÈHŒfÊP’lÌX˜rÎ`žxÐh¤~Òpª„Ôx°ŠÖ€¶Øˆ¼–ÚÂœÛÝÉüüÑ††Ùáššé¤¤ñ®®ù¸¸ÂÂ‰ÌÌ‘ÖÖ™àà¡êê©ôô±þþ¹ˆˆÁ’’ÉœœÑ¦¦Ù¶'¹&½$Â!Å ÊÎÑÖÚÞâæêîò	öúþi0 clk
+i1 rst
+i10 latch_7
+i11 latch_8
+i12 latch_9
+i13 latch_10
+i14 latch_11
+i15 latch_12
+i16 latch_13
+i17 latch_14
+i18 latch_15
+i19 latch_16
+i2 selector
+i20 latch_17
+i21 latch_18
+i22 latch_19
+i23 latch_20
+i24 latch_21
+i25 latch_22
+i26 latch_23
+i27 latch_24
+i28 latch_25
+i29 latch_26
+i3 latch_0
+i30 latch_27
+i31 latch_28
+i32 latch_29
+i33 latch_30
+i34 latch_31
+i35 latch_32
+i36 latch_33
+i37 latch_34
+i38 latch_35
+i39 latch_36
+i4 latch_1
+i40 latch_37
+i41 latch_38
+i42 latch_39
+i43 latch_40
+i44 latch_41
+i45 latch_42
+i46 latch_43
+i47 latch_44
+i48 latch_45
+i49 latch_46
+i5 latch_2
+i50 latch_47
+i51 latch_48
+i52 latch_49
+i53 latch_50
+i54 latch_51
+i55 latch_52
+i56 latch_53
+i57 latch_54
+i58 latch_55
+i59 latch_56
+i6 latch_3
+i7 latch_4
+i8 latch_5
+i9 latch_6
+o0 B_0
+o1 next_latch_0
+o10 next_latch_9
+o11 next_latch_10
+o12 next_latch_11
+o13 next_latch_12
+o14 next_latch_13
+o15 next_latch_14
+o16 next_latch_15
+o17 next_latch_16
+o18 next_latch_17
+o19 next_latch_18
+o2 next_latch_1
+o20 next_latch_19
+o21 next_latch_20
+o22 next_latch_21
+o23 next_latch_22
+o24 next_latch_23
+o25 next_latch_24
+o26 next_latch_25
+o27 next_latch_26
+o28 next_latch_27
+o29 next_latch_28
+o3 next_latch_2
+o30 next_latch_29
+o31 next_latch_30
+o32 next_latch_31
+o33 next_latch_32
+o34 next_latch_33
+o35 next_latch_34
+o36 next_latch_35
+o37 next_latch_36
+o38 next_latch_37
+o39 next_latch_38
+o4 next_latch_3
+o40 next_latch_39
+o41 next_latch_40
+o42 next_latch_41
+o43 next_latch_42
+o44 next_latch_43
+o45 next_latch_44
+o46 next_latch_45
+o47 next_latch_46
+o48 next_latch_47
+o49 next_latch_48
+o5 next_latch_4
+o50 next_latch_49
+o51 next_latch_50
+o52 next_latch_51
+o53 next_latch_52
+o54 next_latch_53
+o55 next_latch_54
+o56 next_latch_55
+o57 next_latch_56
+o6 next_latch_5
+o7 next_latch_6
+o8 next_latch_7
+o9 next_latch_8
+c
+mutation:flip_rhs0_pol_gate_272

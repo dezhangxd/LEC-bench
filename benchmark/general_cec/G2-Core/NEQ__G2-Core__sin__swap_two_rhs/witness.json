@@ -1,0 +1,37 @@
+{
+  "candidate_id": "NEQ__G2-Core__sin__swap_two_rhs",
+  "pi_bits": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "replay": {
+    "ok": true,
+    "status": "WITNESSED_NEQ",
+    "first_mismatch_po_index": 0,
+    "first_mismatch_po_name": "sin[0]",
+    "gold_val": 1,
+    "rev_val": 0
+  }
+}

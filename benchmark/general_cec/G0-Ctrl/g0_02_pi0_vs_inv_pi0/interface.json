@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_id": "g0_02_pi0_vs_inv_pi0",
+  "suite": "G0-Ctrl",
+  "design_family_id": "g0_g0_02_pi0_vs_inv_pi0",
+  "mode": "pair_and_miter",
+  "has_symbol_names": false,
+  "mapping_kind": "derived_bit_map",
+  "artifacts": {
+    "gold_path": "benchmark/general_cec/G0-Ctrl/g0_02_pi0_vs_inv_pi0/gold.aig",
+    "gold_sha256": "d4b6af3d2d2f3ea97fce03af432d9403b05e32efb6d132b84b9c2cb52adc0933",
+    "rev_path": "benchmark/general_cec/G0-Ctrl/g0_02_pi0_vs_inv_pi0/rev.aig",
+    "rev_sha256": "c6e6c149edeaee747d05eb19695076503eea2b73001889ba123276874e47a6f8",
+    "miter_path": "benchmark/general_cec/G0-Ctrl/g0_02_pi0_vs_inv_pi0/miter.aig",
+    "miter_sha256": "e9e269342f3f9a6e353241045e20fb50e6564a79f0eb4d7eb1576117265291c5"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "pi_0",
+      "rev_name": "pi_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    },
+    {
+      "index": 1,
+      "rev_index": 1,
+      "name": "pi_1",
+      "rev_name": "pi_1",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "rev_index": 0,
+      "name": "po_0",
+      "rev_name": "po_0",
+      "polarity": 0,
+      "rev_polarity": 0
+    }
+  ],
+  "binding": {
+    "constructor": "build_canonical_or_miter_v1",
+    "num_inputs": 2,
+    "num_po_compared": 1,
+    "xor_lits_count": 1,
+    "miter_and_count": 3,
+    "root_lit": 11
+  },
+  "control_kind": "unscreened_functional_control",
+  "mutation_desc": "identity vs inverted PI[0]"
+}
